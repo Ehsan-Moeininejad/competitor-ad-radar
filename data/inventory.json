@@ -821,12 +821,6 @@
   "network": "yektanet",
   "last_seen": "2026-12-06"
  },
- "etemadonline.com|home|above_fold|native|desktop": {
-  "first_seen": "2026-10-18",
-  "size": "Native widget ×1",
-  "network": "yektanet",
-  "last_seen": "2026-11-05"
- },
  "etemadonline.com|home|below_fold|native|desktop": {
   "first_seen": "2026-10-18",
   "size": "Native widget ×1",
@@ -2970,28 +2964,6 @@
  "testchi.ir|net|mediaad_tapsell": {
   "first_seen": "2026-10-28",
   "last_seen": "2026-12-06"
- },
- "filimo.com|home|sticky|sticky_banner|mobile": {
-  "first_seen": "2026-10-29",
-  "size": "Custom ~80x30",
-  "network": "sabavision",
-  "last_seen": "2026-11-05"
- },
- "filimo.com|home|header|display|mobile": {
-  "first_seen": "2026-10-29",
-  "size": "Custom ~140x30",
-  "network": "direct",
-  "last_seen": "2026-11-05"
- },
- "filimo.com|home|header|display|desktop": {
-  "first_seen": "2026-10-29",
-  "size": "Custom ~280x50",
-  "network": "direct",
-  "last_seen": "2026-11-05"
- },
- "filimo.com|net|sabavision": {
-  "first_seen": "2026-10-29",
-  "last_seen": "2026-11-05"
  },
  "technolife.com|home|popup|interstitial|mobile": {
   "first_seen": "2026-10-31",
