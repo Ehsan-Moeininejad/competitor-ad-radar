@@ -73,7 +73,11 @@ class Crawler:
         proxy = os.getenv("PROXY_URL", "").strip()
         launch = {"headless": True, "args": ["--disable-blink-features=AutomationControlled", "--no-sandbox"]}
         if proxy:
-            launch["proxy"] = {"server": proxy}
+            from urllib.parse import urlsplit
+            u = urlsplit(proxy if "://" in proxy else "http://" + proxy)
+            launch["proxy"] = {"server": f"{u.scheme}://{u.hostname}:{u.port or 3128}"}   # Chromium wants user/pass apart
+            if u.username:
+                launch["proxy"].update(username=u.username, password=u.password or "")
             log.info("using proxy for crawl")
         results = {"run_id": self.run_id, "started": time.time(), "pages": [], "proxy": bool(proxy), "skipped_sites": [], "resolved": {}}
         deadline = time.time() + float(self.s.get("max_minutes", 100)) * 60
