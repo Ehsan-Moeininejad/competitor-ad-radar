@@ -153,6 +153,27 @@ jobs:
           path: docs
 
       - name: Deploy Pages
+        id: deploy
         if: always() && steps.built.outputs.yes == 'true' && vars.PUBLISH_PAGES != 'false'
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      # GitHub Pages sometimes answers "Deployment failed, try again later": wait and try twice more
+      - name: Wait before retrying deploy
+        if: always() && steps.deploy.outcome == 'failure'
+        run: sleep 90
+
+      - name: Deploy Pages (retry)
+        id: deploy2
+        if: always() && steps.deploy.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - name: Wait before last deploy try
+        if: always() && steps.deploy2.outcome == 'failure'
+        run: sleep 180
+
+      - name: Deploy Pages (last try)
+        if: always() && steps.deploy2.outcome == 'failure'
         continue-on-error: true
         uses: actions/deploy-pages@v4
