@@ -10,11 +10,37 @@ from util import load_yaml as _ly
 VERT_KEYS = list(_ly("competitors.yaml").get("verticals", {}).keys()) or ["other"]
 
 
+NET_NAMES = {v.get("fa", k) for k, v in (_ly("ad_networks.yaml").get("networks") or {}).items()} | {
+    "یکتانت", "Yektanet", "مدیااد", "تپسل", "Tapsell", "Mediaad", "ای ادز", "A-Ads", "دیجی‌اد", "کاپریلا", "ادیوری"}
+
+
+def _labels():
+    """Manual labels (config/creative_labels.yaml): the owner's answer always wins over rules and models."""
+    try:
+        return _ly("creative_labels.yaml").get("labels") or []
+    except FileNotFoundError:
+        return []
+
+
+def label_of(o, labels):
+    t = (o.get("title") or "") + " " + (o.get("landing_title") or "")
+    for lb in labels:
+        if lb.get("asset") and o.get("asset", "").lower().startswith(str(lb["asset"]).lower()):
+            return lb
+        if lb.get("domain") and o.get("adv_domain") == lb["domain"]:
+            return lb
+        if lb.get("text") and str(lb["text"]) in t:
+            return lb
+    return None
+
+
 def adv_key(o):
     if o.get("adv_domain"):
         return o["adv_domain"]
     if o.get("brand"):
         return "brand:" + o["brand"]
+    if o.get("asset"):                      # same network creative = same advertiser, even with several titles
+        return "as:" + o["asset"]
     if o.get("adv_hint"):
         return o["adv_hint"]
     if o.get("title"):
@@ -24,8 +50,17 @@ def adv_key(o):
     return ""
 
 
-def enrich(obs: list, brands, llm, max_llm_batches: int = 3, max_vision: int = 12) -> dict:
+def enrich(obs: list, brands, llm, max_llm_batches: int = 6, max_vision: int = 30) -> dict:
     reg = read_json(ADV, {}) or {}
+    labels = _labels()
+    by_name = {b["name"]: b for b in brands.brands}
+    for o in obs:
+        lb = label_of(o, labels)
+        if lb:
+            b = by_name.get(lb.get("brand"), {})
+            o["brand"] = lb.get("brand", "")
+            o["level"], o["vertical"] = lb.get("level") or b.get("level", "none"), lb.get("vertical") or b.get("vertical", "other")
+            o["label_src"] = "manual"
     # 1) seed from config (config always wins)
     for b in brands.brands:
         for d in b.get("domains") or []:
@@ -71,7 +106,10 @@ def enrich(obs: list, brands, llm, max_llm_batches: int = 3, max_vision: int = 1
                     "level: 'own' = Digikala group (Digikala, Digistyle, Digipay, Digikala Jet, Fidibo, DigiAd); 'core' = direct general "
                     "e-commerce competitor (marketplaces, multi-category online shops); 'vertical' = sells online in one "
                     "category that Digikala also sells (mobile shops, gold apps, BNPL/fintech, grocery delivery, fashion, beauty, "
-                    "appliances, books); 'none' = not a competitor (telecom, crypto exchange, education, services, news...).",
+                    "appliances, books); 'none' = not a competitor (telecom, crypto exchange, education, services, news...).\n"
+                    "If the advertiser is one of these known brands, use exactly this Persian name: " + "، ".join(sorted(by_name)[:160]) + ".\n"
+                    "Ads promoting the ad network itself (Yektanet, Mediaad, Tapsell) are level 'none'. If you cannot tell who the advertiser is, "
+                    "set brand_fa to \"نامشخص\" and confidence below 0.3 — never guess from the publisher's name.",
                     "Return {\"items\":[{\"key\":...,\"brand_fa\":\"Persian brand name\",\"brand_en\":...,\"vertical\":...,"
                     "\"level\":\"own|core|vertical|none\",\"confidence\":0-1}]}\n" + "\n".join(lines), max_tokens=3500)
                 for it in (out.get("items") if isinstance(out.get("items"), list) else []):
@@ -113,13 +151,22 @@ def enrich(obs: list, brands, llm, max_llm_batches: int = 3, max_vision: int = 1
     write_json(ADV, {k: v for k, v in reg.items() if v.get("source") != "none"})
     # 6) stamp observations
     for o in obs:
+        if o.get("label_src") == "manual":
+            continue
         e = reg.get(o.get("adv", ""), {})
+        if e and (e.get("confidence") is not None and float(e.get("confidence") or 0) < 0.3):
+            e = {}
         o["brand"] = e.get("name") or o.get("brand") or "نامشخص"
         if o["brand"] in ("نامشخص", "ناشناخته", "unknown") or o["brand"].startswith(("t:", "img:")):
             o["brand"], e = "نامشخص", {}
             o["level"] = "unknown"
         o["level"] = e.get("level") or o.get("level") or "unknown"
         o["vertical"] = e.get("vertical") or o.get("vertical") or "other"
+        if o["brand"] in NET_NAMES:          # the network advertising itself: not a market player
+            o["brand"], o["level"], o["vertical"] = "تبلیغ خود شبکه", "none", "other"
         if o.get("category") in (None, "", "other"):
             o["category"] = o["vertical"]
+    for o in obs:
+        if o.get("category") in (None, "", "other"):
+            o["category"] = o.get("vertical") or "other"
     return reg

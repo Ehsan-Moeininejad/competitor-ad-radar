@@ -10,6 +10,65 @@ COMP_LEVELS = ("own", "core", "vertical")
 PREMIUM = ("popup", "sticky", "header", "above_fold")
 
 
+FOREIGN_NETS = ("google", "criteo")   # not buyable from Iran: never proposed as a buying route
+
+
+def rival_site(domain: str) -> bool:
+    """Publisher that is Digikala's own or a rival's site (digikala.com, technolife.com…): never a media-plan target."""
+    from classify import Brands
+    if not hasattr(rival_site, "_b"):
+        rival_site._b = Brands()
+    b = rival_site._b.by_dom(domain)
+    return bool(b and b.get("level") in COMP_LEVELS)
+
+
+def site_weights(publishers: dict, cov: dict, mode: str = "traffic") -> dict:
+    """Relative monthly traffic of each scanned site, mean 1. Zipf from the Tranco rank (visits ∝ 1/rank);
+    a site without a rank gets the 25th percentile, so an unknown site never outweighs a ranked one."""
+    doms = list(cov)
+    if mode == "equal" or not doms:
+        return {d: 1.0 for d in doms}
+    raw = {}
+    for d in doms:
+        e = publishers.get(d, {})
+        if e.get("visits"):                 # owner- or CrUX-supplied monthly visits win
+            raw[d] = float(e["visits"])
+        elif e.get("tranco"):
+            raw[d] = 1e9 / (float(e["tranco"]) + 2000)
+    known = sorted(raw.values())
+    fill = known[len(known) // 4] if known else 1.0
+    w = {d: raw.get(d, fill) for d in doms}
+    mean = statistics.mean(w.values()) or 1
+    return {d: v / mean for d, v in w.items()}
+
+
+def sov_ci(ident: list, n_boot: int = 200) -> dict:
+    """90% interval of each brand's SOV by resampling sites (the sample unit that really varies)."""
+    import random
+    by_site = collections.defaultdict(lambda: collections.defaultdict(float))
+    for o in ident:
+        by_site[o["domain"]][o["brand"]] += o["sw"]
+    sites = list(by_site)
+    if len(sites) < 5:
+        return {}
+    rnd = random.Random(7)
+    brands = {b for s in by_site.values() for b in s}
+    draws = collections.defaultdict(list)
+    for _ in range(n_boot):
+        tot = collections.defaultdict(float)
+        for s in (rnd.choice(sites) for _ in sites):
+            for b, v in by_site[s].items():
+                tot[b] += v
+        t = sum(tot.values()) or 1
+        for b in brands:
+            draws[b].append(tot.get(b, 0) / t)
+    out = {}
+    for b, xs in draws.items():
+        xs.sort()
+        out[b] = [round(xs[int(0.05 * len(xs))], 4), round(xs[int(0.95 * len(xs)) - 1], 4)]
+    return out
+
+
 def _norm(vals: dict, cap_pct: float = 0.9) -> dict:
     if not vals:
         return {}
@@ -50,8 +109,26 @@ def build(runs: list, publishers: dict, adv_reg: dict) -> dict:
     D["geo_suspect"] = sorted(d for d, c in cov.items() if c["empty_with_tech"] >= max(1, c["ok"] // 2) and c["slots"] == 0)
 
     # ---------------- weights
+    # wt = how valuable the slot is (placement × share of a native widget): used for site pressure.
+    # sw = estimated share of real impressions: wt × device mix × site traffic / page loads of that site and device.
+    #      Warm (retargeting persona) loads get 0: they show what retargeted users see, not the average user.
+    sov_cfg = cfg.get("sov", {})
+    dev_w = sov_cfg.get("device_weight", {"mobile": 0.8, "desktop": 0.2})
+    site_w = site_weights(publishers, cov, sov_cfg.get("site_weighting", "traffic"))
+    loads = collections.Counter((p["domain"], p["session"]) for p in pages if p.get("ok"))
     for o in obs:
-        o["wt"] = pw.get(o["placement"], 1.0)
+        o["wt"] = pw.get(o["placement"], 1.0) * float(o.get("share") or 1)
+        sess = o.get("session", "")
+        if sess.endswith("warm"):
+            o["sw"] = 0.0
+        else:
+            o["sw"] = o["wt"] * dev_w.get(sess.split("_")[0], 0.5) * site_w.get(o["domain"], 1.0) / max(1, loads[(o["domain"], sess)])
+    tot_sw = sum(o["sw"] for o in obs) or 1
+    known_sw = sum(o["sw"] for o in obs if o.get("brand") not in ("نامشخص", "", None))
+    D["sov_method"] = {"site_weighting": sov_cfg.get("site_weighting", "traffic"), "device_weight": dev_w,
+                       "identified_share": round(known_sw / tot_sw, 3),
+                       "ecommerce_share": round(sum(o["sw"] for o in obs if o.get("level") in COMP_LEVELS) / tot_sw, 3)}
+    warmed = {b for r in runs for b in ((r.get("meta") or {}).get("warm_brands") or [])}
     ident = [o for o in obs if o.get("level") in COMP_LEVELS]
 
     # ---------------- competitors
@@ -59,11 +136,11 @@ def build(runs: list, publishers: dict, adv_reg: dict) -> dict:
     meta = collections.defaultdict(lambda: {"sites": set(), "networks": collections.Counter(), "formats": collections.Counter(),
                                             "placements": collections.Counter(), "ctypes": collections.Counter(), "titles": collections.Counter(),
                                             "utm": collections.Counter(), "landing_types": collections.Counter(), "shots": [],
-                                            "creatives": set(), "warm_sites": set(), "cold_sites": set(), "devices": collections.Counter(),
+                                            "creatives": set(), "warm_sites": set(), "cold_sites": set(), "rt_utm_sites": set(), "devices": collections.Counter(),
                                             "offers": collections.Counter()})
     for o in ident:
         b = o["brand"]
-        comp[b]["w"] += o["wt"]
+        comp[b]["w"] += o["sw"]
         comp[b]["n"] += 1
         m = meta[b]
         m["level"], m["vertical"] = o["level"], o["vertical"]
@@ -84,6 +161,8 @@ def build(runs: list, publishers: dict, adv_reg: dict) -> dict:
             m["shots"].append({"shot": o["shot"], "site": o["domain"], "placement": o["placement"], "title": o.get("title", "")})
         m["creatives"].add(o.get("shot") or o.get("title") or o.get("landing"))
         (m["warm_sites"] if o["session"] == "mobile_warm" else m["cold_sites"]).add(o["domain"])
+        if "retargeting" in o.get("campaign_types", []):
+            m["rt_utm_sites"].add(o["domain"])
         if o.get("discount"):
             m["offers"]["تخفیف " + o["discount"]] += 1
         for t in o.get("campaign_types", []):
@@ -100,10 +179,10 @@ def build(runs: list, publishers: dict, adv_reg: dict) -> dict:
     for h in hist:
         for b, c in (h.get("competitors") or {}).items():
             base[b].append(c.get("sov", 0))
-    yesterday_sites = {}
-    if hist:
-        for b, c in (hist[-1].get("competitors") or {}).items():
-            yesterday_sites[b] = set(c.get("sites", []))
+    yesterday_sites = {}   # = every site the brand was seen on in the last 7 days (one day alone is mostly rotation noise)
+    for h in hist:
+        for b, c in (h.get("competitors") or {}).items():
+            yesterday_sites.setdefault(b, set()).update(c.get("sites", []))
 
     comps = {}
     n_sites = max(1, len([d for d, c in cov.items() if c["ok"]]))
@@ -111,11 +190,12 @@ def build(runs: list, publishers: dict, adv_reg: dict) -> dict:
         m = meta[b]
         sov = v["w"] / total_w
         sov_v = v["w"] / (vert_w[m["vertical"]] or 1)
-        b7 = statistics.mean(base[b]) if base[b] else None
+        b7 = statistics.mean(base[b]) if len(base[b]) >= 3 else None   # a baseline needs at least 3 days
         growth = (sov - b7) / b7 if b7 else (1.0 if hist else 0.0)
         reach = len(m["sites"]) / n_sites
         premium = sum(m["placements"][p] for p in PREMIUM) / max(1, v["n"])
-        rt_sites = sorted(m["warm_sites"] - m["cold_sites"])
+        # retargeting = seen only by the persona that visited THIS brand's site (or tagged as retargeting in its UTM)
+        rt_sites = sorted(((m["warm_sites"] - m["cold_sites"]) if b in warmed else set()) | m["rt_utm_sites"])
         rt_share = (m["ctypes"]["retargeting"] + len(rt_sites) * 2) / max(1, v["n"])
         promo = (m["ctypes"]["promo"] + m["ctypes"]["gamified"] + m["ctypes"]["installment"]) / max(1, v["n"])
         aggress = min(1.0, 0.45 * min(1, rt_share) + 0.35 * premium + 0.2 * min(1, promo))
@@ -131,8 +211,12 @@ def build(runs: list, publishers: dict, adv_reg: dict) -> dict:
             "utm_campaigns": [t for t, _ in m["utm"].most_common(8)], "landing_types": dict(m["landing_types"]),
             "retargeting_sites": rt_sites, "premium_share": round(premium, 2), "aggressiveness": round(aggress, 2),
             "threat": threat, "creatives": len(m["creatives"]), "shots": m["shots"], "offers": dict(m["offers"].most_common(6)),
-            "surge": bool(b7 and growth >= cfg["scoring"].get("surge_threshold", 0.5) and m["level"] != "own"),
+            "surge": bool(b7 and growth >= cfg["scoring"].get("surge_threshold", 0.5) and m["level"] != "own" and sov - b7 >= 0.01),
+            "sov_all": round(v["w"] / tot_sw, 4),
         }
+    for b, lo_hi in sov_ci(ident).items():
+        if b in comps:
+            comps[b]["sov_ci"] = lo_hi
     D["competitors"] = dict(sorted(comps.items(), key=lambda x: -x[1]["weight"]))
 
     # ---------------- verticals
@@ -204,7 +288,7 @@ def build(runs: list, publishers: dict, adv_reg: dict) -> dict:
                     "reach_known": d in known, "placements": dict(collections.Counter(o["placement"] for o in os_).most_common()),
                     "formats": dict(collections.Counter(o["format"] for o in os_).most_common())}
     D["sites"] = dict(sorted(sites.items(), key=lambda x: -x[1]["opportunity"]))
-    D["gaps"] = sorted([d for d, s in sites.items() if len(s["competitors"]) >= 2 and not s["own_present"]],
+    D["gaps"] = sorted([d for d, s in sites.items() if len(s["competitors"]) >= 2 and not s["own_present"] and not rival_site(d)],
                        key=lambda d: -len(sites[d]["competitors"]))[:15]
 
     # ---------------- discovery vs registries
@@ -272,12 +356,12 @@ def _categories(obs, comps):
         if o.get("level") not in ("own", "core", "vertical"):
             continue
         c = cat[o.get("category") or o["vertical"]]
-        c["w"] += o["wt"]
+        c["w"] += o["sw"]
         c["ads"] += 1
-        c["brands"][o["brand"]] += o["wt"]
+        c["brands"][o["brand"]] += o["sw"]
         c["sites"].add(o["domain"])
         if o["level"] == "own":
-            c["own"] += o["wt"]
+            c["own"] += o["sw"]
     total = sum(c["w"] for c in cat.values()) or 1
     out = {}
     for k, c in cat.items():
@@ -380,8 +464,8 @@ def _media_plan(D, publishers, obs):
         os_ = by_site.get(d, [])
         if not os_ and not s["networks"]:
             continue
-        if s["recommendation"] == "اجتناب/متمایز":
-            continue          # too crowded: shown in the sites tab, not proposed as a buy
+        if s["recommendation"] == "اجتناب/متمایز" or rival_site(d):
+            continue          # too crowded, or the site belongs to Digikala or a rival: not proposed as a buy
         pub = publishers.get(d, {})
         ck = pub.get("cat_key") or "news"
         affinity = (cats.get(ck) or {}).get("affinity", ["marketplace", "digital"])
@@ -399,8 +483,11 @@ def _media_plan(D, publishers, obs):
         placement = unit["placement"] if unit else ("in_feed" if fmt == "native" else "above_fold")
         device = unit["device"] if unit else "mobile"
         # 3) buying route & bid stance
-        nets = [n for n in s["networks"] if n != "direct" and not n.startswith("unknown")]
-        route = "خرید مستقیم از سایت" if s["direct_sold"] and (not nets or s["pressure"] >= 55) else (f"شبکهٔ {net_fa.get(nets[0], nets[0])} (وایت‌لیست سایت)" if nets else "خرید مستقیم از سایت")
+        nets = [n for n in s["networks"] if n != "direct" and not n.startswith("unknown") and n not in FOREIGN_NETS]
+        if s["recommendation"] == "خرید مستقیم" or not nets:
+            route = "خرید مستقیم از سایت"
+        else:
+            route = f"شبکهٔ {net_fa.get(nets[0], nets[0])} (وایت‌لیست سایت)"
         stance = "بید پایین‌تر از میانگین" if s["pressure"] < 35 else "بید در حد بازار" if s["pressure"] < 65 else "بید رقابتی/پریمیوم (فقط اگر استراتژیک است)"
         # 4) creative angle: counter the dominant competitor message on this site
         themes = collections.Counter()
@@ -464,14 +551,14 @@ def _rows(obs):
                     "dp": o.get("daypart", ""), "t": (o.get("title") or "")[:110], "sh": (o.get("shot") or "").split("/")[-1].split(".")[0],
                     "ct": o.get("campaign_types", []), "lt": o.get("landing_type", ""), "u": (o.get("utm") or {}).get("utm_campaign", "")[:60],
                     "ut": {k2: v[:60] for k, v in (o.get("utm") or {}).items() if (k2 := {"utm_source": "s", "utm_medium": "m", "utm_campaign": "c", "utm_content": "ct", "utm_term": "tm", "utm_id": "id"}.get(k)) and v},
-                    "sz": o.get("size", ""), "ld": (o.get("adv_domain") or ""), "wt": o.get("wt", 1),
+                    "sz": o.get("size", ""), "ld": (o.get("adv_domain") or ""), "wt": round(o.get("sw", 0), 5), "as": o.get("asset", ""),
                     "fs": life.get("first_seen", ""), "ls": life.get("last_seen", ""), "dy": len(life.get("days", [])) or 1,
                     "of": _offer_text(o.get("offer") or {})})
     return out
 
 
 def _recommend(pressure, opp, direct, nets, comps, own, n):
-    net_names = [x for x in nets if x not in ("direct",) and not x.startswith("unknown")]
+    net_names = [x for x in nets if x not in ("direct",) and not x.startswith("unknown") and x not in FOREIGN_NETS]
     if n == 0 and net_names:
         return "تست", "اسلات شبکه هست ولی در این اسکن تبلیغی پر نشده بود. احتمال اینونتوری خالی یا محدودیت IP را با یک تست کم‌هزینه بسنجید."
     if n == 0:
@@ -624,12 +711,12 @@ def _alerts(D):
 
 
 def save_daily(D):
-    slim = {"date": D["date"], "competitors": {b: {k: c[k] for k in ("sov", "sov_vertical", "weight", "sites", "threat", "level", "vertical", "ads")}
+    slim = {"date": D["date"], "competitors": {b: {k: c.get(k) for k in ("sov", "sov_all", "sov_ci", "sov_vertical", "weight", "sites", "threat", "level", "vertical", "ads")}
                                                for b, c in D["competitors"].items()},
             "sites": {d: {k: s[k] for k in ("pressure", "opportunity", "advertisers", "competitors", "own_present")} for d, s in D["sites"].items()},
             "verticals": {v: {k: x[k] for k in ("risk", "own_sov", "weight", "leaders")} for v, x in D["verticals"].items()},
             "campaign_mix": D["campaign_mix"], "network_share": D["network_share"], "format_share": D["format_share"],
-            "coverage_pct": D["coverage_pct"], "n_obs": D["n_obs"]}
+            "coverage_pct": D["coverage_pct"], "n_obs": D["n_obs"], "sov_method": D.get("sov_method")}
     write_json(DATA / "daily" / f"{D['date']}.json", slim)
 
 

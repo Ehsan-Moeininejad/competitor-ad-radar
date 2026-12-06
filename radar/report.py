@@ -142,7 +142,7 @@ def build(D: dict, M: dict, I: dict, publishers: dict, llm_summary: str, nets_cf
         "angles": ANGLE, "colors": colors, "kpis": _kpis(D), "I": I, "M": M or {}, "pubs": pubs,
         **{k: D.get(k) for k in ("competitors", "categories", "sites", "media_plan", "networks", "discovery", "long_running", "messaging",
                                  "dayparts", "alerts", "coverage", "geo_suspect", "gaps", "format_share", "rows",
-                                 "campaigns", "utm", "offer_bench")},
+                                 "campaigns", "utm", "offer_bench", "sov_method")},
     }
     data_js = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     img_js = json.dumps(IMGS, separators=(",", ":"))

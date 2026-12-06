@@ -57,28 +57,61 @@ class Brands:
         cfg = load_yaml("competitors.yaml")
         self.verticals = cfg.get("verticals", {})
         self.brands = cfg.get("brands", [])
-        self.by_domain, self.names = {}, []
+        self.by_domain, self.by_label, self.names = {}, {}, []
         for b in self.brands:
             for d in b.get("domains") or []:
-                self.by_domain[root_domain(domain_of(d))] = b
-            for n in (b.get("names") or []) + [b["name"]]:
+                rd = root_domain(domain_of(d))
+                self.by_domain[rd] = b
+                self.by_label.setdefault(rd.split(".")[0], b)
+            names = (b.get("names") or []) + [b["name"]]
+            if b.get("text_match") is False:   # generic word (e.g. «دیوار» = wall): only multi-word phrases, never the bare word
+                names = [n for n in names if n != b["name"] and len(norm_text(n).split()) >= 2]
+            for n in names:
                 if len(n) >= 3:
                     self.names.append((norm_text(n).lower(), b))
         self.names.sort(key=lambda x: -len(x[0]))
         self.auto = cfg.get("auto_detect", {})
 
     def by_dom(self, dom):
-        return self.by_domain.get(root_domain(dom)) if dom else None
+        if not dom:
+            return None
+        rd = root_domain(dom)
+        b = self.by_domain.get(rd)
+        if b:
+            return b
+        # many Iranian sites moved between .com and .ir (same brand, other TLD): match on the name part
+        lab = rd.split(".")[0]
+        if len(lab) >= 5 and rd.rsplit(".", 1)[-1] in ALT_TLDS:
+            return self.by_label.get(lab)
+        return None
 
     def by_text(self, text):
-        t = norm_text(text).lower()
+        t = " " + norm_text(text).lower() + " "
         for n, b in self.names:
-            if len(n) <= 4:
-                if re.search(rf"(^|\s){re.escape(n)}($|\s)", t):
-                    return b
-            elif n in t:
+            if re.search(rf"(?<![\w\u0600-\u06FF]){re.escape(n)}(?![\w\u0600-\u06FF])", t):
                 return b
         return None
+
+
+ALT_TLDS = ("com", "ir", "co", "net", "org", "io", "app", "shop", "gold")
+# alt texts / widget chrome that are not ad copy
+JUNK_TITLE = re.compile(r"^(ad ?image|adv?_?logo|yektanet[\w -]*|video ?player|advertisement|ads?|image|banner|logo|close|بستن|×|✕|"
+                        r"تبلیغات|تبلیغ|آگهی|رپورتاژ آگهی|اطلاعات بیشتر|\{.*\}|\[.*\]|null|undefined|tlyn)$", re.I)
+TITLE_TAIL = re.compile(r"\s*(✕|×|اطلاعات بیشتر|بیشتر بخوانید|کلیک کنید)\s*$")
+ASSET_RE = re.compile(r"/assets/(?:image|gif|video)/(?:[^/]*/)*?([^/]+?)--([0-9a-f]{8})[0-9a-f-]*", re.I)
+
+
+def clean_title(t: str) -> str:
+    t = norm_text(t or "")
+    for _ in range(2):
+        t = TITLE_TAIL.sub("", t).strip()
+    return "" if (len(t) < 3 or JUNK_TITLE.match(t)) else t
+
+
+def asset_id(img: str) -> str:
+    """Network creative id from the image URL (Yektanet panel-cdn: .../assets/image/<name>--<uuid>/...)."""
+    m = ASSET_RE.search(img or "")
+    return f"{m.group(1)[:40]}--{m.group(2)}" if m else ""
 
 
 def placement_of(sl, page):
@@ -148,20 +181,22 @@ def observations(pages: list, brands: Brands, tracking_params: list, run_id: str
             fmt = format_of(sl, plc)
             crs = sl.get("creatives") or [{}]
             size = f"Native widget ×{len(crs)}" if fmt == "native" else size_of(sl)
+            share = 1 / max(1, len(crs[:6]))   # a widget is one slot: its items split one impression
             for ci, c in enumerate(crs[:6]):
                 title = norm_text(c.get("title", ""))
-                if title in LABELS or len(title) < 3:
+                if title in LABELS:
                     title = ""
                 for lb in ("تبلیغات ", "آگهی ", "Advertisement "):
                     if title.startswith(lb):
                         title = title[len(lb):]
+                title = clean_title(title)
                 href = c.get("href") or ""
                 if not href and title:
                     a = api_by_title.get(title[:40])
                     if a:
                         href = a["landing"]
                 real = unwrap_redirect(href) if href else ""
-                if real and root_domain(domain_of(real)) == root_domain(p["domain"]):
+                if real and root_domain(domain_of(real)) in {root_domain(p["domain"]), root_domain(p.get("host") or p["domain"])}:
                     continue  # house ad / internal promo
                 clean = strip_tracking(real, tracking_params) if real else ""
                 land = landings.get(clean) or {}
@@ -182,6 +217,7 @@ def observations(pages: list, brands: Brands, tracking_params: list, run_id: str
                     "brand": brand["name"] if brand else "", "level": brand.get("level") if brand else "",
                     "vertical": brand.get("vertical") if brand else "",
                     "shot": c.get("shot") or (sl.get("shot") if len(crs) == 1 else None),
+                    "share": round(share, 3), "asset": asset_id(c.get("img", "")), "img": (c.get("img") or "")[:300],
                     "label": sl.get("label", ""), "unit": f"{p['domain']}|{p['kind']}|{plc}|{fmt}|{p['session'].split('_')[0]}",
                     "landing_type": land.get("type", ""), "landing_title": land.get("og_title") or land.get("title", ""),
                     "offer": {k: land.get(k) for k in ("installment", "free_shipping", "countdown", "gamified", "voucher", "discount", "months", "no_prepay", "min_buy") if land.get(k)},
@@ -199,7 +235,7 @@ def observations(pages: list, brands: Brands, tracking_params: list, run_id: str
                         "adv_domain": "", "utm": {}, "brand": (brands.by_text(rp.get("title", "")) or {}).get("name", ""),
                         "level": "", "vertical": "", "shot": None, "label": "رپورتاژ", "cta": "", "price": "", "discount": "",
                         "unit": f"{p['domain']}|{p['kind']}|in_content|reportage|{p['session'].split('_')[0]}",
-                        "campaign_types": ["native_content"], "landing_type": "", "landing_title": "", "daypart": daypart(run_id),
+                        "campaign_types": ["native_content"], "landing_type": "", "landing_title": "", "daypart": daypart(run_id), "share": 1, "asset": "",
                         "offer": {}, "category": ad_category(rp.get("title", ""), "other")})
     return obs
 

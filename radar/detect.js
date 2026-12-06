@@ -47,7 +47,12 @@
     inFooter: !!el.closest('footer, [class*="footer"]'),
     inList: !!el.closest('ul li, ol li, [class*="feed"], [class*="list"]'),
   });
-  const textOf = (el) => (el.getAttribute('aria-label') || el.querySelector('[aria-label]')?.getAttribute('aria-label') || el.querySelector('img[alt]')?.alt || el.innerText || '').replace(/\s+/g, ' ').trim().slice(0, 220);
+  const isLogo = (i) => /logo|\/assets\/images\/|\.svg(\?|$)/i.test((i.currentSrc || i.src || '') + ' ' + (i.alt || '') + ' ' + (i.className || ''));
+  const adImg = (el) => [...el.querySelectorAll('img')].find(i => !isLogo(i)) || null;
+  const textOf = (el) => {
+    const im = adImg(el), alt = im && im.alt && !/^(ad ?image|adv?_?logo|image|banner)$/i.test(im.alt.trim()) ? im.alt : '';
+    return (el.getAttribute('aria-label') || el.querySelector('[aria-label]')?.getAttribute('aria-label') || alt || el.innerText || '').replace(/\s+/g, ' ').trim().slice(0, 220);
+  };
   const nearLabel = (el) => {
     const scope = el.parentElement?.parentElement || el.parentElement;
     if (!scope) return '';
@@ -68,7 +73,7 @@
       if (units.length >= 2) u.setAttribute('data-radar-cr', sid + '-c' + (n++));
       const a = u.matches('a[href]') ? u : u.querySelector('a[href]');
       const href = a ? a.href : '';
-      const img = u.querySelector('img');
+      const img = adImg(u) || u.querySelector('img');
       out.push({
         title: textOf(u),
         img: img ? (img.currentSrc || img.src || '').slice(0, 300) : '',

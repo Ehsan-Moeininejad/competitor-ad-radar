@@ -20,6 +20,7 @@ from util import DATA, domain_of, load_yaml, root_domain, settings, today
 
 log = logging.getLogger("radar")
 DETECT_JS = (Path(__file__).parent / "detect.js").read_text(encoding="utf-8")
+NET_ERR = re.compile(r"ERR_NAME_NOT_RESOLVED|ERR_CONNECTION_REFUSED|ERR_CONNECTION_RESET|ERR_CONNECTION_CLOSED|ERR_CERT|ERR_SSL|Timeout|ERR_TIMED_OUT|ERR_ADDRESS_UNREACHABLE")
 URL_RE = re.compile(r"https?://[^\s\"'<>\\]+")
 ADPATH_RE = re.compile(r"/(ads?|adserver|adserve|banner|banners|serve|creative|impression|imp|vast|vpaid|delivery|bid|rtb|click)(/|\?|\.|$)", re.I)
 IMG_EXT = (".jpg", ".jpeg", ".png", ".gif", ".webp", ".svg", ".mp4", ".js", ".css", ".woff", ".woff2", ".ico", ".json")
@@ -64,7 +65,7 @@ class Crawler:
         if proxy:
             launch["proxy"] = {"server": proxy}
             log.info("using proxy for crawl")
-        results = {"run_id": self.run_id, "started": time.time(), "pages": [], "proxy": bool(proxy), "skipped_sites": []}
+        results = {"run_id": self.run_id, "started": time.time(), "pages": [], "proxy": bool(proxy), "skipped_sites": [], "resolved": {}}
         deadline = time.time() + float(self.s.get("max_minutes", 100)) * 60
         async with async_playwright() as pw:
             browser = await pw.chromium.launch(**launch)
@@ -120,16 +121,28 @@ class Crawler:
                         results["skipped_sites"].append(site["domain"])
                         return
                     try:
-                        for sess in list(ctxs):
-                            urls = ["https://" + site["domain"] + "/"] + list(site.get("pages") or [])[:2]
-                            home = await safe_page(sess, site, urls[0], "home")
+                        site = dict(site)
+                        host = site.get("host") or site["domain"]
+                        for si, sess in enumerate(list(ctxs)):
+                            urls = ["https://" + host + "/"] + list(site.get("pages") or [])[:2]
+                            home = await safe_page(sess, {**site, "host": host}, urls[0], "home")
+                            if si == 0 and not home.get("ok") and NET_ERR.search(home.get("error") or ""):
+                                # the domain may have moved (e.g. varzesh3.com → varzesh3.ir): try the usual alternatives once
+                                alt = await self._resolve(ctxs[sess], host)
+                                if alt:
+                                    log.info("domain moved: %s → %s", host, alt)
+                                    host = alt
+                                    results["resolved"][site["domain"]] = alt
+                                    home = await safe_page(sess, {**site, "host": host}, "https://" + host + "/", "home")
+                            elif si == 0 and home.get("ok") and home.get("host") and root_domain(home["host"]) != root_domain(host):
+                                results["resolved"][site["domain"]] = home["host"]   # redirected to a new domain
                             results["pages"].append(home)
                             n_inner = int(self.s.get("inner_pages", 1))
                             inner = urls[1:]
                             if len(inner) < n_inner and home.get("article_links"):
                                 inner += home["article_links"][: n_inner - len(inner)]
                             for u in inner[: max(n_inner, len(urls) - 1)]:
-                                results["pages"].append(await safe_page(sess, site, u, "inner"))
+                                results["pages"].append(await safe_page(sess, {**site, "host": host}, u, "inner"))
                     except Exception as e:  # noqa: BLE001
                         log.error("site %s aborted: %s", site["domain"], e)
             await asyncio.gather(*[one_site(s) for s in sites], return_exceptions=True)
@@ -147,6 +160,25 @@ class Crawler:
                 pass
         results["finished"] = time.time()
         return results
+
+    # ------------------------------------------------------------------
+    async def _resolve(self, ctx, host):
+        """Find where a site lives now: www., the .ir / .com twin, then follow redirects. Returns the working host or None."""
+        base = host.removeprefix("www.")
+        label, tld = base.rsplit(".", 1) if "." in base else (base, "")
+        cands = ["www." + base] + [h for t in ("ir", "com") if t != tld for h in (f"{label}.{t}", f"www.{label}.{t}")]
+        page = await ctx.new_page()
+        try:
+            for h in cands:
+                try:
+                    r = await page.goto("https://" + h + "/", timeout=20000, wait_until="domcontentloaded")
+                    if r and r.status < 400:
+                        return domain_of(page.url) or h
+                except Exception:  # noqa: BLE001
+                    continue
+        finally:
+            await _close_quietly(page)
+        return None
 
     # ------------------------------------------------------------------
     async def _warm(self, ctx, urls):
@@ -172,7 +204,7 @@ class Crawler:
                "slots": [], "api_ads": [], "adtech": [], "unknown_ad_hosts": [], "error": None}
         page = None
         api_payloads, hosts, adlike = [], {}, set()
-        site_root = root_domain(site["domain"])
+        site_root = root_domain(site.get("host") or site["domain"])
 
         async def on_response(resp):
             try:
@@ -196,6 +228,11 @@ class Crawler:
             page.on("response", on_response)
             resp = await page.goto(url, timeout=int(self.s.get("page_timeout_sec", 35)) * 1000, wait_until="domcontentloaded")
             rec["status"] = resp.status if resp else None
+            rec["host"] = domain_of(page.url)
+            try:   # pages that redirect or re-render after DOMContentLoaded destroy the JS context mid-scan
+                await page.wait_for_load_state("load", timeout=12000)
+            except Exception:  # noqa: BLE001
+                pass
             await page.wait_for_timeout(2500)
             # scroll the whole page in viewport-sized hops so lazy ad slots (Yektanet/Mediaad) actually load
             ph = await page.evaluate("Math.max(document.body.scrollHeight, document.documentElement.scrollHeight)")
@@ -206,7 +243,14 @@ class Crawler:
                 await page.wait_for_timeout(450)
             await page.evaluate("window.scrollTo(0,0)")
             await page.wait_for_timeout(int(self.s.get("settle_sec", 6)) * 1000)
-            out = await asyncio.wait_for(page.evaluate(DETECT_JS, self.js_cfg), timeout=40)
+            try:
+                out = await asyncio.wait_for(page.evaluate(DETECT_JS, self.js_cfg), timeout=40)
+            except Exception as e:  # noqa: BLE001
+                if "context was destroyed" not in str(e) and "navigat" not in str(e).lower():
+                    raise
+                await page.wait_for_timeout(3000)
+                rec["host"] = domain_of(page.url)
+                out = await asyncio.wait_for(page.evaluate(DETECT_JS, self.js_cfg), timeout=40)
             rec["ok"] = (rec["status"] or 200) < 400
             pg = out["page"]
             rec.update({"title": pg["title"], "vw": pg["vw"], "vh": pg["vh"], "page_h": pg["pageH"],
@@ -266,9 +310,7 @@ class Crawler:
             if not sl:
                 continue
             try:
-                info = await asyncio.wait_for(fr.evaluate("""() => { const a=[...document.querySelectorAll('a[href]')].find(a=>/^http/.test(a.href));
-                    const img=document.querySelector('img'); return {href:a?a.href:'', img:img?(img.currentSrc||img.src):'',
-                    title:((a&&(a.getAttribute('aria-label')||a.innerText))||img?.alt||document.body.innerText||'').replace(/\\s+/g,' ').trim().slice(0,200)} }"""), timeout=8)
+                info = await asyncio.wait_for(fr.evaluate(FRAME_JS), timeout=8)
             except Exception:  # noqa: BLE001
                 continue
             if info.get("href") or info.get("title"):
@@ -376,6 +418,15 @@ class Crawler:
         log.info("landing pages analysed: %d new (cache %d)", len(todo), len(cache))
         return todo
 
+
+# inside an ad iframe: the ad's own link and picture, not the network's logo / "ads by" branding link
+FRAME_JS = r"""() => { const brand = a => /PublisherBranding|utm_term=template/.test(a.href) || /branding|logo/i.test(a.className || '');
+  const logo = i => /logo|\/assets\/images\/|\.svg(\?|$)/i.test((i.currentSrc || i.src || '') + ' ' + (i.alt || '') + ' ' + (i.className || ''));
+  const a = [...document.querySelectorAll('a[href]')].find(a => /^http/.test(a.href) && !brand(a));
+  const img = [...(a || document).querySelectorAll('img')].find(i => !logo(i)) || [...document.querySelectorAll('img')].find(i => !logo(i));
+  const alt = img && img.alt && !/^(ad ?image|adv?_?logo|image|banner)$/i.test(img.alt.trim()) ? img.alt : '';
+  const txt = (a && (a.getAttribute('aria-label') || a.innerText)) || alt || (document.body.innerText || '');
+  return {href: a ? a.href : '', img: img ? (img.currentSrc || img.src) : '', title: txt.replace(/\s+/g, ' ').trim().slice(0, 200)}; }"""
 
 CLIP_JS = """([attr, id]) => { document.querySelectorAll('[data-radar-shotel]').forEach(e => e.removeAttribute('data-radar-shotel'));
   const el = document.querySelector('[' + attr + '="' + id + '"]'); if (!el) return null;
