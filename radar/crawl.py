@@ -139,8 +139,11 @@ class Crawler:
                             if si == 0 and not home.get("ok") and NET_ERR.search(home.get("error") or ""):
                                 # the domain may have moved (e.g. varzesh3.com → varzesh3.ir): try the usual alternatives once
                                 alt = await self._resolve(ctxs[sess], host)
-                                if alt and valid_move(site["domain"], alt):
-                                    log.info("domain moved: %s → %s", host, alt)
+                                if not alt:
+                                    log.info("domain check: %s did not open, nor its www / .ir versions", host)
+                                elif valid_move(site["domain"], alt):
+                                    log.info("domain moved: %s → %s", host, alt) if root_domain(alt) != root_domain(host) else \
+                                        log.info("second try opened %s", alt)
                                     host = alt
                                     results["resolved"][site["domain"]] = alt
                                     home = await safe_page(sess, {**site, "host": host}, "https://" + host + "/", "home")
