@@ -43,6 +43,24 @@
     return Object.entries(w).map(([b, v]) => [b, v / (tot || 1)]).sort((a, b) => b[1] - a[1]);
   }
 
+  function sovHint() {
+    const m = D.sov_method || {};
+    if (!m.identified_share) return 'وزن‌دار با ارزش جایگاه · طبق فیلترهای بالا';
+    return `تخمین سهم از نمایش واقعی: وزن‌دار با ترافیک سایت، سهم موبایل/دسکتاپ و ارزش جایگاه · ${pct(m.identified_share)} نمایش‌ها شناسایی شد، ${pct(m.ecommerce_share)} مال برندهای ای‌کامرس است · طبق فیلترهای بالا`;
+  }
+  // unidentified creatives ranked by estimated impressions: label them once in config/creative_labels.yaml
+  function unknownCard() {
+    const g = {}; let tot = 0;
+    D.rows.forEach(r => { tot += r.wt || 0; if (r.b !== 'نامشخص') return; const k = r.as || r.t || r.sh; if (!k) return;
+      const e = g[k] = g[k] || { k, as: r.as, t: r.t, sh: r.sh, w: 0, sites: new Set(), n: r.n }; e.w += r.wt || 0; e.sites.add(r.s); if (!e.sh && r.sh) e.sh = r.sh; if (!e.t && r.t) e.t = r.t; });
+    const top = Object.values(g).sort((a, b) => b.w - a.w).slice(0, 15);
+    if (!top.length) return '';
+    const body = top.map(e => `<tr><td>${img(e.sh) ? `<span class="thumbw"><img src="${img(e.sh)}" alt=""></span>` : ''}</td><td>${esc(e.t || '—')}</td>
+      <td class="ltr small">${e.as ? `<code>${esc(e.as)}</code>` : '<span class="muted">—</span>'}</td><td>${esc(fa('network', e.n))}</td><td class="num">${e.sites.size}</td><td class="num" data-s="${e.w}">${pct(e.w / (tot || 1), 2)}</td></tr>`).join('');
+    return `<div class="card"><h3>پرنمایش‌ترین کریتیوهای بی‌نام</h3><p class="hint">این کریتیوها تبلیغ‌دهندهٔ شناخته‌شده ندارند (شبکه‌ها لینک لندینگ را پنهان می‌کنند و ربات کلیک نمی‌کند). هر کدام را می‌شناسید یک بار در <span class="ltr">config/creative_labels.yaml</span> با شناسه یا متنش بنویسید تا از اجرای بعد همهٔ نمایش‌هایش به همان برند برسد.</p>
+      <div class="tw"><table class="sortable"><thead><tr><th></th><th>متن</th><th>شناسهٔ کریتیو</th><th>شبکه</th><th>سایت</th><th class="sort">سهم از نمایش‌ها</th></tr></thead><tbody>${body}</tbody></table></div></div>`;
+  }
+
   // ---------------- 1. overview
   function tabOverview() {
     const I = D.I || {}, k = D.kpis;
@@ -65,7 +83,7 @@
       <div class="card"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap"><div><h3>پیشنهاد امروز: دیجی‌کالا کجا و با چه تبلیغی برود؟</h3><p class="hint">۴ پیشنهاد برتر؛ فهرست کامل در تب «پیشنهاد رسانه»</p></div><button class="btn" data-go="plan">همهٔ پیشنهادها ←</button></div>
         <div class="plans">${plan || empty('هنوز دادهٔ کافی برای پیشنهاد نیست.')}</div></div>
       <div class="row c2">
-        <div class="card"><h3>سهم دیده‌شدن (Share of Voice)</h3><p class="hint">وزن‌دار با ارزش جایگاه · طبق فیلترهای بالا</p>${hbars(sov, b => color(b))}</div>
+        <div class="card"><h3>سهم دیده‌شدن (Share of Voice)</h3><p class="hint">${sovHint()}</p>${hbars(sov, b => color(b))}</div>
         <div class="card"><h3>ریسک رقابت در دسته‌های ای‌کامرس</h3><p class="hint">ریسک = سهم پایین دیجی‌کالا + قدرت رقیب اول + تعداد رقبا</p>
           <div class="cats">${cats.map(([key, c]) => `<div class="cat"><div class="ch"><b>${esc(c.fa)}</b>${c.core ? '<span class="tag-core">Core</span>' : ''}</div>${meter(c.risk, false, 'ریسک')}<span class="small ink2">سهم دیجی‌کالا ${pct(c.own_share)} · ${c.rivals.length} رقیب</span></div>`).join('') || empty('—')}</div></div>
       </div>`;
@@ -128,7 +146,7 @@
       const g = c.growth;
       const gt = c.sov_7d == null ? '<span class="muted">جدید</span>' : g == null ? '—' : `<span class="${g > 0 ? 'delta-up' : 'delta-dn'}">${g > 0 ? '+' : ''}${Math.round(g * 100)}%</span>`;
       return `<tr class="click" data-brand="${esc(b)}"><td>${brandCell(b)}</td><td>${esc(fa('level', c.level))}</td><td>${esc(fa('category', c.vertical))}</td>
-        <td class="num" data-s="${sov[b] || 0}">${pct(sov[b], 1)}</td><td class="num" data-s="${c.sov_vertical}">${pct(c.sov_vertical)}</td><td class="num">${gt}</td>
+        <td class="num" data-s="${sov[b] || 0}" title="${c.sov_ci ? `بازهٔ ۹۰٪: ${pct(c.sov_ci[0], 1)} تا ${pct(c.sov_ci[1], 1)}` : ''}">${pct(sov[b], 1)}${c.sov_ci && !F.cat && !F.dev ? `<div class="small muted">${pct(c.sov_ci[0], 1)}–${pct(c.sov_ci[1], 1)}</div>` : ''}</td><td class="num" data-s="${c.sov_vertical}">${pct(c.sov_vertical)}</td><td class="num">${gt}</td>
         <td class="num" data-s="${c.presence}">${pct(c.presence, 1)}</td><td class="num" data-s="${sites[b].size}">${sites[b].size}</td><td class="num" data-s="${ads[b]}">${ads[b]}</td><td class="num" data-s="${c.cr_new || 0}">${c.cr_new ? `<b style="color:${c.cr_new >= 0.5 * (c.cr_active || 1) ? 'var(--serious)' : 'var(--ink)'}">${c.cr_new}</b>` : '0'}<span class="muted">/${c.cr_active || 0}</span></td>
         <td data-s="${c.threat}">${c.level === 'own' ? '—' : meter(c.threat, false, 'تهدید')}</td><td>${chips(c.networks, 'network', 2)}</td><td>${chips(c.campaign_types, 'campaign', 2)}</td></tr>`;
     }).join('');
@@ -326,6 +344,7 @@
         <button class="btn" id="g-copy">کپی متن کریتیوها (CSV)</button></div>
       <div class="qfs">${quick}</div>
       ${body}</div>
+      ${unknownCard()}
       <div class="card"><h3>کریتیوهای پرعمر</h3><p class="hint">کریتیوی که روزهای بیشتری اجرا شده احتمالاً بازده خوبی برای رقیب دارد؛ مرجع خوبی برای بریف تیم کریتیو (سابقهٔ ۳۰ روز)</p>
       ${lr ? `<div class="tw"><table class="sortable"><thead><tr><th>برند</th><th>کریتیو</th><th class="sort">روز اجرا</th><th>اولین مشاهده</th><th>سایت</th></tr></thead><tbody>${lr}</tbody></table></div>` : empty('—')}</div>`;
   }
@@ -516,13 +535,13 @@
   // ---------------- 11. help & method
   function tabHelp() {
     const cov = Object.entries(D.coverage || {}).sort((a, b) => a[1].slots - b[1].slots).slice(0, 400);
-    const G = [['SOV (سهم دیده‌شدن)', 'سهم وزن‌دار هر برند از حضور تبلیغاتی برندهای ای‌کامرس. جایگاه‌های پاپ‌آپ، استیکی، هدر و بالای صفحه وزن بیشتری دارند.'],
+    const G = [['SOV (سهم دیده‌شدن)', 'تخمین سهم هر برند از نمایش واقعی تبلیغات برندهای ای‌کامرس. هر تبلیغ با ترافیک سایت (رتبهٔ Tranco)، سهم موبایل ۸۰٪ و دسکتاپ ۲۰٪، و ارزش جایگاه وزن می‌گیرد و بر تعداد بارهای اسکن همان سایت تقسیم می‌شود. یک ویجت نیتیو یک جایگاه حساب می‌شود، نه چند تبلیغ. پروفایل گرم در SOV نیست. عدد زیر هر SOV بازهٔ ۹۰٪ است (نمونه‌گیری دوباره از سایت‌ها). این SOV فقط تبلیغات نمایشی و نیتیو وب است: اپ، جستجو، اینستاگرام و تلگرام را شامل نمی‌شود.'],
       ['حضور (Presence)', 'درصد صفحه‌های اسکن‌شده‌ای که برند حداقل یک بار در آن‌ها دیده شده؛ نزدیک‌ترین تخمین به Impression Share.'],
       ['فشار (0 تا 100)', 'شلوغی تبلیغاتی یک سایت: اسلات در صفحه 30٪، تعداد تبلیغ‌دهنده 20٪، تراکم رقبا 25٪، جایگاه ممتاز 10٪، چرخش کریتیو 15٪.'],
       ['فرصت (0 تا 100)', 'دسترسی سایت 35٪ + فشار پایین 35٪ + حضور رقبا به‌عنوان اثبات مخاطب 15٪ + قابل خرید بودن 15٪.'],
       ['تهدید رقیب (0 تا 100)', 'SOV ورتیکال 35٪ + رشد نسبت به ۷ روز 20٪ + پوشش سایت‌ها 20٪ + تهاجمی بودن (ریتارگتینگ، جایگاه ممتاز، پروموشن) 25٪.'],
       ['ریسک دسته', 'سهم پایین دیجی‌کالا 50٪ + قدرت رقیب اول 30٪ + تعداد رقبا 20٪.'],
-      ['ریتارگتینگ', 'تبلیغ رقیبی که فقط در پروفایل «گرم» (بعد از بازدید از سایت رقبا) دیده شود، یا UTMهایی مثل retarget/dpa داشته باشد.'],
+      ['ریتارگتینگ', 'تبلیغ برندی که فقط در پروفایل «گرم» دیده شود و ربات قبل از اسکن از سایت همان برند بازدید کرده باشد، یا UTMهایی مثل retarget/dpa داشته باشد.'],
       ['هدف‌گیری مخاطب', 'UTMهایی مثل targeted/audience (مثلاً recommender_targeted یکتانت).'],
       ['کمپین (UTM)', 'هر مقدار یکتای utm_campaign برای یک برند. «تازه» یعنی این نام در ۳۱ روز گذشته دیده نشده بود. معنای کمپین (ریتارگتینگ، اقساط، فصلی و...) از نام کمپین، medium و content رمزگشایی می‌شود.'],
       ['کریتیو تازه', 'کریتیوی که امروز اولین بار دیده شد. اگر بیش از نیمی از کریتیوهای فعال یک رقیب تازه باشند، احتمالاً موج کمپین جدیدی شروع شده است.'],
