@@ -35,9 +35,10 @@
  "موبیت|adv_29085_3465660": {
   "first_seen": "2026-10-18",
   "days": [
-   "2026-11-14"
+   "2026-11-14",
+   "2026-12-06"
   ],
-  "last_seen": "2026-11-14",
+  "last_seen": "2026-12-06",
   "sites": [
    "alef.ir",
    "bahalmag.ir",
@@ -53,6 +54,7 @@
    "namnak.com",
    "nexload.ir",
    "ninisite.com",
+   "parsine.com",
    "setare.com",
    "tala.ir",
    "tarafdari.com",
@@ -271,9 +273,10 @@
  "یک لینک|pouya-tcpa-7mehr": {
   "first_seen": "2026-10-18",
   "days": [
-   "2026-11-15"
+   "2026-11-15",
+   "2026-12-06"
   ],
-  "last_seen": "2026-11-15",
+  "last_seen": "2026-12-06",
   "sites": [
    "alef.ir",
    "bahalmag.ir",
@@ -1549,14 +1552,17 @@
   ],
   "last_seen": "2026-12-06",
   "sites": [
+   "alef.ir",
    "bahalmag.ir",
    "entekhab.ir",
    "iranjib.ir",
    "jamaran.news",
    "khabarfoori.com",
    "khabaronline.ir",
+   "nexload.ir",
    "ninisite.com",
    "tala.ir",
+   "teh-dl.ir",
    "tgju.org"
   ]
  },
@@ -2144,6 +2150,7 @@
    "delgarm.com",
    "entekhab.ir",
    "iranjib.ir",
+   "khabaronline.ir",
    "ninisite.com",
    "tala.ir"
   ]

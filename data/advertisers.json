@@ -157,7 +157,7 @@
   "vertical": "digital",
   "level": "vertical",
   "source": "config",
-  "last_seen": "2026-11-14"
+  "last_seen": "2026-12-06"
  },
  "shahrsakhtafzar.com": {
   "name": "شهر سخت‌افزار",
@@ -521,7 +521,7 @@
   "vertical": "supermarket",
   "level": "vertical",
   "source": "config",
-  "last_seen": "2026-11-07"
+  "last_seen": "2026-12-06"
  },
  "snappfood.ir": {
   "name": "اسنپ‌فود",
@@ -1216,7 +1216,7 @@
   "level": "vertical",
   "source": "name-match",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-11-07"
+  "last_seen": "2026-12-06"
  },
  "jeanswest.ir": {
   "name": "جین‌وست",
@@ -1954,7 +1954,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-11-13"
+  "last_seen": "2026-12-06"
  },
  "t:12b0148d39": {
   "name": "نامشخص",
@@ -3472,7 +3472,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-11-18"
+  "last_seen": "2026-12-06"
  },
  "alpariclub.com": {
   "name": "آلپاری",
@@ -3932,7 +3932,7 @@
   "confidence": 0.6,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-11-17"
+  "last_seen": "2026-12-06"
  },
  "irancell.ir": {
   "name": "ایرانسل",
@@ -8608,7 +8608,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-25",
-  "last_seen": "2026-10-26"
+  "last_seen": "2026-12-06"
  },
  "t:4e9d812d7d": {
   "name": "بیمه",
@@ -9722,7 +9722,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-29",
-  "last_seen": "2026-11-14"
+  "last_seen": "2026-12-06"
  },
  "t:ca8c66bc1c": {
   "name": "هاست ایران",
@@ -10308,7 +10308,7 @@
   "confidence": 0.6,
   "source": "llm",
   "first_seen": "2026-10-30",
-  "last_seen": "2026-11-17"
+  "last_seen": "2026-12-06"
  },
  "t:ac5a285c48": {
   "name": "ایمی پدیا",
@@ -11876,7 +11876,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-11-01",
-  "last_seen": "2026-11-07"
+  "last_seen": "2026-12-06"
  },
  "t:0cac0ea22f": {
   "name": "تجهیزات شبکه و سرور",
@@ -13212,7 +13212,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-11-03",
-  "last_seen": "2026-11-17"
+  "last_seen": "2026-12-06"
  },
  "t:ee2011246e": {
   "name": "نامشخص",
@@ -16228,7 +16228,7 @@
   "confidence": 0.8,
   "source": "vision",
   "first_seen": "2026-11-17",
-  "last_seen": "2026-11-17"
+  "last_seen": "2026-12-06"
  },
  "t:7548f2c558": {
   "name": "محک",
@@ -17516,6 +17516,20 @@
   "message": "دریافت تسهیلات آنلاین تا ۴۰۰ میلیون تومان با افتتاح حساب در بانک دیجیتال ویپاد",
   "domain_guess": "wipod.ir",
   "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06",
+  "tries": 1,
+  "last_try": "2026-12-06"
+ },
+ "t:2f1fd3804e": {
+  "name": "های-جی",
+  "name_en": "Hie-Gi",
+  "vertical": "digital",
+  "level": "vertical",
+  "message": "هدفون بی‌سیم های-جی",
+  "domain_guess": null,
+  "confidence": 0.8,
   "source": "vision",
   "first_seen": "2026-12-06",
   "last_seen": "2026-12-06",
