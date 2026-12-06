@@ -705,7 +705,7 @@
   "first_seen": "2026-10-18",
   "size": "-",
   "network": "direct",
-  "last_seen": "2026-11-08"
+  "last_seen": "2026-12-06"
  },
  "pedal.ir|home|below_fold|display|mobile": {
   "first_seen": "2026-10-18",
@@ -735,7 +735,7 @@
   "first_seen": "2026-10-18",
   "size": "-",
   "network": "direct",
-  "last_seen": "2026-11-08"
+  "last_seen": "2026-12-06"
  },
  "pedal.ir|home|sticky|sticky_banner|desktop": {
   "first_seen": "2026-10-18",
@@ -2997,7 +2997,7 @@
   "first_seen": "2026-10-31",
   "size": "Custom ~390x840",
   "network": "unknown:app.gapify.ai",
-  "last_seen": "2026-11-17"
+  "last_seen": "2026-12-06"
  },
  "farsnews.ir|home|footer|display|mobile": {
   "first_seen": "2026-10-31",
@@ -3167,7 +3167,7 @@
   "first_seen": "2026-11-10",
   "size": "Custom ~350x330",
   "network": "yektanet",
-  "last_seen": "2026-11-12"
+  "last_seen": "2026-12-06"
  },
  "soft98.ir|home|below_fold|native|mobile": {
   "first_seen": "2026-11-10",
@@ -3267,13 +3267,13 @@
   "first_seen": "2026-11-14",
   "size": "Banner 468x60",
   "network": "direct",
-  "last_seen": "2026-11-18"
+  "last_seen": "2026-12-06"
  },
  "mojnews.com|home|sticky|sticky_banner|desktop": {
   "first_seen": "2026-11-14",
   "size": "Banner 468x60",
   "network": "direct",
-  "last_seen": "2026-11-18"
+  "last_seen": "2026-12-06"
  },
  "zoomon.ir|home|above_fold|display|desktop": {
   "first_seen": "2026-11-14",
@@ -3826,6 +3826,56 @@
   "last_seen": "2026-12-06"
  },
  "musics-fa.com|net|yektanet": {
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06"
+ },
+ "beytoote.com|home|header|native|mobile": {
+  "first_seen": "2026-12-06",
+  "size": "Native widget ×1",
+  "network": "mediaad_tapsell",
+  "last_seen": "2026-12-06"
+ },
+ "beytoote.com|home|header|display|mobile": {
+  "first_seen": "2026-12-06",
+  "size": "Custom ~370x190",
+  "network": "direct",
+  "last_seen": "2026-12-06"
+ },
+ "roozaneh.net|home|in_content|reportage|mobile": {
+  "first_seen": "2026-12-06",
+  "size": "-",
+  "network": "direct",
+  "last_seen": "2026-12-06"
+ },
+ "roozaneh.net|home|in_content|reportage|desktop": {
+  "first_seen": "2026-12-06",
+  "size": "-",
+  "network": "direct",
+  "last_seen": "2026-12-06"
+ },
+ "ettelaat.com|home|sticky|sticky_banner|desktop": {
+  "first_seen": "2026-12-06",
+  "size": "Banner 468x60",
+  "network": "direct",
+  "last_seen": "2026-12-06"
+ },
+ "aftabnews.ir|home|sticky|sticky_banner|desktop": {
+  "first_seen": "2026-12-06",
+  "size": "Banner 468x60",
+  "network": "direct",
+  "last_seen": "2026-12-06"
+ },
+ "jahannews.com|home|sidebar|native|desktop": {
+  "first_seen": "2026-12-06",
+  "size": "Native widget ×1",
+  "network": "mediaad_tapsell",
+  "last_seen": "2026-12-06"
+ },
+ "beytoote.com|net|mediaad_tapsell": {
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06"
+ },
+ "ecoiran.com|net|digiad": {
   "first_seen": "2026-12-06",
   "last_seen": "2026-12-06"
  }
