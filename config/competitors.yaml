@@ -6,6 +6,7 @@
 #   core      → رقیب مستقیم ای‌کامرس همه‌کاره / مارکت‌پلیس
 #   vertical  → رقیب در یک ورتیکال مشخص
 # domains: اگر مطمئن نیستید خالی بگذارید؛ names در متن کریتیو هم جست‌وجو می‌شوند.
+# text_match: false یعنی اسم برند یک کلمهٔ عام است (مثل «دیوار» یا «میلی») و فقط از روی دامنهٔ لندینگ شناخته می‌شود.
 # آخرین بازبینی: 2026-10 — دامنه‌هایی که با * علامت خورده‌اند تأیید مستقیم نشده‌اند.
 
 verticals:
@@ -60,7 +61,7 @@ brands:
   - {name: "تی‌سی‌شاپ", en: "TC Shop", level: core, vertical: marketplace, domains: [], names: ["تی سی شاپ", "تیسی شاپ", "tcshop"]}
   - {name: "آف‌چ", en: "Offch", level: core, vertical: marketplace, domains: [offch.com], names: ["آفچ", "آف چ"]}
   - {name: "تخفیفان", en: "Takhfifan", level: core, vertical: marketplace, domains: [takhfifan.com], names: ["تخفیفان"]}
-  - {name: "دیوار", en: "Divar", level: core, vertical: marketplace, domains: [divar.ir], names: ["دیوار"]}
+  - {name: "دیوار", en: "Divar", level: core, vertical: marketplace, domains: [divar.ir], names: ["دیوار"], text_match: false}
   - {name: "شیپور", en: "Sheypoor", level: core, vertical: marketplace, domains: [sheypoor.com], names: ["شیپور"]}
 
   # ================= digital
@@ -74,7 +75,7 @@ brands:
   - {name: "برتر دیجیتال", en: "Bartar Digital", level: vertical, vertical: digital, domains: [], names: ["برتردیجیتال", "برتر دیجیتال"]}
 
   # ================= home_appliances
-  - {name: "سل", en: "Sell.ir", level: vertical, vertical: home_appliances, domains: [sell.ir], names: ["فروشگاه سل"]}
+  - {name: "سل", en: "Sell.ir", level: vertical, vertical: home_appliances, domains: [sell.ir], names: ["فروشگاه سل"], text_match: false}
   - {name: "سرای ایرانیان", en: "Saraye Iranian", level: vertical, vertical: home_appliances, domains: [sarayeiranian.com], names: ["سرای‌ایرانیان", "سرای ایرانیان"]}
   - {name: "لوازم خونگی", en: "Lavazem Khonegi", level: vertical, vertical: home_appliances, domains: [lavazemkhonegi.com], names: ["لوازم‌خونگی", "لوازم خونگی"]}
   - {name: "اسنوا", en: "Snowa", level: vertical, vertical: home_appliances, domains: [snowa.ir], names: ["اسنوا"]}
@@ -92,7 +93,7 @@ brands:
   - {name: "میم گلد", en: "Mim Gold Gallery", level: vertical, vertical: jewelry, domains: [mimgoldgallery.com], names: ["میم‌گلد", "میم گلد"]}
 
   # ================= digital_gold
-  - {name: "میلی", en: "Milli", level: vertical, vertical: digital_gold, domains: [milli.gold], names: ["میلی گلد", "میلی‌گلد", "milli"]}
+  - {name: "میلی", en: "Milli", level: vertical, vertical: digital_gold, domains: [milli.gold], names: ["میلی گلد", "میلی‌گلد", "milli"], text_match: false}
   - {name: "ملی گلد", en: "Melli Gold", level: vertical, vertical: digital_gold, domains: [melligold.com], names: ["ملی‌گلد", "ملی گلد"]}
   - {name: "طلاسی", en: "Talasea", level: vertical, vertical: digital_gold, domains: [talasea.ir], names: ["طلا سی", "طلاسی"]}
   - {name: "داریک", en: "Daric", level: vertical, vertical: digital_gold, domains: [daric.gold], names: ["داریک گلد", "داریک"]}
@@ -114,7 +115,7 @@ brands:
   - {name: "بانی‌مد", en: "Banimode", level: vertical, vertical: fashion, domains: [banimode.com], names: ["بانی مد", "بانیمد", "بانی‌مد"]}
   - {name: "شیکسون", en: "Shixon", level: vertical, vertical: fashion, domains: [shixon.com], names: ["شیکسون"]}
   - {name: "چی بپوشم", en: "Chibepoosham", level: vertical, vertical: fashion, domains: [chibepoosham.com], names: ["چی‌بپوشم", "چی بپوشم"]}
-  - {name: "گراد", en: "Gerad", level: vertical, vertical: fashion, domains: [gerad.ir], names: ["گِراد"]}
+  - {name: "گراد", en: "Gerad", level: vertical, vertical: fashion, domains: [gerad.ir], names: ["گِراد"], text_match: false}
   - {name: "مدیکسو", en: "Modixo", level: vertical, vertical: fashion, domains: [modixo.ir], names: ["مدیکسو"]}
   - {name: "هاکوپیان", en: "Hacoupian", level: vertical, vertical: fashion, domains: [], names: ["هاکوپیان"]}
   - {name: "جین‌وست", en: "Jeanswest", level: vertical, vertical: fashion, domains: [], names: ["جین وست", "جین‌وست"]}
@@ -123,7 +124,7 @@ brands:
   - {name: "کاج شاپ", en: "Kajshop", level: vertical, vertical: beauty_health, domains: [kajshop.com], names: ["کاج‌شاپ", "کاج شاپ"]}
   - {name: "هومهر", en: "Homehr", level: vertical, vertical: beauty_health, domains: [homehr.ir], names: ["هو مهر", "هومهر"]}
   - {name: "ماکیاژ گالری", en: "Makyaj Gallery", level: vertical, vertical: beauty_health, domains: [makyajgallery.com], names: ["ماکیاژ گالری"]}
-  - {name: "سفیر", en: "Safir Stores", level: vertical, vertical: beauty_health, domains: [], names: ["سفیر استورز", "عطر سفیر"]}
+  - {name: "سفیر", en: "Safir Stores", level: vertical, vertical: beauty_health, domains: [], names: ["سفیر استورز", "عطر سفیر"], text_match: false}
   - {name: "عسل بانو", en: "Asalbanoo", level: vertical, vertical: beauty_health, domains: [asalbanooshop.com], names: ["عسل‌بانو", "عسل بانو"]}
   - {name: "داروکده", en: "Darukade", level: vertical, vertical: beauty_health, domains: [darukade.com], names: ["دارو کده", "داروکده"]}
   - {name: "عطرافشان", en: "Atrafshan", level: vertical, vertical: beauty_health, domains: [atrafshan.ir], names: ["عطر افشان", "عطرافشان"]}
@@ -134,7 +135,7 @@ brands:
   - {name: "مستر یدکی", en: "Mr Yadaki", level: vertical, vertical: auto, domains: [mryadaki.com], names: ["مستریدکی", "مستر یدکی"]}
   - {name: "یدک‌می", en: "Yadakme", level: vertical, vertical: auto, domains: [yadakme.com], names: ["یدک می", "یدک‌می"]}
   - {name: "همراه مکانیک", en: "Hamrah Mechanic", level: vertical, vertical: auto, domains: [hamrah-mechanic.com], names: ["همراه‌مکانیک", "همراه مکانیک"]}
-  - {name: "باما", en: "Bama", level: vertical, vertical: auto, domains: [bama.ir], names: ["باما"]}
+  - {name: "باما", en: "Bama", level: vertical, vertical: auto, domains: [bama.ir], names: ["باما"], text_match: false}
   - {name: "کارنامه", en: "Karnameh", level: vertical, vertical: auto, domains: [karnameh.com], names: ["کارنامه"]}
   - {name: "خودرو ۴۵", en: "Khodro45", level: vertical, vertical: auto, domains: [khodro45.com], names: ["خودرو45", "خودرو ۴۵"]}
 
@@ -159,13 +160,13 @@ brands:
   - {name: "هایپراستار", en: "Hyperstar", level: vertical, vertical: supermarket, domains: [], names: ["هایپر استار", "هایپراستار"]}
   - {name: "افق کوروش", en: "Ofogh Kourosh", level: vertical, vertical: supermarket, domains: [okcs.com], names: ["افق‌کوروش", "افق کوروش"]}
   - {name: "شهروند", en: "Shahrvand", level: vertical, vertical: supermarket, domains: [], names: ["فروشگاه شهروند"]}
-  - {name: "رفاه", en: "Refah", level: vertical, vertical: supermarket, domains: [], names: ["فروشگاه رفاه"]}
+  - {name: "رفاه", en: "Refah", level: vertical, vertical: supermarket, domains: [], names: ["فروشگاه رفاه"], text_match: false}
   - {name: "هایپرمی", en: "HyperMe", level: vertical, vertical: supermarket, domains: [], names: ["هایپر می", "هایپرمی"]}
 
   # ================= books_stationery
   - {name: "طاقچه", en: "Taaghche", level: vertical, vertical: books_stationery, domains: [taaghche.com], names: ["طاقچه"]}
   - {name: "کتابراه", en: "Ketabrah", level: vertical, vertical: books_stationery, domains: [ketabrah.ir], names: ["کتاب راه", "کتابراه"]}
-  - {name: "نوار", en: "Navaar", level: vertical, vertical: books_stationery, domains: [navaar.ir], names: ["اپ نوار"]}
+  - {name: "نوار", en: "Navaar", level: vertical, vertical: books_stationery, domains: [navaar.ir], names: ["اپ نوار"], text_match: false}
   - {name: "ایران کتاب", en: "Iran Ketab", level: vertical, vertical: books_stationery, domains: [iranketab.ir], names: ["ایرانکتاب", "ایران کتاب"]}
   - {name: "سی‌بوک", en: "30book", level: vertical, vertical: books_stationery, domains: [30book.com], names: ["30بوک", "سی بوک"]}
   - {name: "شهر کتاب آنلاین", en: "Shahr-e Ketab Online", level: vertical, vertical: books_stationery, domains: [shahreketabonline.com], names: ["شهرکتاب", "شهر کتاب"]}
@@ -174,7 +175,7 @@ brands:
   - {name: "ایران کمپینگ", en: "Iran Camping", level: vertical, vertical: sports_travel, domains: [irancamping.com], names: ["ایرانکمپینگ", "ایران کمپینگ"]}
   - {name: "نوید کمپ", en: "Navid Camp", level: vertical, vertical: sports_travel, domains: [navidcamp.com], names: ["نویدکمپ", "نوید کمپ"]}
   - {name: "کوهکده", en: "Koohkade", level: vertical, vertical: sports_travel, domains: [koohkade.com], names: ["کوه کده", "کوهکده"]}
-  - {name: "دومان", en: "Doman", level: vertical, vertical: sports_travel, domains: [edoman.ir], names: ["ای دومان"]}
+  - {name: "دومان", en: "Doman", level: vertical, vertical: sports_travel, domains: [edoman.ir], names: ["ای دومان"], text_match: false}
   - {name: "موج کوه", en: "Moje Kooh", level: vertical, vertical: sports_travel, domains: [mojekooh.com], names: ["موج‌کوه", "موج کوه"]}
 
   # ================= baby_kids
@@ -187,14 +188,14 @@ brands:
 
   # ================= fintech_bnpl (رقیب دیجی‌پی)
   - {name: "اسنپ‌پی", en: "SnappPay", level: vertical, vertical: fintech_bnpl, domains: [snapppay.ir], names: ["اسنپ پی", "اسنپ‌پی", "snapppay"]}
-  - {name: "تارا", en: "Tara", level: vertical, vertical: fintech_bnpl, domains: [tara360.ir], names: ["تارا ۳۶۰", "اعتبار تارا"]}
+  - {name: "تارا", en: "Tara", level: vertical, vertical: fintech_bnpl, domains: [tara360.ir], names: ["تارا ۳۶۰", "اعتبار تارا"], text_match: false}
   - {name: "ازکی‌وام", en: "Azkivam", level: vertical, vertical: fintech_bnpl, domains: [azkivam.com], names: ["ازکی وام", "ازکی‌وام"]}
   - {name: "لندو", en: "Lendo", level: vertical, vertical: fintech_bnpl, domains: [lendo.ir], names: ["لندو"]}
   - {name: "قسطا", en: "Ghesta", level: vertical, vertical: fintech_bnpl, domains: [ghesta.ir], names: ["قسطا"]}
   - {name: "ویپاد", en: "Vipad", level: vertical, vertical: fintech_bnpl, domains: [], names: ["وی‌پاد", "ویپاد"]}
   - {name: "بلوبانک", en: "Blu Bank", level: vertical, vertical: fintech_bnpl, domains: [blubank.com], names: ["بلو بانک", "بلوبانک"]}
   - {name: "ترب‌پی", en: "Torob Pay", level: vertical, vertical: fintech_bnpl, domains: [], names: ["ترب پی", "ترب‌پی"]}
-  - {name: "آپ", en: "Asan Pardakht (AP)", level: vertical, vertical: fintech_bnpl, domains: [asanpardakht.ir], names: ["آسان‌پرداخت", "آسان پرداخت"]}
+  - {name: "آپ", en: "Asan Pardakht (AP)", level: vertical, vertical: fintech_bnpl, domains: [asanpardakht.ir], names: ["آسان‌پرداخت", "آسان پرداخت"], text_match: false}
   - {name: "بازارپی", en: "Bazaar Pay", level: vertical, vertical: fintech_bnpl, domains: [bazaar-pay.ir], names: ["بازار پی", "بازارپی"]}
   - {name: "تکنوپی", en: "Technopay", level: vertical, vertical: fintech_bnpl, domains: [technopay.ir], names: ["تکنو پی", "تکنوپی"]}
 
@@ -205,5 +206,5 @@ digikala_sells: [marketplace, digital, home_appliances, jewelry, digital_gold, t
 auto_detect:
   competitor_verticals: [marketplace, digital, home_appliances, jewelry, digital_gold, toys, fashion, beauty_health, auto, tools, pet, supermarket, books_stationery, sports_travel, baby_kids, fintech_bnpl]
   # پروفایل «گرم» برای ریتارگتینگ: هر بار چند رقیب اصلی (چرخشی) بازدید می‌شوند
-  warm_from_levels: [core, vertical]
+  warm_from_levels: [own, core, vertical]   # own = دیجی‌کالا هم بازدید می‌شود تا ریتارگتینگ خودمان هم دیده شود
   warm_max_sites: 8
