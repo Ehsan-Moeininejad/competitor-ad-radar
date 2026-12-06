@@ -317,9 +317,10 @@
    "2026-11-15",
    "2026-11-16",
    "2026-11-17",
-   "2026-11-18"
+   "2026-11-18",
+   "2026-12-06"
   ],
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-06",
   "sites": [
    "soft98.ir"
   ]
@@ -361,9 +362,10 @@
    "2026-11-13",
    "2026-11-14",
    "2026-11-17",
-   "2026-11-18"
+   "2026-11-18",
+   "2026-12-06"
   ],
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-06",
   "sites": [
    "alef.ir",
    "bahalmag.ir",
@@ -397,9 +399,10 @@
    "2026-11-08",
    "2026-11-10",
    "2026-11-14",
-   "2026-11-18"
+   "2026-11-18",
+   "2026-12-06"
   ],
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-06",
   "sites": [
    "alef.ir",
    "bahalmag.ir",
@@ -812,14 +815,16 @@
  "دلکو صنعت|poya2209": {
   "first_seen": "2026-10-25",
   "days": [
-   "2026-11-09"
+   "2026-11-09",
+   "2026-12-06"
   ],
-  "last_seen": "2026-11-09",
+  "last_seen": "2026-12-06",
   "sites": [
    "delgarm.com",
    "entekhab.ir",
    "khabaronline.ir",
-   "ninisite.com"
+   "ninisite.com",
+   "tgju.org"
   ]
  },
  "ازکی‌وام|fix-tala": {
@@ -1205,9 +1210,10 @@
    "2026-11-14",
    "2026-11-15",
    "2026-11-16",
-   "2026-11-17"
+   "2026-11-17",
+   "2026-12-06"
   ],
-  "last_seen": "2026-11-17",
+  "last_seen": "2026-12-06",
   "sites": [
    "digikala.com",
    "ninisite.com"
@@ -1279,9 +1285,10 @@
    "2026-11-15",
    "2026-11-16",
    "2026-11-17",
-   "2026-11-18"
+   "2026-11-18",
+   "2026-12-06"
   ],
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-06",
   "sites": [
    "soft98.ir"
   ]
@@ -1536,9 +1543,10 @@
    "2026-11-15",
    "2026-11-16",
    "2026-11-17",
-   "2026-11-18"
+   "2026-11-18",
+   "2026-12-06"
   ],
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-06",
   "sites": [
    "bahalmag.ir",
    "entekhab.ir",
@@ -1564,13 +1572,15 @@
    "2026-11-15",
    "2026-11-16",
    "2026-11-17",
-   "2026-11-18"
+   "2026-11-18",
+   "2026-12-06"
   ],
-  "last_seen": "2026-11-18",
+  "last_seen": "2026-12-06",
   "sites": [
    "bahalmag.ir",
    "delgarm.com",
    "fardayetaze.ir",
+   "nexload.ir",
    "ninisite.com"
   ]
  },
@@ -1953,6 +1963,7 @@
   ],
   "last_seen": "2026-12-06",
   "sites": [
+   "alef.ir",
    "entekhab.ir",
    "etemadonline.com",
    "khabaronline.ir"
@@ -2126,7 +2137,12 @@
   ],
   "last_seen": "2026-12-06",
   "sites": [
-   "entekhab.ir"
+   "alef.ir",
+   "delgarm.com",
+   "entekhab.ir",
+   "iranjib.ir",
+   "ninisite.com",
+   "tala.ir"
   ]
  },
  "تکنوپی|Tapsell": {
@@ -2176,6 +2192,7 @@
   ],
   "last_seen": "2026-12-06",
   "sites": [
+   "alef.ir",
    "khabaronline.ir"
   ]
  },
@@ -2227,6 +2244,147 @@
   "last_seen": "2026-12-06",
   "sites": [
    "filmzi.com"
+  ]
+ },
+ "آوانید|2045": {
+  "first_seen": "2026-12-06",
+  "days": [
+   "2026-12-06"
+  ],
+  "last_seen": "2026-12-06",
+  "sites": [
+   "hamshahrionline.ir"
+  ]
+ },
+ "آوانید|2056": {
+  "first_seen": "2026-12-06",
+  "days": [
+   "2026-12-06"
+  ],
+  "last_seen": "2026-12-06",
+  "sites": [
+   "hamshahrionline.ir"
+  ]
+ },
+ "اکالا|general": {
+  "first_seen": "2026-12-06",
+  "days": [
+   "2026-12-06"
+  ],
+  "last_seen": "2026-12-06",
+  "sites": [
+   "bahalmag.ir"
+  ]
+ },
+ "آوانید|2043": {
+  "first_seen": "2026-12-06",
+  "days": [
+   "2026-12-06"
+  ],
+  "last_seen": "2026-12-06",
+  "sites": [
+   "khabarvarzeshi.com"
+  ]
+ },
+ "ایزی‌پی|p-tcpa": {
+  "first_seen": "2026-12-06",
+  "days": [
+   "2026-12-06"
+  ],
+  "last_seen": "2026-12-06",
+  "sites": [
+   "iranjib.ir"
+  ]
+ },
+ "یک لینک|pouya-tcpa-yeklink": {
+  "first_seen": "2026-12-06",
+  "days": [
+   "2026-12-06"
+  ],
+  "last_seen": "2026-12-06",
+  "sites": [
+   "ninisite.com"
+  ]
+ },
+ "توچال گلد|(بدون نام کمپین)": {
+  "first_seen": "2026-12-06",
+  "days": [
+   "2026-12-06"
+  ],
+  "last_seen": "2026-12-06",
+  "sites": [
+   "isignal.ir"
+  ]
+ },
+ "اکوگلد|click": {
+  "first_seen": "2026-12-06",
+  "days": [
+   "2026-12-06"
+  ],
+  "last_seen": "2026-12-06",
+  "sites": [
+   "isignal.ir"
+  ]
+ },
+ "ملی گلد|general0507": {
+  "first_seen": "2026-12-06",
+  "days": [
+   "2026-12-06"
+  ],
+  "last_seen": "2026-12-06",
+  "sites": [
+   "isignal.ir"
+  ]
+ },
+ "دوک شاپ|adv_132543_6632649": {
+  "first_seen": "2026-12-06",
+  "days": [
+   "2026-12-06"
+  ],
+  "last_seen": "2026-12-06",
+  "sites": [
+   "alef.ir",
+   "khabaronline.ir"
+  ]
+ },
+ "اسنوا|Autumn405": {
+  "first_seen": "2026-12-06",
+  "days": [
+   "2026-12-06"
+  ],
+  "last_seen": "2026-12-06",
+  "sites": [
+   "aftabnews.ir",
+   "alef.ir",
+   "ettelaat.com",
+   "hamshahrionline.ir",
+   "jamejamonline.ir",
+   "mojnews.com"
+  ]
+ },
+ "آوانید|2054": {
+  "first_seen": "2026-12-06",
+  "days": [
+   "2026-12-06"
+  ],
+  "last_seen": "2026-12-06",
+  "sites": [
+   "hamshahrionline.ir"
+  ]
+ },
+ "اسنپ‌پی|p-ad-14050914": {
+  "first_seen": "2026-12-06",
+  "days": [
+   "2026-12-06"
+  ],
+  "last_seen": "2026-12-06",
+  "sites": [
+   "bahalmag.ir",
+   "khabarfoori.com",
+   "khabaronline.ir",
+   "namnak.com",
+   "nexload.ir",
+   "teh-dl.ir"
   ]
  }
 }

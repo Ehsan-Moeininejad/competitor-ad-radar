@@ -187,7 +187,8 @@
   "name": "اسنوا",
   "vertical": "home_appliances",
   "level": "vertical",
-  "source": "config"
+  "source": "config",
+  "last_seen": "2026-12-06"
  },
  "pakshoma.com": {
   "name": "پاکشوما",
@@ -250,7 +251,7 @@
   "vertical": "digital_gold",
   "level": "vertical",
   "source": "config",
-  "last_seen": "2026-11-18"
+  "last_seen": "2026-12-06"
  },
  "talasea.ir": {
   "name": "طلاسی",
@@ -1283,7 +1284,7 @@
   "confidence": 0.98,
   "source": "vision",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-11-18"
+  "last_seen": "2026-12-06"
  },
  "pardisan-edu.com": {
   "name": "آموزشگاه زبان پردیسان",
@@ -1385,7 +1386,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-11-15"
+  "last_seen": "2026-12-06"
  },
  "zarpin.com": {
   "name": "زرپین",
@@ -1415,7 +1416,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-11-18"
+  "last_seen": "2026-12-06"
  },
  "tlyn.ir": {
   "name": "طالین",
@@ -1435,7 +1436,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-10-24"
+  "last_seen": "2026-12-06"
  },
  "megagpt.io": {
   "name": "بیمه دات کام",
@@ -1575,7 +1576,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-11-14"
+  "last_seen": "2026-12-06"
  },
  "t:4c0d708c10": {
   "name": "تبدیل",
@@ -1645,7 +1646,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-11-13"
+  "last_seen": "2026-12-06"
  },
  "t:3a80ca7177": {
   "name": "تبدیل",
@@ -2073,7 +2074,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-11-17"
+  "last_seen": "2026-12-06"
  },
  "berjismed.com": {
   "name": "برجیس",
@@ -2223,7 +2224,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-10-25"
+  "last_seen": "2026-12-06"
  },
  "tochal.gold": {
   "name": "توچال گلد",
@@ -2233,7 +2234,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-10-25"
+  "last_seen": "2026-12-06"
  },
  "tarhdokan.com": {
   "name": "طرح دکان",
@@ -2383,7 +2384,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-10-25"
+  "last_seen": "2026-12-06"
  },
  "farashenasa.ir": {
   "name": "فراشناسا",
@@ -2393,7 +2394,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-10-25"
+  "last_seen": "2026-12-06"
  },
  "irasam.ir": {
   "name": "رسام",
@@ -2403,7 +2404,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-10-25"
+  "last_seen": "2026-12-06"
  },
  "cafebazaar.ir": {
   "name": "آی کاپ (کافه بازار)",
@@ -2573,7 +2574,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-11-11"
+  "last_seen": "2026-12-06"
  },
  "t:dc8e838bf5": {
   "name": "فروش خودرو (خودرو45 / باما)",
@@ -2787,7 +2788,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-10-25"
+  "last_seen": "2026-12-06"
  },
  "systemgroup.net": {
   "name": "همکاران سیستم",
@@ -2927,7 +2928,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-11-18"
+  "last_seen": "2026-12-06"
  },
  "rsmta.ir": {
   "name": "راکستار ام تی ای",
@@ -2957,7 +2958,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-10-29"
+  "last_seen": "2026-12-06"
  },
  "zarrabkhaneh.ir": {
   "name": "ضرابخانه",
@@ -4521,7 +4522,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-11-13"
+  "last_seen": "2026-12-06"
  },
  "t:a34b2b9b4e": {
   "name": "نامشخص",
@@ -4611,7 +4612,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-11-07"
+  "last_seen": "2026-12-06"
  },
  "t:70ea321fd2": {
   "name": "ثبت فردا",
@@ -5023,7 +5024,7 @@
   "level": "vertical",
   "source": "name-match",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-10-30"
+  "last_seen": "2026-12-06"
  },
  "axon.me": {
   "name": "اکسون",
@@ -5183,7 +5184,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-10-25"
+  "last_seen": "2026-12-06"
  },
  "t:1f99237a35": {
   "name": "صندوق طلای مثقال",
@@ -5363,7 +5364,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-11-18"
+  "last_seen": "2026-12-06"
  },
  "t:8fdef83c85": {
   "name": "بای کیف",
@@ -5789,7 +5790,7 @@
   "confidence": 0.98,
   "source": "vision",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-11-15"
+  "last_seen": "2026-12-06"
  },
  "brand:میلی": {
   "name": "میلی",
@@ -6387,7 +6388,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-21",
-  "last_seen": "2026-11-06"
+  "last_seen": "2026-12-06"
  },
  "t:a7b82fc436": {
   "name": "هوم پلاس",
@@ -7457,7 +7458,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-24",
-  "last_seen": "2026-11-18"
+  "last_seen": "2026-12-06"
  },
  "lifewebco.com": {
   "name": "لایف وب",
@@ -7783,7 +7784,7 @@
   "confidence": 0.6,
   "source": "llm",
   "first_seen": "2026-10-24",
-  "last_seen": "2026-11-18"
+  "last_seen": "2026-12-06"
  },
  "t:52ac5718d9": {
   "name": "نامشخص",
@@ -7937,7 +7938,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-25",
-  "last_seen": "2026-10-26"
+  "last_seen": "2026-12-06"
  },
  "khobregan-sarmaye.com": {
   "name": "خبرگان سرمایه",
@@ -8647,7 +8648,7 @@
   "confidence": 0.88,
   "source": "llm",
   "first_seen": "2026-10-25",
-  "last_seen": "2026-11-17"
+  "last_seen": "2026-12-06"
  },
  "img:c53164cc247b1a": {
   "name": "همراه گلد",
@@ -8951,7 +8952,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-10-27",
-  "last_seen": "2026-11-08"
+  "last_seen": "2026-12-06"
  },
  "img:efe65e850e97b4": {
   "name": "ساماریفای",
@@ -10935,7 +10936,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-30",
-  "last_seen": "2026-11-18"
+  "last_seen": "2026-12-06"
  },
  "t:35d5be93ca": {
   "name": "آهن شیراز",
@@ -14129,7 +14130,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-11-08",
-  "last_seen": "2026-11-18"
+  "last_seen": "2026-12-06"
  },
  "t:bb2c97e173": {
   "name": "خودرو۴۵",
@@ -15785,7 +15786,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-11-15",
-  "last_seen": "2026-11-18"
+  "last_seen": "2026-12-06"
  },
  "baharoil.com": {
   "name": "روغن بهار",
@@ -16283,7 +16284,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-18"
+  "last_seen": "2026-12-06"
  },
  "t:8a2bd5dc60": {
   "name": "پرواز",
@@ -17429,6 +17430,66 @@
   "message": "خرید وسایل گرمایشی برای گرم کردن خانه از دیجی‌کالا",
   "domain_guess": "digikala.com",
   "confidence": 0.98,
+  "source": "vision",
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06"
+ },
+ "doukshop.ir": {
+  "name": "دوک شاپ",
+  "name_en": "Dook Shop",
+  "vertical": "home_appliances",
+  "level": "vertical",
+  "message": "تا ۱۵ درصد تخفیف رومیزی طرح گلستانه به مناسبت روز مادر",
+  "domain_guess": "dookshop.com",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06"
+ },
+ "img:3280e1a36233bc": {
+  "name": "مهان",
+  "name_en": "Mahan",
+  "vertical": "digital_gold",
+  "level": "none",
+  "message": "بازی کن و ۱۰۰ سوت طلا ببر",
+  "domain_guess": "mahan.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06"
+ },
+ "img:5d0b2bb1541512": {
+  "name": "پی اس پی اکسپرس",
+  "name_en": "PSP Express",
+  "vertical": "services",
+  "level": "none",
+  "message": "خدمات حمل و ترخیص بین‌المللی کالا از هر نقطه جهان",
+  "domain_guess": "psp.express",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06"
+ },
+ "img:c9a0b6e261dd48": {
+  "name": "الف",
+  "name_en": "Alef",
+  "vertical": "media",
+  "level": "none",
+  "message": "سفارش تبلیغات و دیده شدن در پایگاه خبری الف",
+  "domain_guess": "alef.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06"
+ },
+ "t:a23eff19bd": {
+  "name": "امیرپاسارگاد",
+  "name_en": "Amir Pasargad",
+  "vertical": "supermarket",
+  "level": "vertical",
+  "message": "گوشت چرخ شده مخلوط گوساله و گوسفند امیرپاسارگاد",
+  "domain_guess": "amirpasargad.com",
+  "confidence": 0.85,
   "source": "vision",
   "first_seen": "2026-12-06",
   "last_seen": "2026-12-06"

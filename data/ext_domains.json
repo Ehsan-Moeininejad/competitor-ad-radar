@@ -74,7 +74,8 @@
   "mehrnews.com",
   "akharinkhabar.ir",
   "digikala.com",
-  "rasekhoon.net"
+  "rasekhoon.net",
+  "nabzebourse.com"
  ],
  "birthday.taline.ir": [
   "tgju.org"
@@ -85,10 +86,12 @@
  "cafebazaar.ir": [
   "tgju.org",
   "footballi.net",
-  "rasekhoon.net"
+  "rasekhoon.net",
+  "isignal.ir"
  ],
  "agbr.ir": [
-  "tgju.org"
+  "tgju.org",
+  "isignal.ir"
  ],
  "shakhesban.com": [
   "tgju.org"
@@ -309,7 +312,8 @@
   "aftabnews.ir",
   "jamejamonline.ir",
   "yjc.ir",
-  "asriran.com"
+  "asriran.com",
+  "nabzebourse.com"
  ],
  "panel.triboon.net": [
   "alef.ir"
@@ -335,7 +339,8 @@
  ],
  "estelamonline.net": [
   "alef.ir",
-  "khabaronline.ir"
+  "khabaronline.ir",
+  "nabzebourse.com"
  ],
  "khabarforiarzdigital.net": [
   "alef.ir"
@@ -376,7 +381,8 @@
  "eghtesadnews.com": [
   "alef.ir",
   "ecoiran.com",
-  "donya-e-eqtesad.com"
+  "donya-e-eqtesad.com",
+  "financialtribune.com"
  ],
  "irchem.ir": [
   "alef.ir",
@@ -448,7 +454,8 @@
  ],
  "webpoosh.com": [
   "hamshahrionline.ir",
-  "khabaronline.ir"
+  "khabaronline.ir",
+  "parsine.com"
  ],
  "atinogroup.com": [
   "hamshahrionline.ir"
@@ -502,7 +509,8 @@
  ],
  "chartiran.com": [
   "hamshahrionline.ir",
-  "ilna.ir"
+  "ilna.ir",
+  "nabzebourse.com"
  ],
  "janebi.com": [
   "hamshahrionline.ir",
@@ -533,7 +541,8 @@
   "hamshahrionline.ir",
   "ettelaat.com",
   "aftabnews.ir",
-  "mojnews.com"
+  "mojnews.com",
+  "nabzebourse.com"
  ],
  "bitpin.ir": [
   "hamshahrionline.ir",
@@ -936,7 +945,8 @@
   "jamejamonline.ir"
  ],
  "hasanzadefinance.com": [
-  "ensafnews.com"
+  "ensafnews.com",
+  "nabzebourse.com"
  ],
  "lyamclinic.com": [
   "ensafnews.com"
@@ -1074,7 +1084,8 @@
   "alanchand.com"
  ],
  "play.google.com": [
-  "alanchand.com"
+  "alanchand.com",
+  "isignal.ir"
  ],
  "bimebazar.com": [
   "rokna.net",
@@ -1257,7 +1268,8 @@
  ],
  "myket.ir": [
   "kojaro.com",
-  "footballi.net"
+  "footballi.net",
+  "isignal.ir"
  ],
  "join": [
   "iranjib.ir"
@@ -1750,7 +1762,8 @@
   "didbaniran.ir"
  ],
  "tgju.org": [
-  "didbaniran.ir"
+  "didbaniran.ir",
+  "nabzebourse.com"
  ],
  "filimo.goposhti.com": [
   "filimo.com"
@@ -1787,31 +1800,37 @@
  ],
  "click.adtrace.io": [
   "digikala.com",
-  "drsaina.com"
+  "drsaina.com",
+  "mobile.ir"
  ],
  "dengroup.org": [
   "ecoiran.com",
   "donya-e-eqtesad.com"
  ],
  "donya-e-eqtesad.com": [
-  "ecoiran.com"
+  "ecoiran.com",
+  "financialtribune.com"
  ],
  "financialtribune.com": [
   "ecoiran.com",
   "donya-e-eqtesad.com"
  ],
  "events.donya-e-eqtesad.com": [
-  "ecoiran.com"
+  "ecoiran.com",
+  "financialtribune.com"
  ],
  "donyayebourse.com": [
-  "ecoiran.com"
+  "ecoiran.com",
+  "financialtribune.com"
  ],
  "tejaratefarda.com": [
   "ecoiran.com",
-  "donya-e-eqtesad.com"
+  "donya-e-eqtesad.com",
+  "financialtribune.com"
  ],
  "book.donya-e-eqtesad.com": [
-  "ecoiran.com"
+  "ecoiran.com",
+  "financialtribune.com"
  ],
  "deic.vc": [
   "ecoiran.com",
@@ -1872,7 +1891,8 @@
   "techrato.com"
  ],
  "ecoiran.com": [
-  "donya-e-eqtesad.com"
+  "donya-e-eqtesad.com",
+  "financialtribune.com"
  ],
  "maanapp.ir": [
   "drsaina.com"
@@ -1881,9 +1901,74 @@
   "drsaina.com"
  ],
  "ecunion.ir": [
-  "drsaina.com"
+  "drsaina.com",
+  "chartix.ir"
  ],
  "wa.me": [
   "bitfa.io"
+ ],
+ "plus.google.com": [
+  "financialtribune.com"
+ ],
+ "lms.donya-e-eqtesad.com": [
+  "financialtribune.com"
+ ],
+ "arzdigital.com": [
+  "nabzebourse.com"
+ ],
+ "chartixacademy.ir": [
+  "chartix.ir"
+ ],
+ "jobinja.ir": [
+  "chartix.ir"
+ ],
+ "kiandigital.com": [
+  "isignal.ir"
+ ],
+ "r.saraf.app": [
+  "isignal.ir"
+ ],
+ "zarpay24.com": [
+  "isignal.ir"
+ ],
+ "inv.charisma.ir": [
+  "isignal.ir"
+ ],
+ "abantether.com": [
+  "isignal.ir"
+ ],
+ "charisma.ir": [
+  "isignal.ir"
+ ],
+ "sibapp.com": [
+  "isignal.ir"
+ ],
+ "app-star.store": [
+  "isignal.ir"
+ ],
+ "partdp.ir": [
+  "isignal.ir"
+ ],
+ "beta-follower.ir": [
+  "asriran.com"
+ ],
+ "smoothie.tavoos.net": [
+  "ecoiran.com",
+  "donya-e-eqtesad.com"
+ ],
+ "talkieweb.com": [
+  "sena.ir"
+ ],
+ "sena-golf.com": [
+  "sena.ir"
+ ],
+ "granfondonationalseries.com": [
+  "sena.ir"
+ ],
+ "senaindustrial.com": [
+  "sena.ir"
+ ],
+ "senanetworks.com": [
+  "sena.ir"
  ]
 }
