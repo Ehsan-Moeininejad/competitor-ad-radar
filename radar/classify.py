@@ -105,7 +105,7 @@ def clean_title(t: str) -> str:
     t = norm_text(t or "")
     for _ in range(2):
         t = TITLE_TAIL.sub("", t).strip()
-    return "" if (len(t) < 3 or JUNK_TITLE.match(t)) else t
+    return "" if (len(t) < 3 or JUNK_TITLE.match(t.replace("\u200c", " ").strip())) else t
 
 
 def asset_id(img: str) -> str:

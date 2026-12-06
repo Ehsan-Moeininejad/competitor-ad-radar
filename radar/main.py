@@ -71,8 +71,12 @@ def scan(llm):
         per[p["domain"]]["ok"] |= bool(p.get("ok"))
     for o in obs:
         per[o["domain"]]["ads"] += 1
+    from crawl import valid_move
+    for d, e in reg.items():                            # forget wrong moves remembered by older versions (irna.ir → irna.com)
+        if e.get("host") and not valid_move(d, e["host"]):
+            e.pop("host")
     for d, h in (res.get("resolved") or {}).items():   # remember where moved sites live now
-        if d in reg and h:
+        if d in reg and h and valid_move(d, h):
             reg[d]["host"] = h
     publishers.update_after_scan(reg, dict(per))
     # links between publishers feed weekly discovery

@@ -20,6 +20,16 @@ from util import DATA, domain_of, load_yaml, root_domain, settings, today
 
 log = logging.getLogger("radar")
 DETECT_JS = (Path(__file__).parent / "detect.js").read_text(encoding="utf-8")
+def valid_move(domain: str, host) -> bool:
+    """A remembered new home is trusted only if it keeps the name and goes .com/.net/.io → .ir (or just adds www)."""
+    if not host:
+        return False
+    d, h = root_domain(domain), root_domain(host)
+    if d == h:
+        return True
+    return d.split(".")[0] == h.split(".")[0] and h.endswith(".ir") and not d.endswith(".ir")
+
+
 NET_ERR = re.compile(r"ERR_NAME_NOT_RESOLVED|ERR_CONNECTION_REFUSED|ERR_CONNECTION_RESET|ERR_CONNECTION_CLOSED|ERR_CERT|ERR_SSL|Timeout|ERR_TIMED_OUT|ERR_ADDRESS_UNREACHABLE")
 URL_RE = re.compile(r"https?://[^\s\"'<>\\]+")
 ADPATH_RE = re.compile(r"/(ads?|adserver|adserve|banner|banners|serve|creative|impression|imp|vast|vpaid|delivery|bid|rtb|click)(/|\?|\.|$)", re.I)
@@ -122,19 +132,20 @@ class Crawler:
                         return
                     try:
                         site = dict(site)
-                        host = site.get("host") or site["domain"]
+                        host = site.get("host") if valid_move(site["domain"], site.get("host")) else site["domain"]
                         for si, sess in enumerate(list(ctxs)):
                             urls = ["https://" + host + "/"] + list(site.get("pages") or [])[:2]
                             home = await safe_page(sess, {**site, "host": host}, urls[0], "home")
                             if si == 0 and not home.get("ok") and NET_ERR.search(home.get("error") or ""):
                                 # the domain may have moved (e.g. varzesh3.com → varzesh3.ir): try the usual alternatives once
                                 alt = await self._resolve(ctxs[sess], host)
-                                if alt:
+                                if alt and valid_move(site["domain"], alt):
                                     log.info("domain moved: %s → %s", host, alt)
                                     host = alt
                                     results["resolved"][site["domain"]] = alt
                                     home = await safe_page(sess, {**site, "host": host}, "https://" + host + "/", "home")
-                            elif si == 0 and home.get("ok") and home.get("host") and root_domain(home["host"]) != root_domain(host):
+                            elif si == 0 and home.get("ok") and home.get("host") and root_domain(home["host"]) != root_domain(host) \
+                                    and valid_move(site["domain"], home["host"]):
                                 results["resolved"][site["domain"]] = home["host"]   # redirected to a new domain
                             results["pages"].append(home)
                             n_inner = int(self.s.get("inner_pages", 1))
@@ -166,7 +177,8 @@ class Crawler:
         """Find where a site lives now: www., the .ir / .com twin, then follow redirects. Returns the working host or None."""
         base = host.removeprefix("www.")
         label, tld = base.rsplit(".", 1) if "." in base else (base, "")
-        cands = ["www." + base] + [h for t in ("ir", "com") if t != tld for h in (f"{label}.{t}", f"www.{label}.{t}")]
+        # only ever move TOWARD .ir (Iranian sites left .com/.net/.io); an .ir site's .com twin is usually someone else's or parked
+        cands = ["www." + base] + ([f"{label}.ir", f"www.{label}.ir"] if tld != "ir" else [])
         page = await ctx.new_page()
         try:
             for h in cands:
@@ -243,14 +255,19 @@ class Crawler:
                 await page.wait_for_timeout(450)
             await page.evaluate("window.scrollTo(0,0)")
             await page.wait_for_timeout(int(self.s.get("settle_sec", 6)) * 1000)
-            try:
-                out = await asyncio.wait_for(page.evaluate(DETECT_JS, self.js_cfg), timeout=40)
-            except Exception as e:  # noqa: BLE001
-                if "context was destroyed" not in str(e) and "navigat" not in str(e).lower():
-                    raise
-                await page.wait_for_timeout(3000)
-                rec["host"] = domain_of(page.url)
-                out = await asyncio.wait_for(page.evaluate(DETECT_JS, self.js_cfg), timeout=40)
+            for attempt in range(3):   # sites that redirect or reload after load destroy the JS context: wait and retry
+                try:
+                    out = await asyncio.wait_for(page.evaluate(DETECT_JS, self.js_cfg), timeout=40)
+                    break
+                except Exception as e:  # noqa: BLE001
+                    if attempt == 2 or ("context was destroyed" not in str(e) and "navigat" not in str(e).lower()):
+                        raise
+                    try:
+                        await page.wait_for_load_state("load", timeout=15000)
+                    except Exception:  # noqa: BLE001
+                        pass
+                    await page.wait_for_timeout(2500 * (attempt + 1))
+                    rec["host"] = domain_of(page.url)
             rec["ok"] = (rec["status"] or 200) < 400
             pg = out["page"]
             rec.update({"title": pg["title"], "vw": pg["vw"], "vh": pg["vh"], "page_h": pg["pageH"],

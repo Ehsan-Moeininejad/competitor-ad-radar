@@ -1,5 +1,6 @@
 """Advertiser identification & competitor classification (rules first, free LLM second, vision for image-only ads)."""
 import logging
+import re
 
 from llm import b64_file
 from util import DATA, read_json, sha, today, write_json
@@ -12,6 +13,14 @@ VERT_KEYS = list(_ly("competitors.yaml").get("verticals", {}).keys()) or ["other
 
 NET_NAMES = {v.get("fa", k) for k, v in (_ly("ad_networks.yaml").get("networks") or {}).items()} | {
     "یکتانت", "Yektanet", "مدیااد", "تپسل", "Tapsell", "Mediaad", "ای ادز", "A-Ads", "دیجی‌اد", "کاپریلا", "ادیوری"}
+
+
+UNKNOWN_NAMES = {"ناشناس", "نامشخص", "نامعلوم", "unknown", "none", "na", "", "-", "تبلیغدهندهنامشخص"}
+
+
+def canon(name) -> str:
+    """Spelling-insensitive key: drops spaces, ZWNJ and dashes, unifies ی/ي and ک/ك."""
+    return re.sub(r"[\s\u200c\u200f\-_.]+", "", str(name or "")).replace("ي", "ی").replace("ك", "ک").lower()
 
 
 def _labels():
@@ -150,6 +159,7 @@ def enrich(obs: list, brands, llm, max_llm_batches: int = 6, max_vision: int = 3
     # unidentified entries are retried on the next run (they're cheap to re-ask), identified ones are kept
     write_json(ADV, {k: v for k, v in reg.items() if v.get("source") != "none"})
     # 6) stamp observations
+    names = {canon(b["name"]): b["name"] for b in brands.brands}   # config spelling wins
     for o in obs:
         if o.get("label_src") == "manual":
             continue
@@ -162,6 +172,9 @@ def enrich(obs: list, brands, llm, max_llm_batches: int = 6, max_vision: int = 3
             o["level"] = "unknown"
         o["level"] = e.get("level") or o.get("level") or "unknown"
         o["vertical"] = e.get("vertical") or o.get("vertical") or "other"
+        if canon(o["brand"]) in UNKNOWN_NAMES:   # a model answering «ناشناس» is not a brand
+            o["brand"], o["level"], o["vertical"] = "نامشخص", "none", "other"
+        o["brand"] = names.setdefault(canon(o["brand"]), o["brand"])   # اسنپ‌پی = اسنپ پی = اسنپپی
         if o["brand"] in NET_NAMES:          # the network advertising itself: not a market player
             o["brand"], o["level"], o["vertical"] = "تبلیغ خود شبکه", "none", "other"
         if o.get("category") in (None, "", "other"):
