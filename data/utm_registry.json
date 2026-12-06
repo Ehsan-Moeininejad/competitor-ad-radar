@@ -420,9 +420,10 @@
    "2026-11-10",
    "2026-11-11",
    "2026-11-15",
-   "2026-11-17"
+   "2026-11-17",
+   "2026-12-06"
   ],
-  "last_seen": "2026-11-17",
+  "last_seen": "2026-12-06",
   "sites": [
    "khabaronline.ir"
   ]
@@ -1964,6 +1965,7 @@
   "last_seen": "2026-12-06",
   "sites": [
    "alef.ir",
+   "bahalmag.ir",
    "entekhab.ir",
    "etemadonline.com",
    "khabaronline.ir"
@@ -2138,6 +2140,7 @@
   "last_seen": "2026-12-06",
   "sites": [
    "alef.ir",
+   "bahalmag.ir",
    "delgarm.com",
    "entekhab.ir",
    "iranjib.ir",
@@ -2203,7 +2206,8 @@
   ],
   "last_seen": "2026-12-06",
   "sites": [
-   "etemadonline.com"
+   "etemadonline.com",
+   "tala.ir"
   ]
  },
  "ایکس ویژن|gta vi xvision": {
@@ -2356,10 +2360,14 @@
   "sites": [
    "aftabnews.ir",
    "alef.ir",
+   "entekhab.ir",
    "ettelaat.com",
    "hamshahrionline.ir",
    "jamejamonline.ir",
-   "mojnews.com"
+   "khabarfoori.com",
+   "khabaronline.ir",
+   "mojnews.com",
+   "namnak.com"
   ]
  },
  "آوانید|2054": {
@@ -2385,6 +2393,17 @@
    "namnak.com",
    "nexload.ir",
    "teh-dl.ir"
+  ]
+ },
+ "دیجی‌کالا|native-m-bf405": {
+  "first_seen": "2026-12-06",
+  "days": [
+   "2026-12-06"
+  ],
+  "last_seen": "2026-12-06",
+  "sites": [
+   "bahalmag.ir",
+   "iranjib.ir"
   ]
  }
 }

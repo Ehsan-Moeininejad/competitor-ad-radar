@@ -1155,7 +1155,7 @@
   "first_seen": "2026-10-18",
   "size": "Custom ~200x120",
   "network": "yektanet",
-  "last_seen": "2026-11-18"
+  "last_seen": "2026-12-06"
  },
  "tala.ir|home|header|display|mobile": {
   "first_seen": "2026-10-18",
@@ -1323,7 +1323,7 @@
   "first_seen": "2026-10-18",
   "size": "Leaderboard 728x90",
   "network": "yektanet",
-  "last_seen": "2026-11-18"
+  "last_seen": "2026-12-06"
  },
  "darooyab.ir|home|header|display|mobile": {
   "first_seen": "2026-10-18",
@@ -1973,7 +1973,7 @@
   "first_seen": "2026-10-18",
   "size": "Custom ~200x120",
   "network": "yektanet",
-  "last_seen": "2026-11-17"
+  "last_seen": "2026-12-06"
  },
  "entekhab.ir|home|above_fold|display|mobile": {
   "first_seen": "2026-10-18",
@@ -2673,7 +2673,7 @@
   "first_seen": "2026-10-20",
   "size": "Custom ~140x80",
   "network": "direct",
-  "last_seen": "2026-11-18"
+  "last_seen": "2026-12-06"
  },
  "alef.ir|home|popup|interstitial|mobile": {
   "first_seen": "2026-10-20",
@@ -3065,7 +3065,7 @@
   "first_seen": "2026-11-03",
   "size": "Square 250x250",
   "network": "direct",
-  "last_seen": "2026-11-18"
+  "last_seen": "2026-12-06"
  },
  "modireweb.com|home|header|display|mobile": {
   "first_seen": "2026-11-03",
@@ -3093,7 +3093,7 @@
  },
  "fararu.com|net|digiad": {
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-17"
+  "last_seen": "2026-12-06"
  },
  "shahraranews.ir|home|above_fold|video|desktop": {
   "first_seen": "2026-11-05",
@@ -3765,6 +3765,30 @@
  },
  "asriran.com|net|digiad": {
   "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06"
+ },
+ "dailytec.ir|home|sidebar|display|mobile": {
+  "first_seen": "2026-12-06",
+  "size": "Custom ~60x20",
+  "network": "direct",
+  "last_seen": "2026-12-06"
+ },
+ "dailytec.ir|home|sidebar|display|desktop": {
+  "first_seen": "2026-12-06",
+  "size": "Custom ~60x20",
+  "network": "direct",
+  "last_seen": "2026-12-06"
+ },
+ "zoomg.ir|home|sticky|sticky_banner|mobile": {
+  "first_seen": "2026-12-06",
+  "size": "Wide banner ~390x50",
+  "network": "direct",
+  "last_seen": "2026-12-06"
+ },
+ "khabarfoori.com|home|header|native|desktop": {
+  "first_seen": "2026-12-06",
+  "size": "Native widget ×1",
+  "network": "yektanet",
   "last_seen": "2026-12-06"
  }
 }
