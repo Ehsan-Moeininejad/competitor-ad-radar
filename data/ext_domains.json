@@ -763,7 +763,8 @@
   "par30games.net"
  ],
  "resolve": [
-  "par30games.net"
+  "par30games.net",
+  "sarzamindownload.com"
  ],
  "khabargardoon.ir": [
   "etemadonline.com"
@@ -2308,5 +2309,17 @@
  ],
  "appleidgold.com": [
   "techrato.com"
+ ],
+ "anyja.ir": [
+  "sarzamindownload.com"
+ ],
+ "greenskin.ir": [
+  "sarzamindownload.com"
+ ],
+ "cdn.hostdl.co": [
+  "yasdl.com"
+ ],
+ "khastany.ir": [
+  "yasdl.com"
  ]
 }
