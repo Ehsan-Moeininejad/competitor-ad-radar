@@ -278,7 +278,7 @@
   "vertical": "digital_gold",
   "level": "vertical",
   "source": "config",
-  "last_seen": "2026-12-06"
+  "last_seen": "2026-12-08"
  },
  "zariran.com": {
   "name": "زرایران",
@@ -521,7 +521,7 @@
   "vertical": "supermarket",
   "level": "vertical",
   "source": "config",
-  "last_seen": "2026-12-06"
+  "last_seen": "2026-12-08"
  },
  "snappfood.ir": {
   "name": "اسنپ‌فود",
@@ -655,7 +655,7 @@
   "vertical": "fintech_bnpl",
   "level": "vertical",
   "source": "config",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "azkivam.com": {
   "name": "ازکی‌وام",
@@ -1224,7 +1224,7 @@
   "level": "vertical",
   "source": "name-match",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "brand:جین‌وست": {
   "name": "جین‌وست",
@@ -1232,7 +1232,7 @@
   "level": "vertical",
   "source": "name-match",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-11-18"
+  "last_seen": "2026-12-08"
  },
  "brand:دیجی‌کالا": {
   "name": "دیجی‌کالا",
@@ -2664,7 +2664,7 @@
   "confidence": 0.85,
   "source": "vision",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "t:3a52be1356": {
   "name": "پیامک خونه",
@@ -3008,7 +3008,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-11-17"
+  "last_seen": "2026-12-08"
  },
  "clickaval.com": {
   "name": "کلیک اول",
@@ -3158,7 +3158,7 @@
   "confidence": 0.5,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "vibe.ir": {
   "name": "وایب",
@@ -3552,7 +3552,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "sigmatec.ir": {
   "name": "سیگما",
@@ -7382,7 +7382,7 @@
   "level": "own",
   "source": "name-match",
   "first_seen": "2026-10-23",
-  "last_seen": "2026-11-14"
+  "last_seen": "2026-12-08"
  },
  "t:c61a523c01": {
   "name": "زرین",
@@ -7938,7 +7938,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "khobregan-sarmaye.com": {
   "name": "خبرگان سرمایه",
@@ -8028,7 +8028,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "jamilian.net": {
   "name": "دکتر جمیلیان",
@@ -9682,7 +9682,7 @@
   "confidence": 0.6,
   "source": "llm",
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "t:786617d874": {
   "name": "هاست ایران",
@@ -11342,7 +11342,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-30",
-  "last_seen": "2026-11-18"
+  "last_seen": "2026-12-08"
  },
  "t:71f7634fe4": {
   "name": "کاریزما",
@@ -12566,7 +12566,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-11-02",
-  "last_seen": "2026-11-18"
+  "last_seen": "2026-12-08"
  },
  "nokhod.me": {
   "name": "نخود",
@@ -12586,7 +12586,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-11-02",
-  "last_seen": "2026-12-06"
+  "last_seen": "2026-12-08"
  },
  "img:e293b00a735dec": {
   "name": "دیجی‌پی",
@@ -12652,7 +12652,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-11-02",
-  "last_seen": "2026-12-06"
+  "last_seen": "2026-12-08"
  },
  "t:dd356bba69": {
   "name": "نامشخص",
@@ -13050,7 +13050,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-11-02",
-  "last_seen": "2026-12-06"
+  "last_seen": "2026-12-08"
  },
  "img:0c14feb35148da": {
   "name": "ازکی‌وام",
@@ -13262,7 +13262,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "t:ef15211a96": {
   "name": "کاریزما",
@@ -13900,7 +13900,7 @@
   "confidence": 0.85,
   "source": "vision",
   "first_seen": "2026-11-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "t:90457680d6": {
   "name": "توچال گلد",
@@ -13980,7 +13980,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-11-08",
-  "last_seen": "2026-12-06"
+  "last_seen": "2026-12-08"
  },
  "t:5a8b798f9b": {
   "name": "ایران تندر",
@@ -14130,7 +14130,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-11-08",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "t:bb2c97e173": {
   "name": "خودرو۴۵",
@@ -15786,7 +15786,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-11-15",
-  "last_seen": "2026-12-06"
+  "last_seen": "2026-12-08"
  },
  "baharoil.com": {
   "name": "روغن بهار",
@@ -15896,7 +15896,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-11-15",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "t:233f4620e8": {
   "name": "فیروزه",
@@ -15920,7 +15920,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-11-15",
-  "last_seen": "2026-11-18"
+  "last_seen": "2026-12-08"
  },
  "t:746cedda55": {
   "name": "فیروزه",
@@ -16352,7 +16352,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "hooshemasnoei.com": {
   "name": "هوش مصنوعی",
@@ -16642,7 +16642,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "t:7fd8ca4ed4": {
   "name": "بیمه خاورمیانه",
@@ -17072,7 +17072,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  "t:3d471c805f": {
   "name": "نامشخص",
@@ -17737,6 +17737,232 @@
   "level": "none",
   "message": "مشاوره خرید و فروش دلار و ارزهای دیجیتال در سرمایکس",
   "domain_guess": "sarmayex.com",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "tries": 1,
+  "last_try": "2026-12-08"
+ },
+ "iranianbotik.ir": {
+  "name": "دیجی‌پی",
+  "vertical": "fintech_bnpl",
+  "level": "own",
+  "source": "name-match",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ "as:cbb3c470-f9c1-4b99-89bb-3526e13c97fb--bf8beea9": {
+  "name": "تبدیل",
+  "name_en": "Tabdil",
+  "vertical": "crypto_finance",
+  "level": "none",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "tries": 1,
+  "last_try": "2026-12-08"
+ },
+ "as:native2--aff6b905": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "fintech_bnpl",
+  "level": "vertical",
+  "confidence": 0.25,
+  "source": "llm",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "tries": 1,
+  "last_try": "2026-12-08"
+ },
+ "as:image--2cc4d9c1": {
+  "name": "پارمیس",
+  "name_en": "Parmis",
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "tries": 1,
+  "last_try": "2026-12-08"
+ },
+ "as:640x1136_sarmayegozar_noncta--d65510d0": {
+  "name": "اینوی",
+  "name_en": "Invy",
+  "vertical": "crypto_finance",
+  "level": "none",
+  "confidence": 0.85,
+  "source": "llm",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "tries": 1,
+  "last_try": "2026-12-08"
+ },
+ "as:600x400--91f7a8fd": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.25,
+  "source": "llm",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "tries": 1,
+  "last_try": "2026-12-08"
+ },
+ "sakkoo.ir": {
+  "name": "سکو",
+  "name_en": "Sakkoo",
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.9,
+  "source": "llm",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "tries": 1,
+  "last_try": "2026-12-08"
+ },
+ "as:wheel_640x360_white--ac7a2895": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "crypto_finance",
+  "level": "none",
+  "confidence": 0.25,
+  "source": "llm",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "tries": 1,
+  "last_try": "2026-12-08"
+ },
+ "as:1000074036--13c7d3c2": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "crypto_finance",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "tries": 1,
+  "last_try": "2026-12-08"
+ },
+ "t:30101f7f76": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "beauty_health",
+  "level": "vertical",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "tries": 1,
+  "last_try": "2026-12-08"
+ },
+ "t:17b5dd9ade": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "beauty_health",
+  "level": "vertical",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "tries": 1,
+  "last_try": "2026-12-08"
+ },
+ "plushamrah.com": {
+  "name": "پلاس همراه",
+  "name_en": "Plus Hamrah",
+  "vertical": "digital",
+  "level": "vertical",
+  "message": "فروش عمده لوازم جانبی موبایل",
+  "domain_guess": "plushamrah.com",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "tries": 1,
+  "last_try": "2026-12-08"
+ },
+ "as:%D9%81%D8%B3%D8%A8%D8%B2%D9%88%D8%A7%D8%--17175576": {
+  "name": "بورس‌ویو",
+  "name_en": "Bourseview",
+  "vertical": "crypto_finance",
+  "level": "none",
+  "message": "تحلیل آنلاین و هوشمند سهام در بازار بورس",
+  "domain_guess": "bourseview.com",
+  "confidence": 0.85,
+  "source": "vision",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "tries": 1,
+  "last_try": "2026-12-08"
+ },
+ "img:5623d2b83d45d0": {
+  "name": "کایا",
+  "name_en": "Kaya",
+  "vertical": "fintech_bnpl",
+  "level": "none",
+  "message": "افتتاح حساب و دریافت کارت‌های بین‌المللی مانند پی‌پال، رولوت و ویزا از داخل ایران",
+  "domain_guess": "kayapay.ir",
+  "confidence": 0.85,
+  "source": "vision",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "tries": 1,
+  "last_try": "2026-12-08"
+ },
+ "t:6620b75d6e": {
+  "name": "سامان",
+  "name_en": "Saman",
+  "vertical": "digital_gold",
+  "level": "vertical",
+  "message": "خرید طلا و سرمایه‌گذاری آنلاین از سامان",
+  "domain_guess": "samanbroker.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "tries": 1,
+  "last_try": "2026-12-08"
+ },
+ "img:af16abc465efd3": {
+  "name": "آریا پی",
+  "name_en": "AryaPay",
+  "vertical": "services",
+  "level": "none",
+  "message": "افتتاح حساب پی‌پال شخصی متصل به حساب بانکی و ویزاکارت برای دریافت درآمد دلاری",
+  "domain_guess": "aryapay.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "tries": 1,
+  "last_try": "2026-12-08"
+ },
+ "img:96e5a3f03ad73b": {
+  "name": "بیت پین",
+  "name_en": "Bitpin",
+  "vertical": "crypto_finance",
+  "level": "none",
+  "message": "گردونه شانس صرافی بیت پین با ۱۰ میلیارد جایزه",
+  "domain_guess": "bitpin.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "tries": 1,
+  "last_try": "2026-12-08"
+ },
+ "img:21f678840cc16e": {
+  "name": "بانک سرمایه",
+  "name_en": "Sarmayeh Bank",
+  "vertical": "fintech_bnpl",
+  "level": "none",
+  "message": "معرفی طرح تسهیلاتی نسیم بانک سرمایه",
+  "domain_guess": "sbank.ir",
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-08",
