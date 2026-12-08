@@ -4,7 +4,7 @@
   "vertical": "marketplace",
   "level": "own",
   "source": "config",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "dgkala.com": {
   "name": "دیجی‌کالا",
@@ -36,7 +36,7 @@
   "vertical": "supermarket",
   "level": "own",
   "source": "config",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "digiexpress.ir": {
   "name": "دیجی‌اکسپرس",
@@ -56,7 +56,7 @@
   "vertical": "marketplace",
   "level": "core",
   "source": "config",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "basalam.com": {
   "name": "باسلام",
@@ -120,7 +120,7 @@
   "vertical": "digital",
   "level": "vertical",
   "source": "config",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "technolife.ir": {
   "name": "تکنولایف",
@@ -188,7 +188,7 @@
   "vertical": "home_appliances",
   "level": "vertical",
   "source": "config",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "pakshoma.com": {
   "name": "پاکشوما",
@@ -244,21 +244,21 @@
   "vertical": "digital_gold",
   "level": "vertical",
   "source": "config",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "melligold.com": {
   "name": "ملی گلد",
   "vertical": "digital_gold",
   "level": "vertical",
   "source": "config",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "talasea.ir": {
   "name": "طلاسی",
   "vertical": "digital_gold",
   "level": "vertical",
   "source": "config",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "daric.gold": {
   "name": "داریک",
@@ -291,7 +291,7 @@
   "vertical": "digital_gold",
   "level": "vertical",
   "source": "config",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "noghresea.ir": {
   "name": "نقره‌سی",
@@ -426,7 +426,7 @@
   "vertical": "auto",
   "level": "vertical",
   "source": "config",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "bama.ir": {
   "name": "باما",
@@ -440,14 +440,14 @@
   "vertical": "auto",
   "level": "vertical",
   "source": "config",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "khodro45.com": {
   "name": "خودرو ۴۵",
   "vertical": "auto",
   "level": "vertical",
   "source": "config",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "abzarmart.com": {
   "name": "ابزارمارت",
@@ -648,7 +648,7 @@
   "vertical": "fintech_bnpl",
   "level": "vertical",
   "source": "config",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "tara360.ir": {
   "name": "تارا",
@@ -662,7 +662,7 @@
   "vertical": "fintech_bnpl",
   "level": "vertical",
   "source": "config",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "lendo.ir": {
   "name": "لندو",
@@ -700,7 +700,7 @@
   "vertical": "fintech_bnpl",
   "level": "vertical",
   "source": "config",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "brand:خودرو ۴۵": {
   "name": "خودرو ۴۵",
@@ -716,7 +716,7 @@
   "level": "own",
   "source": "name-match",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "brand:انتخاب": {
   "name": "انتخاب",
@@ -724,7 +724,7 @@
   "level": "vertical",
   "source": "name-match",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "pspexpress.com": {
   "name": "پی اس پی اکسپرس",
@@ -764,7 +764,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "vendorsgg.com": {
   "name": "وندورز جی جی",
@@ -784,7 +784,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "mojogem.com": {
   "name": "موجوجم",
@@ -794,7 +794,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "psnex.ir": {
   "name": "پی اس نکس",
@@ -804,7 +804,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "lifelands.ir": {
   "name": "لایف لندز",
@@ -814,7 +814,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "xgamesstore.org": {
   "name": "ایکس گیم استور",
@@ -824,7 +824,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "shop-venturestorms.ir": {
   "name": "ونچر استورمز",
@@ -834,7 +834,7 @@
   "confidence": 0.75,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "diamond-land.org": {
   "name": "دایموند لند",
@@ -844,7 +844,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "numax.ir": {
   "name": "نیومکس",
@@ -854,7 +854,7 @@
   "confidence": 0.75,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "orixgame.ir": {
   "name": "اوریکس گیم",
@@ -864,7 +864,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:5627f52e68": {
   "name": "t:5627f52e68",
@@ -914,7 +914,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "azkiagent.com": {
   "name": "ازکی سلر (ازکی)",
@@ -1074,7 +1074,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "ipinz.ir": {
   "name": "آی پینز",
@@ -1084,7 +1084,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:d6546acfb3": {
   "name": "استیم کلاب",
@@ -1104,7 +1104,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "zoomit.ir": {
   "name": "زومیت (زوبین)",
@@ -1114,7 +1114,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "numberland.ir": {
   "name": "نامبرلند",
@@ -1136,7 +1136,7 @@
   "confidence": 0.85,
   "source": "vision",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "rightel.ir": {
   "name": "رایتل",
@@ -1148,7 +1148,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "comteltelecom.com": {
   "name": "کامتل",
@@ -1160,7 +1160,7 @@
   "confidence": 0.9,
   "source": "vision",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "zarpay24.com": {
   "name": "زرپی",
@@ -1184,7 +1184,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "asiatech.ir": {
   "name": "آسیاتک",
@@ -1196,7 +1196,7 @@
   "confidence": 0.98,
   "source": "vision",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "iranrebate.com": {
   "name": "ایران ریبیت",
@@ -1208,7 +1208,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "brand:اسنپ‌مارکت": {
   "name": "اسنپ‌مارکت",
@@ -1240,7 +1240,7 @@
   "level": "own",
   "source": "name-match",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "brand:اسنپ‌پی": {
   "name": "اسنپ‌پی",
@@ -1284,7 +1284,7 @@
   "confidence": 0.98,
   "source": "vision",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "pardisan-edu.com": {
   "name": "آموزشگاه زبان پردیسان",
@@ -1296,7 +1296,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:0642969274": {
   "name": "هراز",
@@ -1366,7 +1366,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "falnic.com": {
   "name": "فالنیک",
@@ -1376,7 +1376,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "yeklinks.ir": {
   "name": "یک لینک",
@@ -1416,7 +1416,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "tlyn.ir": {
   "name": "طالین",
@@ -1436,7 +1436,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "megagpt.io": {
   "name": "بیمه دات کام",
@@ -1446,7 +1446,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "vistaamc.ir": {
   "name": "سبدگردان ویستا",
@@ -1456,7 +1456,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "aminland.ir": {
   "name": "تامین سرمایه امین",
@@ -1516,7 +1516,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "zoomon.ir": {
   "name": "زومان",
@@ -1536,7 +1536,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:b7238f3d27": {
   "name": "تبدیل",
@@ -1780,7 +1780,7 @@
   "confidence": 0.9,
   "source": "vision",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "aco-battery.net": {
   "name": "آکو باتری",
@@ -2074,7 +2074,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "berjismed.com": {
   "name": "برجیس",
@@ -2094,7 +2094,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "jajiga.com": {
   "name": "جاجیگا",
@@ -2124,7 +2124,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "arvancloud.ir": {
   "name": "ابر آروان",
@@ -2144,7 +2144,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "hamshahrimarket.com": {
   "name": "همشهری مارکت",
@@ -2164,7 +2164,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:c919c939f3": {
   "name": "مس چی",
@@ -2214,7 +2214,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "saraf.app": {
   "name": "صراف",
@@ -2224,7 +2224,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "tochal.gold": {
   "name": "توچال گلد",
@@ -2234,7 +2234,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "tarhdokan.com": {
   "name": "طرح دکان",
@@ -2244,7 +2244,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "bachehayeaseman.org": {
   "name": "بچه های آسمان",
@@ -2254,7 +2254,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "cdkeyshare.ir": {
   "name": "سی دی کی شیر",
@@ -2264,7 +2264,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "pcgame-shop.ir": {
   "name": "پی سی گیم شاپ",
@@ -2274,7 +2274,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "cloud.ir": {
   "name": "کلود آی آر",
@@ -2304,7 +2304,7 @@
   "confidence": 0.98,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "bsi.ir": {
   "name": "بانک صادرات ایران",
@@ -2314,7 +2314,7 @@
   "confidence": 0.98,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "bank-melli.ir": {
   "name": "بانک ملی ایران",
@@ -2324,7 +2324,7 @@
   "confidence": 0.98,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "omidbank.ir": {
   "name": "امید بانک (بانک سپه)",
@@ -2334,7 +2334,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "shahr-bank.ir": {
   "name": "بانک شهر",
@@ -2344,7 +2344,7 @@
   "confidence": 0.98,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "sbank.ir": {
   "name": "بانک سامان",
@@ -2364,7 +2364,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "raastin.com": {
   "name": "راستین",
@@ -2384,7 +2384,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "farashenasa.ir": {
   "name": "فراشناسا",
@@ -2394,7 +2394,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "irasam.ir": {
   "name": "رسام",
@@ -2404,7 +2404,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "cafebazaar.ir": {
   "name": "آی کاپ (کافه بازار)",
@@ -2414,7 +2414,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:ee9fd66142": {
   "name": "پیش بینی ورزشی",
@@ -2444,7 +2444,7 @@
   "confidence": 0.75,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:7671b4b882": {
   "name": "درمان ریزش مو",
@@ -2454,7 +2454,7 @@
   "confidence": 0.75,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:ce13682acd": {
   "name": "پیش بینی توپ طلا",
@@ -2474,7 +2474,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "makufz.ir": {
   "name": "منطقه آزاد ماکو",
@@ -2484,7 +2484,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "bmi.ir": {
   "name": "بانک ملی ایران",
@@ -2514,7 +2514,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "roxanmta.ir": {
   "name": "رکسان ام تی ای",
@@ -2554,7 +2554,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "kelarcin.com": {
   "name": "کلارسین",
@@ -2564,7 +2564,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "isarclinic.com": {
   "name": "کلینیک ایثار",
@@ -2574,7 +2574,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:dc8e838bf5": {
   "name": "فروش خودرو (خودرو45 / باما)",
@@ -2738,7 +2738,7 @@
   "confidence": 0.98,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "gpgaming.ir": {
   "name": "گیم پردایس",
@@ -2748,7 +2748,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "gamebato.ir": {
   "name": "گیم باتو",
@@ -2758,7 +2758,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "animeonapp.com": {
   "name": "انیمه اون",
@@ -2768,7 +2768,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "playpod.ir": {
   "name": "پلی پاد",
@@ -2778,7 +2778,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "arzplus.net": {
   "name": "ارزپلاس",
@@ -2788,7 +2788,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "systemgroup.net": {
   "name": "همکاران سیستم",
@@ -2878,7 +2878,7 @@
   "confidence": 0.5,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "a-ads.com": {
   "name": "ای ادز",
@@ -2898,7 +2898,7 @@
   "confidence": 0.98,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "bishtarazyek.com": {
   "name": "بیشتر از یک نفر",
@@ -2928,7 +2928,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "rsmta.ir": {
   "name": "راکستار ام تی ای",
@@ -2948,7 +2948,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "si24.ir": {
   "name": "بیمه سامان",
@@ -2998,7 +2998,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "saadatrent.com": {
   "name": "سعادت رنت",
@@ -3008,7 +3008,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "clickaval.com": {
   "name": "کلیک اول",
@@ -3048,7 +3048,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "myket.ir": {
   "name": "مایکت",
@@ -3058,7 +3058,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:9def7c8c81": {
   "name": "t:9def7c8c81",
@@ -3088,7 +3088,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:5c098f6d70": {
   "name": "t:5c098f6d70",
@@ -3108,7 +3108,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-09"
  },
  "tapsell.ir": {
   "name": "تپسل",
@@ -3128,7 +3128,7 @@
   "confidence": 0.98,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "findsearchresults.com": {
   "name": "فایند سرچ ریزالتز",
@@ -3148,7 +3148,7 @@
   "confidence": 0.6,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:7631b26ea8": {
   "name": "آواتار",
@@ -3178,7 +3178,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "adexo.ir": {
   "name": "ادکسو",
@@ -3188,7 +3188,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:6e5f7bad25": {
   "name": "خودرو۴۵",
@@ -3452,7 +3452,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:6f6c649a99": {
   "name": "t:6f6c649a99",
@@ -3472,7 +3472,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "alpariclub.com": {
   "name": "آلپاری",
@@ -3552,7 +3552,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "sigmatec.ir": {
   "name": "سیگما",
@@ -3602,7 +3602,7 @@
   "confidence": 0.98,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:fcb722ad21": {
   "name": "t:fcb722ad21",
@@ -3642,7 +3642,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:1b45065b72": {
   "name": "t:1b45065b72",
@@ -3732,7 +3732,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:04c7e807c2": {
   "name": "t:04c7e807c2",
@@ -3882,7 +3882,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:4d36cbf17a": {
   "name": "همکاران سیستم",
@@ -4042,7 +4042,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-09"
  },
  "t:ec05db8fe3": {
   "name": "ازکی",
@@ -4136,13 +4136,15 @@
  },
  "t:30a5c1926b": {
   "name": "نامشخص",
-  "name_en": "Unknown",
+  "name_en": null,
   "vertical": "beauty_health",
   "level": "vertical",
-  "confidence": 0.6,
+  "confidence": 0.2,
   "source": "llm",
-  "first_seen": "2026-10-19",
-  "last_seen": "2026-12-06"
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
  },
  "t:a2c72ca11b": {
   "name": "سورملینا",
@@ -4752,7 +4754,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "arz.digital": {
   "name": "ارزدیجیتال",
@@ -4762,7 +4764,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:759a346db4": {
   "name": "روبی گلد",
@@ -4802,7 +4804,7 @@
   "confidence": 0.75,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "https%": {
   "name": "نامشخص",
@@ -5016,7 +5018,7 @@
   "level": "vertical",
   "source": "name-match",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "minoosaclinic.com": {
   "name": "اسنپ‌پی",
@@ -5034,7 +5036,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "pandco.com": {
   "name": "صنایع پند",
@@ -5604,7 +5606,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-09"
  },
  "t:3c3299c263": {
   "name": "t:3c3299c263",
@@ -6478,7 +6480,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-21",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:4c58e522b4": {
   "name": "نامشخص",
@@ -6518,7 +6520,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-10-21",
-  "last_seen": "2026-12-06"
+  "last_seen": "2026-12-09"
  },
  "t:b12a3953b0": {
   "name": "نامشخص",
@@ -7242,7 +7244,7 @@
   "level": "vertical",
   "source": "name-match",
   "first_seen": "2026-10-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-09"
  },
  "img:060e28124350fa": {
   "name": "سیف",
@@ -7326,7 +7328,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-10-23",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "invesloir.com": {
   "name": "اینوسلو",
@@ -7512,7 +7514,7 @@
   "confidence": 0.98,
   "source": "vision",
   "first_seen": "2026-10-24",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:96464c0d65": {
   "name": "تبدیل",
@@ -7938,7 +7940,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "khobregan-sarmaye.com": {
   "name": "خبرگان سرمایه",
@@ -8018,7 +8020,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-09"
  },
  "t:d43ad69604": {
   "name": "کلینیک درمان ریزش مو",
@@ -8248,7 +8250,7 @@
   "level": "vertical",
   "source": "name-match",
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "balinex.com": {
   "name": "بالینکس",
@@ -8328,7 +8330,7 @@
   "confidence": 0.98,
   "source": "llm",
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-09"
  },
  "t:26f24be778": {
   "name": "آلپاری",
@@ -8338,7 +8340,7 @@
   "confidence": 0.98,
   "source": "llm",
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-09"
  },
  "karmaye.com": {
   "name": "کارمایه",
@@ -8388,7 +8390,7 @@
   "confidence": 0.98,
   "source": "llm",
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-06"
+  "last_seen": "2026-12-09"
  },
  "t:6b458db67b": {
   "name": "اکوتراست",
@@ -8468,7 +8470,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:1c2ca1d6c9": {
   "name": "تجهیزات خانه بازی",
@@ -8618,7 +8620,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "tirzacto.com": {
   "name": "تیرزکتو",
@@ -8628,7 +8630,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:cc83017961": {
   "name": "گیمفا",
@@ -8792,7 +8794,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:c793eca506": {
   "name": "t:c793eca506",
@@ -9128,7 +9130,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-28",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:9c72400139": {
   "name": "قهوه ترک",
@@ -9632,7 +9634,7 @@
   "level": "core",
   "source": "name-match",
   "first_seen": "2026-10-29",
-  "last_seen": "2026-11-18"
+  "last_seen": "2026-12-09"
  },
  "t:26369e41ee": {
   "name": "بلو بانک",
@@ -9682,7 +9684,7 @@
   "confidence": 0.6,
   "source": "llm",
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:786617d874": {
   "name": "هاست ایران",
@@ -9782,7 +9784,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-09"
  },
  "t:2c12c25943": {
   "name": "میلی",
@@ -9842,7 +9844,7 @@
   "confidence": 0.98,
   "source": "llm",
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:fb1cb6d1f0": {
   "name": "هاست ایران",
@@ -10418,7 +10420,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-30",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:47a7a51089": {
   "name": "نامشخص",
@@ -11616,13 +11618,15 @@
  },
  "t:c060b91d4d": {
   "name": "نامشخص",
-  "name_en": "Unknown",
+  "name_en": null,
   "vertical": "beauty_health",
   "level": "none",
-  "confidence": 0.8,
+  "confidence": 0.2,
   "source": "llm",
-  "first_seen": "2026-11-01",
-  "last_seen": "2026-11-01"
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
  },
  "t:e158a9bca6": {
   "name": "نامشخص",
@@ -12396,7 +12400,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-11-02",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:31c32a3a4a": {
   "name": "t:31c32a3a4a",
@@ -12546,7 +12550,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-11-02",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:a829b0559a": {
   "name": "پانلا",
@@ -12566,7 +12570,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-11-02",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "nokhod.me": {
   "name": "نخود",
@@ -12586,7 +12590,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-11-02",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "img:e293b00a735dec": {
   "name": "دیجی‌پی",
@@ -12998,7 +13002,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-11-02",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "attel.ir": {
   "name": "کلینیک آتل",
@@ -13732,7 +13736,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-11-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:0046390391": {
   "name": "قیمت آنلاین طلا",
@@ -13772,7 +13776,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-11-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:01a3518329": {
   "name": "نقد فیلم",
@@ -14040,7 +14044,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-11-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:13b59dd59e": {
   "name": "نامشخص",
@@ -14060,7 +14064,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-11-08",
-  "last_seen": "2026-12-06"
+  "last_seen": "2026-12-09"
  },
  "t:05f59c38c8": {
   "name": "ایران تندر",
@@ -14080,7 +14084,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-11-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:c1e9f82d01": {
   "name": "نامشخص",
@@ -14332,7 +14336,7 @@
   "confidence": 0.98,
   "source": "vision",
   "first_seen": "2026-11-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "img:483beb681c388f": {
   "name": "کارگزاری مفید",
@@ -14460,7 +14464,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-11-09",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "img:a9f4d073a84d5a": {
   "name": "سعادت رنت",
@@ -15188,7 +15192,7 @@
   "confidence": 0.9,
   "source": "vision",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "img:2122466aee9c86": {
   "name": "رمزینکس",
@@ -15434,7 +15438,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "img:3eae26b290d17c": {
   "name": "ارگوتک",
@@ -15716,7 +15720,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-11-15",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:2b1cf0402d": {
   "name": "وام نقدی بورس",
@@ -15796,7 +15800,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-11-15",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "expoguide.ir": {
   "name": "اکسپو گاید",
@@ -15848,7 +15852,7 @@
   "confidence": 0.98,
   "source": "vision",
   "first_seen": "2026-11-15",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "viraidc.ir": {
   "name": "ابرویدا",
@@ -15884,7 +15888,7 @@
   "confidence": 0.85,
   "source": "vision",
   "first_seen": "2026-11-15",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-09"
  },
  "t:7d181c5834": {
   "name": "دیجی‌پی",
@@ -16124,7 +16128,7 @@
   "confidence": 0.98,
   "source": "vision",
   "first_seen": "2026-11-17",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "img:682e1b0af7c7ac": {
   "name": "وینزی",
@@ -16146,7 +16150,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-11-17",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:a8033c2e54": {
   "name": "پرداخت الکترونیک سداد",
@@ -16176,7 +16180,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-11-17",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:309ffa5596": {
   "name": "صندوق سرمایه‌گذاری",
@@ -16284,7 +16288,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-11-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:8a2bd5dc60": {
   "name": "پرواز",
@@ -16312,7 +16316,7 @@
   "level": "vertical",
   "source": "name-match",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "rootinet.com": {
   "name": "روتینت",
@@ -16332,7 +16336,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-06"
+  "last_seen": "2026-12-09"
  },
  "manteofficial.com": {
   "name": "چرم منط",
@@ -16342,7 +16346,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "toobit.com": {
   "name": "توبیت",
@@ -16362,7 +16366,7 @@
   "confidence": 0.75,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "serna.finance": {
   "name": "سرنا",
@@ -16372,7 +16376,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:c0c18cfab3": {
   "name": "ازکی سلر",
@@ -16382,7 +16386,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "tefsd.com": {
   "name": "توسعه انرژی فجر سعادت",
@@ -16402,7 +16406,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:e999375766": {
   "name": "ازکی سلر",
@@ -16532,7 +16536,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "teagle.ir": {
   "name": "تیگل",
@@ -16552,7 +16556,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:49f22c0788": {
   "name": "آیتول",
@@ -16562,7 +16566,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-06"
+  "last_seen": "2026-12-09"
  },
  "jib.store": {
   "name": "جیب استور",
@@ -16572,7 +16576,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "aikhoone.com": {
   "name": "آی خونه",
@@ -16582,7 +16586,7 @@
   "confidence": 0.75,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "laptopkarkarde.ir": {
   "name": "لپ تاپ کارکرده",
@@ -16592,7 +16596,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "clash4ever.ir": {
   "name": "کلش فور اور",
@@ -16602,7 +16606,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:7b7a431297": {
   "name": "پویام",
@@ -16642,7 +16646,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:7fd8ca4ed4": {
   "name": "بیمه خاورمیانه",
@@ -16672,7 +16676,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:a85102ae2e": {
   "name": "کاشت مو",
@@ -16702,7 +16706,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "wkpy.ir": {
   "name": "وکپی",
@@ -16812,7 +16816,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "parsnamaddata.com": {
   "name": "پارس نماد داده",
@@ -16892,7 +16896,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "pubg-sell.ir": {
   "name": "پابجی سل",
@@ -16902,7 +16906,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "subtg.com": {
   "name": "ساب تی‌جی",
@@ -16912,7 +16916,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "mysafar.com": {
   "name": "مای سفر",
@@ -16922,7 +16926,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "namnak.com": {
   "name": "نمناک",
@@ -16932,7 +16936,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "sheyda.tv": {
   "name": "شیدا",
@@ -16942,7 +16946,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "yektabot.com": {
   "name": "یکتا بات",
@@ -16952,7 +16956,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "janebi.com": {
   "name": "جانبی",
@@ -16962,7 +16966,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "asangem.com": {
   "name": "آسان جم",
@@ -16972,7 +16976,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:78e0483fe5": {
   "name": "نامشخص",
@@ -17052,7 +17056,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "netbox.info": {
   "name": "نت باکس",
@@ -17062,7 +17066,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "simorghapp.com": {
   "name": "سیمرغ",
@@ -17262,7 +17266,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-09"
  },
  "learnfiles.com": {
   "name": "لرن فایلز",
@@ -17272,7 +17276,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:9b05de3bea": {
   "name": "نامشخص",
@@ -17396,7 +17400,7 @@
   "confidence": 0.85,
   "source": "vision",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "img:45f4dd11709009": {
   "name": "محک",
@@ -17432,7 +17436,7 @@
   "confidence": 0.98,
   "source": "vision",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "doukshop.ir": {
   "name": "دوک شاپ",
@@ -17444,7 +17448,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "img:3280e1a36233bc": {
   "name": "مهان",
@@ -17480,7 +17484,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:a23eff19bd": {
   "name": "امیرپاسارگاد",
@@ -17518,7 +17522,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "tries": 1,
   "last_try": "2026-12-06"
  },
@@ -17580,7 +17584,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "tries": 1,
   "last_try": "2026-12-06"
  },
@@ -17628,7 +17632,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "tries": 1,
   "last_try": "2026-12-08"
  },
@@ -17642,7 +17646,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "tries": 1,
   "last_try": "2026-12-08"
  },
@@ -17670,7 +17674,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "tries": 1,
   "last_try": "2026-12-08"
  },
@@ -17712,7 +17716,7 @@
   "confidence": 0.98,
   "source": "vision",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "tries": 1,
   "last_try": "2026-12-08"
  },
@@ -17740,7 +17744,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "tries": 1,
   "last_try": "2026-12-08"
  },
@@ -17808,7 +17812,7 @@
   "confidence": 0.25,
   "source": "llm",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "tries": 1,
   "last_try": "2026-12-08"
  },
@@ -17832,7 +17836,7 @@
   "confidence": 0.25,
   "source": "llm",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "tries": 1,
   "last_try": "2026-12-08"
  },
@@ -17844,7 +17848,7 @@
   "confidence": 0.2,
   "source": "llm",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "tries": 1,
   "last_try": "2026-12-08"
  },
@@ -17856,7 +17860,7 @@
   "confidence": 0.2,
   "source": "llm",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "tries": 1,
   "last_try": "2026-12-08"
  },
@@ -17868,7 +17872,7 @@
   "confidence": 0.2,
   "source": "llm",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "tries": 1,
   "last_try": "2026-12-08"
  },
@@ -17896,7 +17900,7 @@
   "confidence": 0.85,
   "source": "vision",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "tries": 1,
   "last_try": "2026-12-08"
  },
@@ -17924,7 +17928,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "tries": 1,
   "last_try": "2026-12-08"
  },
@@ -17969,5 +17973,651 @@
   "last_seen": "2026-12-08",
   "tries": 1,
   "last_try": "2026-12-08"
+ },
+ "as:300-200--d387609c": {
+  "name": "ازکی‌وام",
+  "name_en": "Azki",
+  "vertical": "fintech_bnpl",
+  "level": "vertical",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "as:image_af13afc3-5f5f-4a99-a01f-64438f0e74--cc0480cc": {
+  "name": "زولا",
+  "name_en": "Zula",
+  "vertical": "media",
+  "level": "none",
+  "confidence": 0.85,
+  "source": "llm",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "as:image_80a3994b-87df-4b82-9991-bff499f65d--ceed9a7f": {
+  "name": "زولا",
+  "name_en": "Zula",
+  "vertical": "media",
+  "level": "none",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "as:web_600x400--a3e9cdcf": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "crypto_finance",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "as:400x600--ad4bdb63": {
+  "name": "محک",
+  "name_en": "Mahak",
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.9,
+  "source": "llm",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "as:%D8%A8%D8%B2%D8%B1%DA%AF%D8%AA%D8%B1%DB%--8cadd36d": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "beauty_health",
+  "level": "vertical",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "t:15950d547b": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "crypto_finance",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "t:75f3a0e212": {
+  "name": "بلوبانک",
+  "name_en": "Blu Bank",
+  "vertical": "fintech_bnpl",
+  "level": "vertical",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "as:sadra-131-yektanet--f5d66051": {
+  "name": "انتشارات صدرا",
+  "name_en": "Sadra Publications",
+  "vertical": "books_stationery",
+  "level": "vertical",
+  "confidence": 0.9,
+  "source": "llm",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "as:wheel_1_600x400--67180cf4": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "other",
+  "level": "none",
+  "confidence": 0.1,
+  "source": "llm",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "as:1e0967b2-dee7-42fa-b337-2a61584809c9--d0683584": {
+  "name": "پتروکراد",
+  "name_en": "PetroCrowd",
+  "vertical": "crypto_finance",
+  "level": "none",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "as:f11db009-3db4-4d5a-ac9f-d8b2053be717--8cba7419": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "beauty_health",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "t:b88e3012d9": {
+  "name": "انتشارات صدرا",
+  "name_en": "Sadra Publications",
+  "vertical": "books_stationery",
+  "level": "vertical",
+  "confidence": 0.85,
+  "source": "llm",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "as:New_Project_27--4eb5c895": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "telecom",
+  "level": "none",
+  "confidence": 0.25,
+  "source": "llm",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "arazshoes.com": {
+  "name": "کفش آراز",
+  "name_en": "Araz Shoes",
+  "vertical": "fashion",
+  "level": "vertical",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "t:c97143ff16": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "beauty_health",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "t:725b27ca31": {
+  "name": "زاپیامکس",
+  "name_en": "Zapiamax",
+  "vertical": "beauty_health",
+  "level": "vertical",
+  "confidence": 0.9,
+  "source": "llm",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "t:87b127cd44": {
+  "name": "ازکی‌وام",
+  "name_en": "Azki",
+  "vertical": "fintech_bnpl",
+  "level": "vertical",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "drsarabehravan.com": {
+  "name": "دکتر سارا بهروان",
+  "name_en": "Dr. Sara Behravan",
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "t:7d95b2f55d": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "education",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "t:78edaec76a": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "t:2d98ce465d": {
+  "name": "ازکی‌وام",
+  "name_en": "Azki",
+  "vertical": "fintech_bnpl",
+  "level": "vertical",
+  "confidence": 0.8,
+  "source": "llm",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "fardadasia.com": {
+  "name": "فرداد آسیا",
+  "name_en": "Fardad Asia",
+  "vertical": "crypto_finance",
+  "level": "none",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "bourstoday.ir": {
+  "name": "بورس تودی",
+  "name_en": "Bours Today",
+  "vertical": "crypto_finance",
+  "level": "none",
+  "confidence": 0.9,
+  "source": "llm",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "t:f0e7bef372": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "beauty_health",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "tch.ir": {
+  "name": "تکنولایف",
+  "name_en": "Technolife",
+  "vertical": "digital",
+  "level": "core",
+  "confidence": 0.98,
+  "source": "llm",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "as:600.400--f099e3e2": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "daraei.ai": {
+  "name": "دارایی ۳۶۰",
+  "name_en": "Daraei360",
+  "vertical": "crypto_finance",
+  "level": "none",
+  "confidence": 0.9,
+  "source": "llm",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "t:1b51f74cef": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "beauty_health",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "t:966b1513d8": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "beauty_health",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "t:196dc70909": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "beauty_health",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "t:d5a460c063": {
+  "name": "وال‌گلد",
+  "name_en": "WallGold",
+  "vertical": "digital_gold",
+  "level": "vertical",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "t:a7f11df996": {
+  "name": "لوکانو",
+  "name_en": "Lucano",
+  "vertical": "auto",
+  "level": "none",
+  "confidence": 0.9,
+  "source": "llm",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "as:600x400--b6f65088": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "crypto_finance",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "as:AzkiSeller-BANNER-ADS_400-400-v2--8c89cde8": {
+  "name": "ازکی‌وام",
+  "name_en": "Azki",
+  "vertical": "fintech_bnpl",
+  "level": "vertical",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "as:f636e612-dfa0-4c18-9116-8bf1698bb413--3180c7c7": {
+  "name": "مرکز سلامت ایران",
+  "name_en": "Iran Health Center",
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.8,
+  "source": "llm",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "as:300.200--9b894d23": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "as:image--95ff5525": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.25,
+  "source": "llm",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "as:New_Project_58--76adfdc0": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "nobparts.com": {
+  "name": "نوب پارتس",
+  "name_en": "Nob Parts",
+  "vertical": "auto",
+  "level": "vertical",
+  "confidence": 0.8,
+  "source": "llm",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "t:689aaa0cc9": {
+  "name": "اکوتراست",
+  "name_en": "EcoTrust",
+  "vertical": "crypto_finance",
+  "level": "none",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "ttr.land": {
+  "name": "نوبیتکس",
+  "name_en": "Nobitex",
+  "vertical": "crypto_finance",
+  "level": "none",
+  "message": "بازار ۲۴ ساعته معامله ارز دیجیتال در نوبیتکس",
+  "domain_guess": "nobitex.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "bakeacademy.org": {
+  "name": "بیک آکادمی",
+  "name_en": "Bake Academy",
+  "vertical": "education",
+  "level": "none",
+  "message": "دوره ترمیک مبانی آشپزی با شروع از ۲۶ دی",
+  "domain_guess": "bakeacademy.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "jana-shop.ir": {
+  "name": "جانا",
+  "name_en": "Jana",
+  "vertical": "fashion",
+  "level": "vertical",
+  "message": "خرید ست ورزشی با قیمت اقتصادی و امکان پرداخت در ۴ قسط",
+  "domain_guess": "janawear.com",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "as:600x400-150kb--98209b51": {
+  "name": "آلپاری",
+  "name_en": "Alpari",
+  "vertical": "crypto_finance",
+  "level": "none",
+  "message": "تا ۵۰۰ دلار هدیه معاملاتی ویژه کاربران جدید آلپاری با کد ALPARI500",
+  "domain_guess": "alpari.com",
+  "confidence": 0.98,
+  "source": "vision",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "as:serna-chat-600x400--76114cfd": {
+  "name": "سرنا",
+  "name_en": "Serna",
+  "vertical": "crypto_finance",
+  "level": "none",
+  "message": "مشاوره سرمایه‌گذاری خرید طلا و دلار در اپلیکیشن سرنا",
+  "domain_guess": "serna.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "as:serna-600x400--f2e14cca": {
+  "name": "سرنا",
+  "name_en": "Serna",
+  "vertical": "digital_gold",
+  "level": "vertical",
+  "message": "پیش‌بینی قیمت طلا تا انتهای سال ۱۴۰۵ و شرکت در قرعه‌کشی آیفون",
+  "domain_guess": "serna.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "img:9d14fd07bd1997": {
+  "name": "بانک سامان",
+  "name_en": "Saman Bank",
+  "vertical": "crypto_finance",
+  "level": "none",
+  "message": "تبلیغ برند و خدمات بانک سامان",
+  "domain_guess": "sb24.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "as:2a122104-9446-405d-9acc-a4f3b1b3c360--0c5d091c": {
+  "name": "محک",
+  "name_en": "Mahak",
+  "vertical": "services",
+  "level": "none",
+  "message": "ثبت‌نام در اپلیکیشن محک و حمایت از کودکان مبتلا به سرطان",
+  "domain_guess": "mahak-charity.org",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "as:Azki_Seller_Insurance_Success_Banner--915cec93": {
+  "name": "ازکی‌سلر",
+  "name_en": "AzkiSeller",
+  "vertical": "services",
+  "level": "none",
+  "message": "کسب درآمد ماهانه بیش از ۲۰۰ میلیون تومان از فروش بیمه با ثبت نام رایگان",
+  "domain_guess": "azkiseller.com",
+  "confidence": 0.98,
+  "source": "vision",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "t:60938ac508": {
+  "name": "سرنا",
+  "name_en": "Sorna",
+  "vertical": "crypto_finance",
+  "level": "none",
+  "message": "مشاوره اختصاصی سرمایه‌گذاری، تحلیل‌های مالی و قرعه‌کشی آیفون ۱۶",
+  "domain_guess": "sorna.ir",
+  "confidence": 0.85,
+  "source": "vision",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "as:JANA_Purple_Sportswear_Showcase--e40f2958": {
+  "name": "جانا",
+  "name_en": "Jana",
+  "vertical": "fashion",
+  "level": "vertical",
+  "message": "خرید ست ورزشی با قیمت اقتصادی و در ۴ قسط",
+  "domain_guess": "janasport.com",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
  }
 }
