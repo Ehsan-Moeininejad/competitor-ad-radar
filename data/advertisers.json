@@ -23,7 +23,7 @@
   "vertical": "fintech_bnpl",
   "level": "own",
   "source": "config",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "digipay.ir": {
   "name": "دیجی‌پی",
@@ -1044,7 +1044,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:37225d860f": {
   "name": "ردتون",
@@ -1248,7 +1248,7 @@
   "level": "vertical",
   "source": "name-match",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-09"
  },
  "hoosha.com": {
   "name": "هوشا",
@@ -1386,7 +1386,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "zarpin.com": {
   "name": "زرپین",
@@ -1696,7 +1696,7 @@
   "confidence": 0.98,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:039455fef4": {
   "name": "تبدیل",
@@ -2104,7 +2104,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:cfc9a698c8": {
   "name": "خودرو45",
@@ -2374,7 +2374,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-06"
+  "last_seen": "2026-12-09"
  },
  "ivira.ai": {
   "name": "ویرا",
@@ -2700,7 +2700,7 @@
   "confidence": 0.98,
   "source": "vision",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "brand:طلاسی": {
   "name": "طلاسی",
@@ -3432,7 +3432,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:51b8805fa8": {
   "name": "نوین وان",
@@ -3522,7 +3522,7 @@
   "confidence": 0.75,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:6810d69878": {
   "name": "t:6810d69878",
@@ -3542,7 +3542,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "etender.ir": {
   "name": "ایران تندر",
@@ -3592,7 +3592,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-06"
+  "last_seen": "2026-12-09"
  },
  "filimo.com": {
   "name": "فیلیمو",
@@ -3672,7 +3672,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-11-18"
+  "last_seen": "2026-12-09"
  },
  "t:e5f6b99015": {
   "name": "t:e5f6b99015",
@@ -5106,7 +5106,7 @@
   "confidence": 0.5,
   "source": "llm",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-06"
+  "last_seen": "2026-12-09"
  },
  "t:a0011c94af": {
   "name": "t:a0011c94af",
@@ -5516,7 +5516,7 @@
   "confidence": 0.6,
   "source": "llm",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-09"
  },
  "t:cadd2a8e67": {
   "name": "t:cadd2a8e67",
@@ -7826,7 +7826,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-24",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:4a8a85b7c5": {
   "name": "نامشخص",
@@ -8158,7 +8158,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "nikpardakht.com": {
   "name": "اوکی اکسچنج",
@@ -8270,7 +8270,7 @@
   "confidence": 0.99,
   "source": "llm",
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-09"
  },
  "t:65c54d7dd6": {
   "name": "بیت پین",
@@ -10888,7 +10888,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-10-30",
-  "last_seen": "2026-12-06"
+  "last_seen": "2026-12-09"
  },
  "t:05eed6f7df": {
   "name": "اسنپ اکسپرس",
@@ -11880,7 +11880,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-11-01",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:0cac0ea22f": {
   "name": "تجهیزات شبکه و سرور",
@@ -12110,7 +12110,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-11-01",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:e41dc71c86": {
   "name": "اسنپ",
@@ -12942,7 +12942,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-11-02",
-  "last_seen": "2026-11-18"
+  "last_seen": "2026-12-09"
  },
  "t:18c73cb97d": {
   "name": "سرمایه گذاری نفت",
@@ -16436,7 +16436,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-09"
  },
  "t:a747e7e184": {
   "name": "فیروزه گالری",
@@ -17166,7 +17166,7 @@
   "level": "vertical",
   "source": "name-match",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:0ef650b2d2": {
   "name": "صندوق نخل",
@@ -17328,7 +17328,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "img:fb7a886603bd13": {
   "name": "دندانپزشکی ایثار",
@@ -17508,7 +17508,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "tries": 1,
   "last_try": "2026-12-06"
  },
@@ -17594,7 +17594,7 @@
   "level": "vertical",
   "source": "name-match",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-09"
  },
  "brand:افق کوروش": {
   "name": "افق کوروش",
@@ -18627,6 +18627,34 @@
   "level": "vertical",
   "message": "خرید انواع کره های آجیلی پروناتس با امکان پرداخت اقساطی اسنپ‌پی",
   "domain_guess": "pronuts.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "img:27db215f10457e": {
+  "name": "جاجیگا",
+  "name_en": "Jajiga",
+  "vertical": "travel_services",
+  "level": "none",
+  "message": "رزرو و اجاره ویلاها و کلبه‌های شمال در جاجیگا",
+  "domain_guess": "jajiga.com",
+  "confidence": 0.98,
+  "source": "vision",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "img:1237b484eb01f1": {
+  "name": "آلپاری",
+  "name_en": "Alpari",
+  "vertical": "crypto_finance",
+  "level": "none",
+  "message": "بونوس ویژه اولین واریز برای کاربران جدید آلپاری",
+  "domain_guess": "alpari.com",
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-09",
