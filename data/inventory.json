@@ -2277,7 +2277,7 @@
  },
  "bahalmag.ir|net|digiad": {
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-09"
  },
  "testchi.ir|net|digiad": {
   "first_seen": "2026-10-18",
@@ -2721,7 +2721,7 @@
   "first_seen": "2026-10-22",
   "size": "Custom ~90x60",
   "network": "yektanet",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-09"
  },
  "tarafdari.com|home|sticky|sticky_banner|desktop": {
   "first_seen": "2026-10-22",
@@ -3819,7 +3819,7 @@
  },
  "ecoiran.com|net|digiad": {
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "delgarm.com|home|header|display|desktop": {
   "first_seen": "2026-12-07",
@@ -3831,7 +3831,7 @@
   "first_seen": "2026-12-07",
   "size": "Native widget ×1",
   "network": "yektanet",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "rokna.net|home|above_fold|native|mobile": {
   "first_seen": "2026-12-07",
@@ -3989,6 +3989,12 @@
  },
  "cinematicket.org|net|yektanet": {
   "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ "fardayetaze.ir|home|sidebar|native|mobile": {
+  "first_seen": "2026-12-09",
+  "size": "Native widget ×2",
+  "network": "yektanet",
   "last_seen": "2026-12-09"
  }
 }

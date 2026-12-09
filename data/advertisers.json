@@ -5792,7 +5792,7 @@
   "confidence": 0.98,
   "source": "vision",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-09"
  },
  "brand:میلی": {
   "name": "میلی",
@@ -7288,7 +7288,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-10-23",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-09"
  },
  "t:22e1a76f1d": {
   "name": "ویتاورس",
@@ -9794,7 +9794,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:f1cdd42c9c": {
   "name": "ال جی",
@@ -13266,7 +13266,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:ef15211a96": {
   "name": "کاریزما",
@@ -13984,7 +13984,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-11-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:5a8b798f9b": {
   "name": "ایران تندر",
@@ -13994,7 +13994,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-11-08",
-  "last_seen": "2026-11-15"
+  "last_seen": "2026-12-09"
  },
  "t:cecfc3dcd3": {
   "name": "آرتابان موتورز",
@@ -17548,7 +17548,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-09",
   "tries": 1,
   "last_try": "2026-12-06"
  },
@@ -17800,7 +17800,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "tries": 1,
   "last_try": "2026-12-08"
  },
