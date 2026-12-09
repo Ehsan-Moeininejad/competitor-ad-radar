@@ -278,7 +278,7 @@
   "vertical": "digital_gold",
   "level": "vertical",
   "source": "config",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "zariran.com": {
   "name": "زرایران",
@@ -655,7 +655,7 @@
   "vertical": "fintech_bnpl",
   "level": "vertical",
   "source": "config",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "azkivam.com": {
   "name": "ازکی‌وام",
@@ -2848,7 +2848,7 @@
   "confidence": 0.6,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-11-17"
+  "last_seen": "2026-12-09"
  },
  "t:dee2c26cc2": {
   "name": "t:dee2c26cc2",
@@ -2958,7 +2958,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "zarrabkhaneh.ir": {
   "name": "ضرابخانه",
@@ -3322,7 +3322,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-11-18"
+  "last_seen": "2026-12-09"
  },
  "orbexforex.com": {
   "name": "اوربکس",
@@ -3422,7 +3422,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-09"
  },
  "navatel.ir": {
   "name": "نواتل",
@@ -3822,7 +3822,7 @@
   "confidence": 0.6,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-09"
  },
  "t:b0783432c8": {
   "name": "t:b0783432c8",
@@ -6420,7 +6420,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-10-21",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:083c14e82e": {
   "name": "پیشگامان",
@@ -7786,7 +7786,7 @@
   "confidence": 0.6,
   "source": "llm",
   "first_seen": "2026-10-24",
-  "last_seen": "2026-12-06"
+  "last_seen": "2026-12-09"
  },
  "t:52ac5718d9": {
   "name": "نامشخص",
@@ -13216,7 +13216,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:ee2011246e": {
   "name": "نامشخص",
@@ -16356,7 +16356,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "hooshemasnoei.com": {
   "name": "هوش مصنوعی",
@@ -16476,7 +16476,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "firouzeh.gallery": {
   "name": "فیروزه گالری",
@@ -16496,7 +16496,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-06"
+  "last_seen": "2026-12-09"
  },
  "t:9fd77ec612": {
   "name": "بیت پین",
@@ -16666,7 +16666,7 @@
   "confidence": 0.99,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-06"
+  "last_seen": "2026-12-09"
  },
  "hostdl.com": {
   "name": "هاست دی ال",
@@ -17076,7 +17076,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:3d471c805f": {
   "name": "نامشخص",
@@ -17610,7 +17610,7 @@
   "level": "own",
   "source": "name-match",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "as:1--e4d6e16b": {
   "name": "نامشخص",
@@ -17688,7 +17688,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "tries": 1,
   "last_try": "2026-12-08"
  },
@@ -18613,6 +18613,20 @@
   "level": "vertical",
   "message": "خرید ست ورزشی با قیمت اقتصادی و در ۴ قسط",
   "domain_guess": "janasport.com",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "as:600.400--042b1bcf": {
+  "name": "پروناتس",
+  "name_en": "Pronuts",
+  "vertical": "supermarket",
+  "level": "vertical",
+  "message": "خرید انواع کره های آجیلی پروناتس با امکان پرداخت اقساطی اسنپ‌پی",
+  "domain_guess": "pronuts.ir",
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-09",
