@@ -3158,7 +3158,7 @@
   "confidence": 0.5,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "vibe.ir": {
   "name": "وایب",
@@ -3872,7 +3872,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "fooladiranian.com": {
   "name": "فولاد ایرانیان",
@@ -5366,7 +5366,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-06"
+  "last_seen": "2026-12-09"
  },
  "t:8fdef83c85": {
   "name": "بای کیف",
@@ -5406,7 +5406,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:9179441a2b": {
   "name": "شیدا",
@@ -8030,7 +8030,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "jamilian.net": {
   "name": "دکتر جمیلیان",
@@ -8050,7 +8050,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "img:8413ff5986e795": {
   "name": "بانک تجارت",
@@ -10702,7 +10702,7 @@
   "confidence": 0.6,
   "source": "llm",
   "first_seen": "2026-10-30",
-  "last_seen": "2026-11-17"
+  "last_seen": "2026-12-09"
  },
  "t:f77b8bf405": {
   "name": "خودرو۴۵",
@@ -12922,7 +12922,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-11-02",
-  "last_seen": "2026-11-02"
+  "last_seen": "2026-12-09"
  },
  "whymaliyat.com": {
   "name": "وای مالیات",
@@ -13562,7 +13562,7 @@
   "confidence": 0.8,
   "source": "vision",
   "first_seen": "2026-11-06",
-  "last_seen": "2026-11-10"
+  "last_seen": "2026-12-09"
  },
  "t:ea9fa3f241": {
   "name": "اسنپ مارکت",
@@ -14134,7 +14134,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-11-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "t:bb2c97e173": {
   "name": "خودرو۴۵",
@@ -15790,7 +15790,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-11-15",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "baharoil.com": {
   "name": "روغن بهار",
@@ -16656,7 +16656,7 @@
   "confidence": 0.75,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-09"
  },
  "mci.ir": {
   "name": "همراه اول",
@@ -17788,7 +17788,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "tries": 1,
   "last_try": "2026-12-08"
  },
@@ -18655,6 +18655,132 @@
   "level": "none",
   "message": "بونوس ویژه اولین واریز برای کاربران جدید آلپاری",
   "domain_guess": "alpari.com",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "mizito.ir": {
+  "name": "میزیتو",
+  "name_en": "Mizito",
+  "vertical": "services",
+  "level": "none",
+  "message": "معرفی سامانه آنلاین مدیریت پروژه و کسب‌وکار میزیتو",
+  "domain_guess": "mizito.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "as:image--d5eec2bc": {
+  "name": "برجیس",
+  "name_en": "Berjis",
+  "vertical": "beauty_health",
+  "level": "vertical",
+  "message": "دستگاه فیزیوتراپی و فارادیک برجیس برای لاغری و درمان درد سیاتیک در خانه",
+  "domain_guess": "berjis.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "bam30.com": {
+  "name": "الیکس",
+  "name_en": "Ellix",
+  "vertical": "beauty_health",
+  "level": "vertical",
+  "message": "۴۰٪ تخفیف ویژه کرم ضد چروک الیکس",
+  "domain_guess": "panberes.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "img:a90b2acb99feac": {
+  "name": "بانک پارسیان",
+  "name_en": "Parsian Bank",
+  "vertical": "crypto_finance",
+  "level": "none",
+  "message": "تبلیغ برند بانک پارسیان",
+  "domain_guess": "parsianbank.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "img:563f6ff4241565": {
+  "name": "الف",
+  "name_en": "Alef",
+  "vertical": "media",
+  "level": "none",
+  "message": "تبلیغات در پایگاه خبری الف",
+  "domain_guess": "alef.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "farasood.ir": {
+  "name": "فراسود ملت",
+  "name_en": "Farasood Mellat",
+  "vertical": "crypto_finance",
+  "level": "none",
+  "message": "سرمایه‌گذاری در صندوق درآمد ثابت آتیه ملت با ۴۰.۵٪ بازدهی",
+  "domain_guess": "farasood.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "parskhodro.ir": {
+  "name": "پارس خودرو",
+  "name_en": "Pars Khodro",
+  "vertical": "auto",
+  "level": "none",
+  "message": "تبلیغ برند پارس خودرو",
+  "domain_guess": "parskhodro.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "as:native-fameli--23bff086": {
+  "name": "دیجی‌پی",
+  "name_en": "Digipay",
+  "vertical": "fintech_bnpl",
+  "level": "own",
+  "message": "دریافت تا ۴۰۰ میلیون تومان اعتبار خرید با توثیق سهام فملی",
+  "domain_guess": "mydigipay.com",
+  "confidence": 0.85,
+  "source": "vision",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "tries": 1,
+  "last_try": "2026-12-09"
+ },
+ "img:1a8a8212b32f62": {
+  "name": "بانک مسکن",
+  "name_en": "Bank Maskan",
+  "vertical": "crypto_finance",
+  "level": "none",
+  "message": "نسیم می‌تواند قایق را به حرکت درآورد (تبلیغ خدمات بانک مسکن)",
+  "domain_guess": "bank-maskan.ir",
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-09",
