@@ -514,7 +514,7 @@
   "vertical": "supermarket",
   "level": "vertical",
   "source": "config",
-  "last_seen": "2026-12-06"
+  "last_seen": "2026-12-10"
  },
  "snapp.market": {
   "name": "اسنپ‌مارکت",
@@ -914,7 +914,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-10"
  },
  "azkiagent.com": {
   "name": "ازکی سلر (ازکی)",
@@ -1044,7 +1044,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-10"
  },
  "t:37225d860f": {
   "name": "ردتون",
@@ -1240,7 +1240,7 @@
   "level": "own",
   "source": "name-match",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-10"
  },
  "brand:اسنپ‌پی": {
   "name": "اسنپ‌پی",
@@ -2374,7 +2374,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-10"
  },
  "ivira.ai": {
   "name": "ویرا",
@@ -2700,7 +2700,7 @@
   "confidence": 0.98,
   "source": "vision",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-10"
  },
  "brand:طلاسی": {
   "name": "طلاسی",
@@ -2928,7 +2928,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-10"
  },
  "rsmta.ir": {
   "name": "راکستار ام تی ای",
@@ -3422,7 +3422,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-10"
  },
  "navatel.ir": {
   "name": "نواتل",
@@ -3432,7 +3432,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-10"
  },
  "t:51b8805fa8": {
   "name": "نوین وان",
@@ -3522,7 +3522,7 @@
   "confidence": 0.75,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-10"
  },
  "t:6810d69878": {
   "name": "t:6810d69878",
@@ -3542,7 +3542,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-10"
  },
  "etender.ir": {
   "name": "ایران تندر",
@@ -3762,7 +3762,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-11-07"
+  "last_seen": "2026-12-10"
  },
  "versland.io": {
   "name": "ورسلند",
@@ -3882,7 +3882,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-10"
  },
  "t:4d36cbf17a": {
   "name": "همکاران سیستم",
@@ -5018,7 +5018,7 @@
   "level": "vertical",
   "source": "name-match",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-10"
  },
  "minoosaclinic.com": {
   "name": "اسنپ‌پی",
@@ -5186,7 +5186,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-10"
  },
  "t:1f99237a35": {
   "name": "صندوق طلای مثقال",
@@ -7460,7 +7460,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-24",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-10"
  },
  "lifewebco.com": {
   "name": "لایف وب",
@@ -8158,7 +8158,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-10"
  },
  "nikpardakht.com": {
   "name": "اوکی اکسچنج",
@@ -8270,7 +8270,7 @@
   "confidence": 0.99,
   "source": "llm",
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-10"
  },
  "t:65c54d7dd6": {
   "name": "بیت پین",
@@ -12110,7 +12110,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-11-01",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-10"
  },
  "t:e41dc71c86": {
   "name": "اسنپ",
@@ -13216,7 +13216,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-10"
  },
  "t:ee2011246e": {
   "name": "نامشخص",
@@ -13296,7 +13296,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-06"
+  "last_seen": "2026-12-10"
  },
  "t:81f179fedd": {
   "name": "کاریزما",
@@ -13606,7 +13606,7 @@
   "level": "vertical",
   "source": "name-match",
   "first_seen": "2026-11-06",
-  "last_seen": "2026-12-06"
+  "last_seen": "2026-12-10"
  },
  "ebidar.com": {
   "name": "ای بیدار",
@@ -17076,7 +17076,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-10"
  },
  "t:3d471c805f": {
   "name": "نامشخص",
@@ -17166,7 +17166,7 @@
   "level": "vertical",
   "source": "name-match",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-10"
  },
  "t:0ef650b2d2": {
   "name": "صندوق نخل",
@@ -17266,7 +17266,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-10"
  },
  "learnfiles.com": {
   "name": "لرن فایلز",
@@ -17276,7 +17276,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-10"
  },
  "t:9b05de3bea": {
   "name": "نامشخص",
@@ -17448,7 +17448,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-10"
  },
  "img:3280e1a36233bc": {
   "name": "مهان",
@@ -18066,7 +18066,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -18258,7 +18258,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -18294,7 +18294,7 @@
   "confidence": 0.2,
   "source": "llm",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -18476,7 +18476,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -18686,7 +18686,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -18742,7 +18742,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -18756,7 +18756,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -18881,6 +18881,62 @@
   "level": "none",
   "message": "مشاوره تحصیلی و کنکور توسط دکتر آراد مبشرافدم",
   "domain_guess": "hintplus.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-10",
+  "tries": 1,
+  "last_try": "2026-12-10"
+ },
+ "img:21bea0cf7605a6": {
+  "name": "آلپاری",
+  "name_en": "Alpari",
+  "vertical": "crypto_finance",
+  "level": "none",
+  "message": "هدیه ۵۰۰ دلاری ویژه اولین واریز کاربران جدید با کد تخفیف ALPARI500",
+  "domain_guess": "alpari.com",
+  "confidence": 0.98,
+  "source": "vision",
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-10",
+  "tries": 1,
+  "last_try": "2026-12-10"
+ },
+ "as:karmaye-industrial-redesign.webp--a19634ff": {
+  "name": "کارن کراد",
+  "name_en": "Karen Crowd",
+  "vertical": "crypto_finance",
+  "level": "none",
+  "message": "طرح سرمایه‌گذاری جمعی در تولید سطل ۲۰ لیتری با پیش‌بینی ۵۰ درصد سود",
+  "domain_guess": "karencrowd.com",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-10",
+  "tries": 1,
+  "last_try": "2026-12-10"
+ },
+ "anbarito1502.com": {
+  "name": "انباریتو",
+  "name_en": "Anbarito",
+  "vertical": "services",
+  "level": "none",
+  "message": "اجاره انبار اختصاصی و نگهداری لوازم منزل و کالا در سراسر تهران با مجوز و بیمه",
+  "domain_guess": "anbarito1502.com",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-10",
+  "tries": 1,
+  "last_try": "2026-12-10"
+ },
+ "as:600x400-native-01--5c9163be": {
+  "name": "لایی بازی",
+  "name_en": "Layi Bazi",
+  "vertical": "media",
+  "level": "none",
+  "message": "لایی بکش، رکورد بزن و ۵۰۰ میلیون جایزه ببر",
+  "domain_guess": "layibazi.ir",
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-10",
