@@ -1386,7 +1386,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-10"
  },
  "zarpin.com": {
   "name": "زرپین",
@@ -1536,7 +1536,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-10"
  },
  "t:b7238f3d27": {
   "name": "تبدیل",
@@ -2084,7 +2084,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-06"
+  "last_seen": "2026-12-10"
  },
  "meschi.ir": {
   "name": "مس چی",
@@ -5366,7 +5366,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-10"
  },
  "t:8fdef83c85": {
   "name": "بای کیف",
@@ -8260,7 +8260,7 @@
   "confidence": 0.98,
   "source": "llm",
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-10"
  },
  "bitpin.ir": {
   "name": "بیت پین",
@@ -8350,7 +8350,7 @@
   "confidence": 0.92,
   "source": "llm",
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-06"
+  "last_seen": "2026-12-10"
  },
  "t:5eb6b0779b": {
   "name": "بیت پین",
@@ -13686,7 +13686,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-11-07",
-  "last_seen": "2026-12-06"
+  "last_seen": "2026-12-10"
  },
  "t:9cdd7587a2": {
   "name": "صرافی ارز دیجیتال",
@@ -15790,7 +15790,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-11-15",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-10"
  },
  "baharoil.com": {
   "name": "روغن بهار",
@@ -17660,7 +17660,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-10",
   "tries": 1,
   "last_try": "2026-12-08"
  },
@@ -17805,16 +17805,16 @@
   "last_try": "2026-12-08"
  },
  "as:600x400--91f7a8fd": {
-  "name": "نامشخص",
-  "name_en": null,
+  "name": "ازکی سلر",
+  "name_en": "Azki Seller",
   "vertical": "services",
   "level": "none",
-  "confidence": 0.25,
+  "confidence": 0.95,
   "source": "llm",
-  "first_seen": "2026-12-08",
-  "last_seen": "2026-12-09",
-  "tries": 1,
-  "last_try": "2026-12-08"
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-10",
+  "tries": 2,
+  "last_try": "2026-12-10"
  },
  "sakkoo.ir": {
   "name": "سکو",
@@ -17994,7 +17994,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -18402,7 +18402,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -18574,7 +18574,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -18939,6 +18939,138 @@
   "domain_guess": "layibazi.ir",
   "confidence": 0.95,
   "source": "vision",
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-10",
+  "tries": 1,
+  "last_try": "2026-12-10"
+ },
+ "as:1--575edcbd": {
+  "name": "ارگوتک",
+  "name_en": "Ergotech",
+  "vertical": "home_appliances",
+  "level": "vertical",
+  "confidence": 0.85,
+  "source": "llm",
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-10",
+  "tries": 1,
+  "last_try": "2026-12-10"
+ },
+ "as:image--f7f94665": {
+  "name": "نامشخص",
+  "name_en": "Unknown",
+  "vertical": "digital_gold",
+  "level": "vertical",
+  "confidence": 0.25,
+  "source": "llm",
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-10",
+  "tries": 1,
+  "last_try": "2026-12-10"
+ },
+ "as:Yektanet_Serna_iPhone_1672x941--09ce5f1b": {
+  "name": "سرنا",
+  "name_en": "Serna",
+  "vertical": "education",
+  "level": "none",
+  "confidence": 0.8,
+  "source": "llm",
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-10",
+  "tries": 1,
+  "last_try": "2026-12-10"
+ },
+ "as:NewYektanet-Parmis__600_x_400_px_3--23b2aaa0": {
+  "name": "پارمیس",
+  "name_en": "Parmis",
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.9,
+  "source": "llm",
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-10",
+  "tries": 1,
+  "last_try": "2026-12-10"
+ },
+ "t:11341d7a57": {
+  "name": "ازکی سلر",
+  "name_en": "Azki Seller",
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-10",
+  "tries": 1,
+  "last_try": "2026-12-10"
+ },
+ "motahari.org": {
+  "name": "انتشارات صدرا",
+  "name_en": "Sadra Publication",
+  "vertical": "books_stationery",
+  "level": "vertical",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-10",
+  "tries": 1,
+  "last_try": "2026-12-10"
+ },
+ "as:3--c4cdcd64": {
+  "name": "ارگوتک",
+  "name_en": "Ergotech",
+  "vertical": "home_appliances",
+  "level": "vertical",
+  "confidence": 0.85,
+  "source": "llm",
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-10",
+  "tries": 1,
+  "last_try": "2026-12-10"
+ },
+ "as:AzkiSeller-BANNER-ADS_400-400-v4--df8f2663": {
+  "name": "ازکی سلر",
+  "name_en": "Azki Seller",
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-10",
+  "tries": 1,
+  "last_try": "2026-12-10"
+ },
+ "as:640_X_1136n--4061dfcb": {
+  "name": "فایت کلاب",
+  "name_en": "Fight Club",
+  "vertical": "media",
+  "level": "none",
+  "confidence": 0.7,
+  "source": "llm",
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-10",
+  "tries": 1,
+  "last_try": "2026-12-10"
+ },
+ "as:xantia-vs-peugeot-pars-tu5_cover_push--e228e155": {
+  "name": "خودرو ۴۵",
+  "name_en": "Khodro45",
+  "vertical": "auto",
+  "level": "none",
+  "confidence": 0.9,
+  "source": "llm",
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-10",
+  "tries": 1,
+  "last_try": "2026-12-10"
+ },
+ "t:ce35af6684": {
+  "name": "نامشخص",
+  "name_en": "Unknown",
+  "vertical": "media",
+  "level": "none",
+  "confidence": 0.25,
+  "source": "llm",
   "first_seen": "2026-12-10",
   "last_seen": "2026-12-10",
   "tries": 1,
