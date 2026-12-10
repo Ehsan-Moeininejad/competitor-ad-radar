@@ -2057,7 +2057,8 @@
   "tgju.org"
  ],
  "fa.wikipedia.org": [
-  "dailytec.ir"
+  "dailytec.ir",
+  "time.ir"
  ],
  "azinblog.ir": [
   "dailytec.ir"
@@ -2466,5 +2467,17 @@
  ],
  "emdadhyundai724.com": [
   "aftabnews.ir"
+ ],
+ "radcom.co": [
+  "time.ir"
+ ],
+ "fa.wikiquote.org": [
+  "time.ir"
+ ],
+ "nginx.org": [
+  "mojnews.com"
+ ],
+ "nginx.com": [
+  "mojnews.com"
  ]
 }
