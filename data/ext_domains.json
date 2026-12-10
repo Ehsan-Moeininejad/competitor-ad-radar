@@ -394,7 +394,8 @@
   "alef.ir",
   "ecoiran.com",
   "donya-e-eqtesad.com",
-  "financialtribune.com"
+  "financialtribune.com",
+  "tejaratefarda.com"
  ],
  "irchem.ir": [
   "alef.ir",
@@ -837,7 +838,8 @@
   "ecoiran.com",
   "donya-e-eqtesad.com",
   "niniban.com",
-  "sharghdaily.com"
+  "sharghdaily.com",
+  "tejaratefarda.com"
  ],
  "playpod.ir": [
   "p30day.ir"
@@ -1886,15 +1888,18 @@
  ],
  "donya-e-eqtesad.com": [
   "ecoiran.com",
-  "financialtribune.com"
+  "financialtribune.com",
+  "tejaratefarda.com"
  ],
  "financialtribune.com": [
   "ecoiran.com",
-  "donya-e-eqtesad.com"
+  "donya-e-eqtesad.com",
+  "tejaratefarda.com"
  ],
  "events.donya-e-eqtesad.com": [
   "ecoiran.com",
-  "financialtribune.com"
+  "financialtribune.com",
+  "tejaratefarda.com"
  ],
  "donyayebourse.com": [
   "ecoiran.com",
@@ -1907,7 +1912,8 @@
  ],
  "book.donya-e-eqtesad.com": [
   "ecoiran.com",
-  "financialtribune.com"
+  "financialtribune.com",
+  "tejaratefarda.com"
  ],
  "deic.vc": [
   "ecoiran.com",
@@ -1970,7 +1976,8 @@
  ],
  "ecoiran.com": [
   "donya-e-eqtesad.com",
-  "financialtribune.com"
+  "financialtribune.com",
+  "tejaratefarda.com"
  ],
  "maanapp.ir": [
   "drsaina.com"
@@ -1991,7 +1998,8 @@
   "financialtribune.com"
  ],
  "lms.donya-e-eqtesad.com": [
-  "financialtribune.com"
+  "financialtribune.com",
+  "tejaratefarda.com"
  ],
  "arzdigital.com": [
   "nabzebourse.com",
@@ -2479,5 +2487,8 @@
  ],
  "nginx.com": [
   "mojnews.com"
+ ],
+ "jaaar.com": [
+  "tejaratefarda.com"
  ]
 }

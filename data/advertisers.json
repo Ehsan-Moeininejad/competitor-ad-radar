@@ -1376,7 +1376,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-10"
  },
  "yeklinks.ir": {
   "name": "یک لینک",
@@ -2104,7 +2104,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-10"
  },
  "t:cfc9a698c8": {
   "name": "خودرو45",
@@ -3108,7 +3108,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-10"
  },
  "tapsell.ir": {
   "name": "تپسل",
@@ -3682,7 +3682,7 @@
   "confidence": 0.75,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-11-17"
+  "last_seen": "2026-12-10"
  },
  "t:5b09039ac1": {
   "name": "نواتل",
@@ -4414,7 +4414,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-11-11"
+  "last_seen": "2026-12-10"
  },
  "t:b30aa13734": {
   "name": "هلو اسپاد",
@@ -5026,7 +5026,7 @@
   "level": "vertical",
   "source": "name-match",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-06"
+  "last_seen": "2026-12-10"
  },
  "axon.me": {
   "name": "اکسون",
@@ -7364,7 +7364,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-10-23",
-  "last_seen": "2026-11-15"
+  "last_seen": "2026-12-10"
  },
  "t:5b3ae780ae": {
   "name": "فرنا",
@@ -13266,7 +13266,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-10"
  },
  "t:ef15211a96": {
   "name": "کاریزما",
@@ -14134,7 +14134,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-11-08",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-10"
  },
  "t:bb2c97e173": {
   "name": "خودرو۴۵",
@@ -15852,7 +15852,7 @@
   "confidence": 0.98,
   "source": "vision",
   "first_seen": "2026-11-15",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-10"
  },
  "viraidc.ir": {
   "name": "ابرویدا",
@@ -15924,7 +15924,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-11-15",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-10"
  },
  "t:746cedda55": {
   "name": "فیروزه",
@@ -17522,7 +17522,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "tries": 1,
   "last_try": "2026-12-06"
  },
@@ -18770,7 +18770,7 @@
   "confidence": 0.85,
   "source": "vision",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-10",
   "tries": 1,
   "last_try": "2026-12-09"
  },
