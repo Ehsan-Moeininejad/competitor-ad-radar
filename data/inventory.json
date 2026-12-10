@@ -443,12 +443,6 @@
   "network": "direct",
   "last_seen": "2026-12-10"
  },
- "khabarvarzeshi.com|home|popup|interstitial|desktop": {
-  "first_seen": "2026-10-18",
-  "size": "Custom ~180x100",
-  "network": "direct",
-  "last_seen": "2026-11-09"
- },
  "khabarvarzeshi.com|home|header|display|desktop": {
   "first_seen": "2026-10-18",
   "size": "Banner 468x60",
@@ -1348,18 +1342,6 @@
   "size": "Native widget ×1",
   "network": "mediaad_tapsell",
   "last_seen": "2026-12-09"
- },
- "mamifood.org|home|header|display|mobile": {
-  "first_seen": "2026-10-18",
-  "size": "Custom ~390x820",
-  "network": "unknown:searchresultsworld.com",
-  "last_seen": "2026-11-09"
- },
- "mamifood.org|home|header|display|desktop": {
-  "first_seen": "2026-10-18",
-  "size": "Custom ~1370x880",
-  "network": "unknown:searchresultsworld.com",
-  "last_seen": "2026-11-09"
  },
  "iranpokht.ir|home|sidebar|native|desktop": {
   "first_seen": "2026-10-18",
@@ -2287,12 +2269,6 @@
   "first_seen": "2026-10-18",
   "last_seen": "2026-12-09"
  },
- "khabarvarzeshi.com|home|sticky|video|mobile": {
-  "first_seen": "2026-10-18",
-  "size": "Custom ~140x80",
-  "network": "direct",
-  "last_seen": "2026-11-09"
- },
  "tala.ir|home|sticky|sticky_banner|mobile": {
   "first_seen": "2026-10-18",
   "size": "Custom ~140x100",
@@ -3072,12 +3048,6 @@
   "size": "Native widget ×3",
   "network": "mediaad_tapsell",
   "last_seen": "2026-11-18"
- },
- "entekhab.ir|home|sticky|sticky_banner|desktop": {
-  "first_seen": "2026-11-09",
-  "size": "Custom ~90x60",
-  "network": "yektanet",
-  "last_seen": "2026-11-09"
  },
  "zoomit.ir|home|above_fold|display|desktop": {
   "first_seen": "2026-11-09",
