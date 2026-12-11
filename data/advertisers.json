@@ -88,7 +88,7 @@
   "vertical": "marketplace",
   "level": "core",
   "source": "config",
-  "last_seen": "2026-11-13"
+  "last_seen": "2026-12-11"
  },
  "offch.com": {
   "name": "آف‌چ",
@@ -447,7 +447,7 @@
   "vertical": "auto",
   "level": "vertical",
   "source": "config",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-11"
  },
  "abzarmart.com": {
   "name": "ابزارمارت",
@@ -708,7 +708,7 @@
   "level": "vertical",
   "source": "name-match",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-11"
  },
  "aflo.ir": {
   "name": "دیجی‌کالا",
@@ -1388,7 +1388,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-10"
+  "last_seen": "2026-12-11"
  },
  "zarpin.com": {
   "name": "زرپین",
@@ -4376,11 +4376,13 @@
   "name": "نامشخص",
   "name_en": null,
   "vertical": "beauty_health",
-  "level": "none",
-  "confidence": 0.6,
+  "level": "vertical",
+  "confidence": 0.3,
   "source": "llm",
-  "first_seen": "2026-10-19",
-  "last_seen": "2026-11-17"
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "tries": 1,
+  "last_try": "2026-12-11"
  },
  "t:b774217976": {
   "name": "نامشخص",
@@ -5372,7 +5374,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-10"
+  "last_seen": "2026-12-11"
  },
  "t:8fdef83c85": {
   "name": "بای کیف",
@@ -10068,7 +10070,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-10-29",
-  "last_seen": "2026-11-02"
+  "last_seen": "2026-12-11"
  },
  "t:44bb981399": {
   "name": "نامشخص",
@@ -13272,7 +13274,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-10"
+  "last_seen": "2026-12-11"
  },
  "t:ef15211a96": {
   "name": "کاریزما",
@@ -16702,7 +16704,7 @@
   "confidence": 0.75,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-11"
  },
  "t:071c35a3d3": {
   "name": "اسنپ باکس",
@@ -17780,13 +17782,13 @@
   "name": "نامشخص",
   "name_en": null,
   "vertical": "fintech_bnpl",
-  "level": "vertical",
-  "confidence": 0.25,
+  "level": "none",
+  "confidence": 0.2,
   "source": "llm",
-  "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08",
-  "tries": 1,
-  "last_try": "2026-12-08"
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "tries": 2,
+  "last_try": "2026-12-11"
  },
  "as:image--2cc4d9c1": {
   "name": "پارمیس",
@@ -17832,7 +17834,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-11",
   "tries": 1,
   "last_try": "2026-12-08"
  },
@@ -18120,13 +18122,13 @@
   "name": "نامشخص",
   "name_en": null,
   "vertical": "beauty_health",
-  "level": "none",
-  "confidence": 0.2,
+  "level": "vertical",
+  "confidence": 0.3,
   "source": "llm",
-  "first_seen": "2026-12-09",
-  "last_seen": "2026-12-09",
-  "tries": 1,
-  "last_try": "2026-12-09"
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "tries": 2,
+  "last_try": "2026-12-11"
  },
  "t:b88e3012d9": {
   "name": "انتشارات صدرا",
@@ -18447,10 +18449,10 @@
   "level": "none",
   "confidence": 0.2,
   "source": "llm",
-  "first_seen": "2026-12-09",
-  "last_seen": "2026-12-10",
-  "tries": 1,
-  "last_try": "2026-12-09"
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "tries": 2,
+  "last_try": "2026-12-11"
  },
  "nobparts.com": {
   "name": "نوب پارتس",
@@ -18486,7 +18488,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-11",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -20655,6 +20657,478 @@
   "domain_guess": "yjc.ir",
   "confidence": 0.9,
   "source": "vision",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "tries": 1,
+  "last_try": "2026-12-11"
+ },
+ "t:dc54b20a3c": {
+  "name": "شیدا",
+  "name_en": "Sheyda",
+  "vertical": "media",
+  "level": "none",
+  "confidence": 0.7,
+  "source": "llm",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "tries": 1,
+  "last_try": "2026-12-11"
+ },
+ "t:335a030f1c": {
+  "name": "شیدا",
+  "name_en": "Sheyda",
+  "vertical": "media",
+  "level": "none",
+  "confidence": 0.9,
+  "source": "llm",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "tries": 1,
+  "last_try": "2026-12-11"
+ },
+ "as:native-lotus--895f2cdf": {
+  "name": "تامین سرمایه لوتوس پارسیان",
+  "name_en": "Lotus Parsian",
+  "vertical": "fintech_bnpl",
+  "level": "vertical",
+  "message": "دریافت تا ۴۰۰ میلیون تومان اعتبار خرید با توثیق واحدهای صندوق طلای لوتوس",
+  "domain_guess": "lotusib.com",
+  "confidence": 0.85,
+  "source": "vision",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "tries": 1,
+  "last_try": "2026-12-11"
+ },
+ "as:native-fameli-hands--08f492f6": {
+  "name": "گروه مالی فیروزه",
+  "name_en": "Firouzeh Group",
+  "vertical": "fintech_bnpl",
+  "level": "vertical",
+  "message": "اعطای ۴۰۰ میلیون تومان اعتبار خرید اقساطی به سهامداران نماد فملی",
+  "domain_guess": "firouzeh.com",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "tries": 1,
+  "last_try": "2026-12-11"
+ },
+ "as:fightclub-600x400--7385d992": {
+  "name": "شیدا",
+  "name_en": "Sheyda",
+  "vertical": "media",
+  "level": "none",
+  "confidence": 0.9,
+  "source": "llm",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "tries": 1,
+  "last_try": "2026-12-11"
+ },
+ "as:native-vebmelat--1c61b132": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "fintech_bnpl",
+  "level": "vertical",
+  "confidence": 0.4,
+  "source": "llm",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "tries": 1,
+  "last_try": "2026-12-11"
+ },
+ "t:20223138f9": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "beauty_health",
+  "level": "vertical",
+  "confidence": 0.3,
+  "source": "llm",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "tries": 1,
+  "last_try": "2026-12-11"
+ },
+ "t:5257d6a694": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "beauty_health",
+  "level": "vertical",
+  "confidence": 0.3,
+  "source": "llm",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "tries": 1,
+  "last_try": "2026-12-11"
+ },
+ "t:a4c45dd578": {
+  "name": "اکوگلد",
+  "name_en": "EcoGold",
+  "vertical": "digital_gold",
+  "level": "vertical",
+  "confidence": 0.8,
+  "source": "llm",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "tries": 1,
+  "last_try": "2026-12-11"
+ },
+ "t:37111bc29b": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "beauty_health",
+  "level": "vertical",
+  "confidence": 0.3,
+  "source": "llm",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "tries": 1,
+  "last_try": "2026-12-11"
+ },
+ "t:8b20fc39db": {
+  "name": "خودرو ۴۵",
+  "name_en": "Khodro45",
+  "vertical": "auto",
+  "level": "vertical",
+  "confidence": 0.8,
+  "source": "llm",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "tries": 1,
+  "last_try": "2026-12-11"
+ },
+ "t:ca5c71288c": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "fintech_bnpl",
+  "level": "vertical",
+  "confidence": 0.4,
+  "source": "llm",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "tries": 1,
+  "last_try": "2026-12-11"
+ },
+ "t:9eb1356322": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "fintech_bnpl",
+  "level": "vertical",
+  "confidence": 0.4,
+  "source": "llm",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "tries": 1,
+  "last_try": "2026-12-11"
+ },
+ "t:e46e0109c4": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "fintech_bnpl",
+  "level": "vertical",
+  "confidence": 0.4,
+  "source": "llm",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "tries": 1,
+  "last_try": "2026-12-11"
+ },
+ "t:f026515d6f": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "beauty_health",
+  "level": "vertical",
+  "confidence": 0.3,
+  "source": "llm",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "tries": 1,
+  "last_try": "2026-12-11"
+ },
+ "t:6b78992f97": {
+  "name": "پلی لیست",
+  "name_en": "Playlist",
+  "vertical": "media",
+  "level": "none",
+  "message": "تبلیغ اپلیکیشن پلی لیست با شعار هر لحظه هرجا پلی کن!",
+  "domain_guess": "playlist.ir",
+  "confidence": 0.85,
+  "source": "vision",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "tries": 1,
+  "last_try": "2026-12-11"
+ },
+ "t:67cb0fce04": {
+  "name": "اکوگلد",
+  "name_en": "EcoGold",
+  "vertical": "digital_gold",
+  "level": "vertical",
+  "confidence": 0.85,
+  "source": "llm",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "tries": 1,
+  "last_try": "2026-12-11"
+ },
+ "dgshahr.com": {
+  "name": "دیجی‌شهر",
+  "name_en": "Digishahr",
+  "vertical": "fintech_bnpl",
+  "level": "vertical",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "tries": 1,
+  "last_try": "2026-12-11"
+ },
+ "as:e3b7434c-ff20-4357-b95c-beef7deaba0c--6010e8fd": {
+  "name": "میلی",
+  "name_en": "Milli",
+  "vertical": "digital_gold",
+  "level": "none",
+  "message": "کمپین طلا بخر، نقره ببر با قرعه‌کشی ۱۰ کیلو نقره برای ۱۰۰ برنده",
+  "domain_guess": "milli.gold",
+  "confidence": 0.9,
+  "source": "vision",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "tries": 1,
+  "last_try": "2026-12-11"
+ },
+ "as:ecogold_native_2_640x360--26ffc101": {
+  "name": "اکوگلد",
+  "name_en": "EcoGold",
+  "vertical": "digital_gold",
+  "level": "vertical",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "tries": 1,
+  "last_try": "2026-12-11"
+ },
+ "t:888c5ef56b": {
+  "name": "اکوگلد",
+  "name_en": "EcoGold",
+  "vertical": "digital_gold",
+  "level": "vertical",
+  "confidence": 0.8,
+  "source": "llm",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "tries": 1,
+  "last_try": "2026-12-11"
+ },
+ "t:1a818dd7f3": {
+  "name": "ایسام",
+  "name_en": "Esam",
+  "vertical": "marketplace",
+  "level": "core",
+  "message": "خرید ساعت، جواهر و زیورآلات با بهترین قیمت در ایسام",
+  "domain_guess": "esam.ir",
+  "confidence": 0.98,
+  "source": "vision",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "tries": 1,
+  "last_try": "2026-12-11"
+ },
+ "t:8d4275739e": {
+  "name": "ایسام",
+  "name_en": "Esam",
+  "vertical": "marketplace",
+  "level": "core",
+  "message": "خرید سنگ فیروزه درشت مغز سنگ از ایسام",
+  "domain_guess": "esam.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "tries": 1,
+  "last_try": "2026-12-11"
+ },
+ "as:Persian_Donation_Screen_with_Controller--bd660d83": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.3,
+  "source": "llm",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "tries": 1,
+  "last_try": "2026-12-11"
+ },
+ "t:7daa90cf19": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "jewelry",
+  "level": "vertical",
+  "confidence": 0.3,
+  "source": "llm",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "tries": 1,
+  "last_try": "2026-12-11"
+ },
+ "as:image--e682e012": {
+  "name": "ایلنا",
+  "name_en": "ILNA",
+  "vertical": "media",
+  "level": "none",
+  "message": "خبرگزاری کار ایران (ایلنا)",
+  "domain_guess": "ilna.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "tries": 1,
+  "last_try": "2026-12-11"
+ },
+ "as:Abryon_600x400--2e9541f3": {
+  "name": "ابریون",
+  "name_en": "Abryon",
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "tries": 1,
+  "last_try": "2026-12-11"
+ },
+ "as:Abryon_AD04_600x400--47c98365": {
+  "name": "ابریون",
+  "name_en": "Abryon",
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "tries": 1,
+  "last_try": "2026-12-11"
+ },
+ "as:720_480--6efe8bd0": {
+  "name": "اکوگلد",
+  "name_en": "EcoGold",
+  "vertical": "digital_gold",
+  "level": "vertical",
+  "confidence": 0.85,
+  "source": "llm",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "tries": 1,
+  "last_try": "2026-12-11"
+ },
+ "as:bulk-ad--fc3bace8": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "beauty_health",
+  "level": "vertical",
+  "confidence": 0.3,
+  "source": "llm",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "tries": 1,
+  "last_try": "2026-12-11"
+ },
+ "as:Abryon_AD03_v2_600x400--0cc66cc8": {
+  "name": "ابریون",
+  "name_en": "Abryon",
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "tries": 1,
+  "last_try": "2026-12-11"
+ },
+ "as:Abryon_AD06_600x400--ca6c0acb": {
+  "name": "ابریون",
+  "name_en": "Abryon",
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "tries": 1,
+  "last_try": "2026-12-11"
+ },
+ "as:Abryon_AD05_600x400--83e9d060": {
+  "name": "ابریون",
+  "name_en": "Abryon",
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "tries": 1,
+  "last_try": "2026-12-11"
+ },
+ "t:2458c8c9cd": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "jewelry",
+  "level": "vertical",
+  "confidence": 0.3,
+  "source": "llm",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "tries": 1,
+  "last_try": "2026-12-11"
+ },
+ "as:600-400-Light-SmallCity-Banner--7dddeb32": {
+  "name": "تجارچی",
+  "name_en": "Tejarchi",
+  "vertical": "auto",
+  "level": "vertical",
+  "message": "خرید اقساطی چراغ خودروهای مدیران خودرو و کرمان موتور با کیفیت OE",
+  "domain_guess": "tejarchi.com",
+  "confidence": 0.9,
+  "source": "vision",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "tries": 1,
+  "last_try": "2026-12-11"
+ },
+ "t:2d41109739": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "jewelry",
+  "level": "vertical",
+  "confidence": 0.3,
+  "source": "llm",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "tries": 1,
+  "last_try": "2026-12-11"
+ },
+ "as:640_X_1136n--ed0a5e8f": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "media",
+  "level": "none",
+  "confidence": 0.3,
+  "source": "llm",
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11",
+  "tries": 1,
+  "last_try": "2026-12-11"
+ },
+ "aiyo.ir": {
+  "name": "آیو",
+  "name_en": "Aiyo",
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.9,
+  "source": "llm",
   "first_seen": "2026-12-11",
   "last_seen": "2026-12-11",
   "tries": 1,
