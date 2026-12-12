@@ -157,7 +157,7 @@
   "vertical": "digital",
   "level": "vertical",
   "source": "config",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-12"
  },
  "shahrsakhtafzar.com": {
   "name": "شهر سخت‌افزار",
@@ -188,7 +188,7 @@
   "vertical": "home_appliances",
   "level": "vertical",
   "source": "config",
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "pakshoma.com": {
   "name": "پاکشوما",
@@ -764,7 +764,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "vendorsgg.com": {
   "name": "وندورز جی جی",
@@ -916,7 +916,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "azkiagent.com": {
   "name": "ازکی سلر (ازکی)",
@@ -1138,7 +1138,7 @@
   "confidence": 0.85,
   "source": "vision",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "rightel.ir": {
   "name": "رایتل",
@@ -1242,7 +1242,7 @@
   "level": "own",
   "source": "name-match",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "brand:اسنپ‌پی": {
   "name": "اسنپ‌پی",
@@ -1298,7 +1298,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "t:0642969274": {
   "name": "هراز",
@@ -2026,7 +2026,7 @@
   "confidence": 0.2,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -2048,7 +2048,7 @@
   "confidence": 0.2,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -2090,7 +2090,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "meschi.ir": {
   "name": "مس چی",
@@ -2170,7 +2170,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "t:c919c939f3": {
   "name": "مس چی",
@@ -2320,7 +2320,7 @@
   "confidence": 0.98,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "bank-melli.ir": {
   "name": "بانک ملی ایران",
@@ -2370,7 +2370,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "raastin.com": {
   "name": "راستین",
@@ -2934,7 +2934,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "rsmta.ir": {
   "name": "راکستار ام تی ای",
@@ -3194,7 +3194,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "t:6e5f7bad25": {
   "name": "خودرو۴۵",
@@ -3438,7 +3438,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "t:51b8805fa8": {
   "name": "نوین وان",
@@ -3458,7 +3458,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-12"
  },
  "t:6f6c649a99": {
   "name": "t:6f6c649a99",
@@ -3608,7 +3608,7 @@
   "confidence": 0.98,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "t:fcb722ad21": {
   "name": "t:fcb722ad21",
@@ -3888,7 +3888,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "t:4d36cbf17a": {
   "name": "همکاران سیستم",
@@ -4028,7 +4028,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-12"
  },
  "t:888cb3a93f": {
   "name": "خودرو45",
@@ -5026,7 +5026,7 @@
   "level": "vertical",
   "source": "name-match",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-10"
+  "last_seen": "2026-12-12"
  },
  "minoosaclinic.com": {
   "name": "اسنپ‌پی",
@@ -5614,7 +5614,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "t:3c3299c263": {
   "name": "t:3c3299c263",
@@ -7468,7 +7468,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-24",
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "lifewebco.com": {
   "name": "لایف وب",
@@ -8358,7 +8358,7 @@
   "confidence": 0.92,
   "source": "llm",
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-10"
+  "last_seen": "2026-12-12"
  },
  "t:5eb6b0779b": {
   "name": "بیت پین",
@@ -9682,7 +9682,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-10-29",
-  "last_seen": "2026-11-16"
+  "last_seen": "2026-12-12"
  },
  "t:7859a29b20": {
   "name": "رویش سبز",
@@ -9762,7 +9762,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-29",
-  "last_seen": "2026-11-15"
+  "last_seen": "2026-12-12"
  },
  "t:aabbc0f6f1": {
   "name": "هاست ایران",
@@ -10070,7 +10070,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "t:44bb981399": {
   "name": "نامشخص",
@@ -10428,7 +10428,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-30",
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "t:47a7a51089": {
   "name": "نامشخص",
@@ -10946,7 +10946,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-30",
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "t:35d5be93ca": {
   "name": "آهن شیراز",
@@ -13224,7 +13224,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "t:ee2011246e": {
   "name": "نامشخص",
@@ -16364,7 +16364,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "hooshemasnoei.com": {
   "name": "هوش مصنوعی",
@@ -16484,7 +16484,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "firouzeh.gallery": {
   "name": "فیروزه گالری",
@@ -16994,7 +16994,7 @@
   "confidence": 0.2,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -17186,7 +17186,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-12"
  },
  "t:31e98a3b3d": {
   "name": "ازکی",
@@ -17276,7 +17276,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "learnfiles.com": {
   "name": "لرن فایلز",
@@ -17338,7 +17338,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-12"
  },
  "img:fb7a886603bd13": {
   "name": "دندانپزشکی ایثار",
@@ -17410,7 +17410,7 @@
   "confidence": 0.85,
   "source": "vision",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "img:45f4dd11709009": {
   "name": "محک",
@@ -17458,7 +17458,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "img:3280e1a36233bc": {
   "name": "مهان",
@@ -17494,7 +17494,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "t:a23eff19bd": {
   "name": "امیرپاسارگاد",
@@ -17518,7 +17518,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-12",
   "tries": 1,
   "last_try": "2026-12-06"
  },
@@ -17558,7 +17558,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "tries": 1,
   "last_try": "2026-12-06"
  },
@@ -17604,7 +17604,7 @@
   "level": "vertical",
   "source": "name-match",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-12"
  },
  "brand:افق کوروش": {
   "name": "افق کوروش",
@@ -17822,7 +17822,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "tries": 2,
   "last_try": "2026-12-10"
  },
@@ -17866,25 +17866,25 @@
   "name": "نامشخص",
   "name_en": null,
   "vertical": "beauty_health",
-  "level": "vertical",
-  "confidence": 0.2,
+  "level": "none",
+  "confidence": 0.25,
   "source": "llm",
-  "first_seen": "2026-12-10",
-  "last_seen": "2026-12-11",
-  "tries": 2,
-  "last_try": "2026-12-10"
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "tries": 3,
+  "last_try": "2026-12-12"
  },
  "t:17b5dd9ade": {
   "name": "نامشخص",
   "name_en": null,
   "vertical": "beauty_health",
-  "level": "vertical",
-  "confidence": 0.2,
+  "level": "none",
+  "confidence": 0.25,
   "source": "llm",
-  "first_seen": "2026-12-10",
-  "last_seen": "2026-12-11",
-  "tries": 2,
-  "last_try": "2026-12-10"
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "tries": 3,
+  "last_try": "2026-12-12"
  },
  "plushamrah.com": {
   "name": "پلاس همراه",
@@ -18016,7 +18016,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -18040,7 +18040,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-12",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -18054,7 +18054,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "tries": 2,
   "last_try": "2026-12-11"
  },
@@ -18698,7 +18698,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -18740,7 +18740,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -18754,7 +18754,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -18768,7 +18768,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -18813,16 +18813,18 @@
   "last_try": "2026-12-10"
  },
  "as:%D8%A7%D9%88%D8%B1%D8%AC%DB%8C%D9%86%D8%--51dded54": {
-  "name": "نامشخص",
-  "name_en": null,
+  "name": "دیجی‌کالا",
+  "name_en": "Digikala",
   "vertical": "marketplace",
-  "level": "core",
-  "confidence": 0.2,
-  "source": "llm",
-  "first_seen": "2026-12-10",
-  "last_seen": "2026-12-11",
-  "tries": 1,
-  "last_try": "2026-12-10"
+  "level": "own",
+  "message": "بزرگ‌ترین حراج سال دیجی‌کالا همراه با شانس برنده شدن ۱۰ میلیارد تومان برای هر خرید",
+  "domain_guess": "digikala.com",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "tries": 2,
+  "last_try": "2026-12-12"
  },
  "bookora.net": {
   "name": "بوکورا",
@@ -18832,7 +18834,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "tries": 1,
   "last_try": "2026-12-10"
  },
@@ -18924,7 +18926,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "tries": 1,
   "last_try": "2026-12-10"
  },
@@ -18938,7 +18940,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "tries": 1,
   "last_try": "2026-12-10"
  },
@@ -18952,7 +18954,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "tries": 1,
   "last_try": "2026-12-10"
  },
@@ -18964,7 +18966,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-12",
   "tries": 1,
   "last_try": "2026-12-10"
  },
@@ -19078,15 +19080,15 @@
  },
  "t:ce35af6684": {
   "name": "نامشخص",
-  "name_en": "Unknown",
+  "name_en": null,
   "vertical": "media",
   "level": "none",
   "confidence": 0.25,
   "source": "llm",
-  "first_seen": "2026-12-10",
-  "last_seen": "2026-12-11",
-  "tries": 1,
-  "last_try": "2026-12-10"
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "tries": 2,
+  "last_try": "2026-12-12"
  },
  "as:600__400--855348b4": {
   "name": "البسکو",
@@ -19204,7 +19206,7 @@
   "confidence": 0.4,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -19522,7 +19524,7 @@
   "confidence": 0.2,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -19618,7 +19620,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -19656,7 +19658,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -19708,7 +19710,7 @@
   "confidence": 0.5,
   "source": "vision",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -19840,7 +19842,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -19900,7 +19902,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20056,7 +20058,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20116,7 +20118,7 @@
   "confidence": 0.1,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20164,7 +20166,7 @@
   "confidence": 0.3,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20274,7 +20276,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20352,7 +20354,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20592,7 +20594,7 @@
   "confidence": 0.9,
   "source": "vision",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -21020,7 +21022,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -21130,8 +21132,372 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "tries": 1,
   "last_try": "2026-12-11"
+ },
+ "as:41--d28da49f": {
+  "name": "آی پاسارگاد",
+  "name_en": "iPasargad",
+  "vertical": "crypto_finance",
+  "level": "none",
+  "confidence": 0.9,
+  "source": "llm",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "tries": 1,
+  "last_try": "2026-12-12"
+ },
+ "t:1fd919a22d": {
+  "name": "نواتل",
+  "name_en": "Navatel",
+  "vertical": "telecom",
+  "level": "none",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "tries": 1,
+  "last_try": "2026-12-12"
+ },
+ "t:266eccf885": {
+  "name": "نواتل",
+  "name_en": "Navatel",
+  "vertical": "telecom",
+  "level": "none",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "tries": 1,
+  "last_try": "2026-12-12"
+ },
+ "t:f5dbb9155e": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "crypto_finance",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "tries": 1,
+  "last_try": "2026-12-12"
+ },
+ "as:MediaAds_Yektanet.600x400.W1--1a2957bc": {
+  "name": "ویپاد",
+  "name_en": "Wepod",
+  "vertical": "fintech_bnpl",
+  "level": "vertical",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "tries": 1,
+  "last_try": "2026-12-12"
+ },
+ "as:karmaye-industrial-redesign.webp--3927be43": {
+  "name": "کارمایه",
+  "name_en": "Karmaye",
+  "vertical": "crypto_finance",
+  "level": "none",
+  "confidence": 0.8,
+  "source": "llm",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "tries": 1,
+  "last_try": "2026-12-12"
+ },
+ "as:Artboard_9--06fc8947": {
+  "name": "نواتل",
+  "name_en": "Navatel",
+  "vertical": "telecom",
+  "level": "none",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "tries": 1,
+  "last_try": "2026-12-12"
+ },
+ "t:9750baabd1": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "other",
+  "level": "none",
+  "confidence": 0.15,
+  "source": "llm",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "tries": 1,
+  "last_try": "2026-12-12"
+ },
+ "t:c17f35cb3c": {
+  "name": "بودی",
+  "name_en": "Budi",
+  "vertical": "digital",
+  "level": "vertical",
+  "confidence": 0.7,
+  "source": "llm",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "tries": 1,
+  "last_try": "2026-12-12"
+ },
+ "t:09dfbaca0d": {
+  "name": "نخل",
+  "name_en": "Nakhl",
+  "vertical": "crypto_finance",
+  "level": "none",
+  "confidence": 0.85,
+  "source": "llm",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "tries": 1,
+  "last_try": "2026-12-12"
+ },
+ "t:a8a1ebdaff": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "tries": 1,
+  "last_try": "2026-12-12"
+ },
+ "t:b80e5ea7d8": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "tries": 1,
+  "last_try": "2026-12-12"
+ },
+ "t:996782698b": {
+  "name": "نخل",
+  "name_en": "Nakhl",
+  "vertical": "crypto_finance",
+  "level": "none",
+  "confidence": 0.85,
+  "source": "llm",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "tries": 1,
+  "last_try": "2026-12-12"
+ },
+ "t:43c8610d9d": {
+  "name": "آی پاسارگاد",
+  "name_en": "iPasargad",
+  "vertical": "crypto_finance",
+  "level": "none",
+  "confidence": 0.9,
+  "source": "llm",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "tries": 1,
+  "last_try": "2026-12-12"
+ },
+ "t:ab2d6a0aae": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "beauty_health",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "tries": 1,
+  "last_try": "2026-12-12"
+ },
+ "t:1b0ec1264f": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "tries": 1,
+  "last_try": "2026-12-12"
+ },
+ "t:a717233a00": {
+  "name": "فراکوچ",
+  "name_en": "Faracoach",
+  "vertical": "education",
+  "level": "none",
+  "confidence": 0.6,
+  "source": "llm",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "tries": 1,
+  "last_try": "2026-12-12"
+ },
+ "t:c620a27694": {
+  "name": "فراکوچ",
+  "name_en": "Faracoach",
+  "vertical": "education",
+  "level": "none",
+  "confidence": 0.7,
+  "source": "llm",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "tries": 1,
+  "last_try": "2026-12-12"
+ },
+ "evand.com": {
+  "name": "فراکوچ",
+  "name_en": "Faracoach",
+  "vertical": "education",
+  "level": "none",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "tries": 1,
+  "last_try": "2026-12-12"
+ },
+ "isokia.com": {
+  "name": "ایزوکیا",
+  "name_en": "Isokia",
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "tries": 1,
+  "last_try": "2026-12-12"
+ },
+ "t:af683d3b67": {
+  "name": "طلاسی",
+  "name_en": "Talasi",
+  "vertical": "digital_gold",
+  "level": "vertical",
+  "confidence": 0.7,
+  "source": "llm",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "tries": 1,
+  "last_try": "2026-12-12"
+ },
+ "t:74597fe55c": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "beauty_health",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "tries": 1,
+  "last_try": "2026-12-12"
+ },
+ "as:photo_2026-09-14_20-12-10--5951271f": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "other",
+  "level": "none",
+  "confidence": 0.15,
+  "source": "llm",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "tries": 1,
+  "last_try": "2026-12-12"
+ },
+ "t:b2213fade1": {
+  "name": "بودی",
+  "name_en": "Budi",
+  "vertical": "digital",
+  "level": "vertical",
+  "confidence": 0.7,
+  "source": "llm",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "tries": 1,
+  "last_try": "2026-12-12"
+ },
+ "as:bd82e0af-b4ee-480a-8bba-1191c4938f56--797ab7c1": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "tries": 1,
+  "last_try": "2026-12-12"
+ },
+ "as:92869fb9-a62a-45da-a52e-d326433e7c5e--f9497e98": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "tries": 1,
+  "last_try": "2026-12-12"
+ },
+ "as:600.400--45944d24": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "tries": 1,
+  "last_try": "2026-12-12"
+ },
+ "t:8c28ae9a01": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "other",
+  "level": "none",
+  "confidence": 0.15,
+  "source": "llm",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "tries": 1,
+  "last_try": "2026-12-12"
+ },
+ "img:dc5986d853c2e5": {
+  "name": "باشگاه خبرنگاران جوان",
+  "name_en": "YJC",
+  "vertical": "media",
+  "level": "none",
+  "message": "ویدیو باشگاه خبرنگاران جوان درباره ازدواج و خانواده",
+  "domain_guess": "yjc.ir",
+  "confidence": 0.9,
+  "source": "vision",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "tries": 1,
+  "last_try": "2026-12-12"
+ },
+ "img:8e250883e2f931": {
+  "name": "باشگاه خبرنگاران جوان",
+  "name_en": "YJC",
+  "vertical": "media",
+  "level": "none",
+  "message": "گزارش ویدیویی باشگاه خبرنگاران جوان درباره ازدواج و خانواده",
+  "domain_guess": "yjc.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "tries": 1,
+  "last_try": "2026-12-12"
  }
 }
