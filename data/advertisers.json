@@ -2670,7 +2670,7 @@
   "confidence": 0.85,
   "source": "vision",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-10"
+  "last_seen": "2026-12-12"
  },
  "t:3a52be1356": {
   "name": "پیامک خونه",
@@ -2804,7 +2804,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-11-17"
+  "last_seen": "2026-12-12"
  },
  "t:8ba70da1d4": {
   "name": "t:8ba70da1d4",
@@ -3658,7 +3658,7 @@
   "confidence": 0.75,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-10"
+  "last_seen": "2026-12-12"
  },
  "t:155f70d543": {
   "name": "t:155f70d543",
@@ -5374,7 +5374,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "t:8fdef83c85": {
   "name": "بای کیف",
@@ -5966,7 +5966,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-21",
-  "last_seen": "2026-11-06"
+  "last_seen": "2026-12-12"
  },
  "t:7824de2e2c": {
   "name": "خودرو45",
@@ -8478,7 +8478,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "t:1c2ca1d6c9": {
   "name": "تجهیزات خانه بازی",
@@ -10690,7 +10690,7 @@
   "confidence": 0.98,
   "source": "llm",
   "first_seen": "2026-10-30",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-12"
  },
  "t:9d16cb8293": {
   "name": "کاریزما",
@@ -14142,7 +14142,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-11-08",
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-12"
  },
  "t:bb2c97e173": {
   "name": "خودرو۴۵",
@@ -15944,7 +15944,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-11-15",
-  "last_seen": "2026-11-15"
+  "last_seen": "2026-12-12"
  },
  "englishshaparak.com": {
   "name": "نواکید",
@@ -16574,7 +16574,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-12"
  },
  "jib.store": {
   "name": "جیب استور",
@@ -17834,7 +17834,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "tries": 1,
   "last_try": "2026-12-08"
  },
@@ -18004,7 +18004,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -18402,7 +18402,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -18801,16 +18801,18 @@
   "last_try": "2026-12-09"
  },
  "as:600x400--436d4483": {
-  "name": "نامشخص",
-  "name_en": null,
-  "vertical": "services",
+  "name": "ایلنا",
+  "name_en": "ILNA",
+  "vertical": "media",
   "level": "none",
-  "confidence": 0.2,
-  "source": "llm",
-  "first_seen": "2026-12-10",
-  "last_seen": "2026-12-11",
-  "tries": 1,
-  "last_try": "2026-12-10"
+  "message": "خبرگزاری کار ایران (ایلنا)",
+  "domain_guess": "ilna.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "tries": 2,
+  "last_try": "2026-12-12"
  },
  "as:%D8%A7%D9%88%D8%B1%D8%AC%DB%8C%D9%86%D8%--51dded54": {
   "name": "دیجی‌کالا",
@@ -19050,7 +19052,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "tries": 1,
   "last_try": "2026-12-10"
  },
@@ -19230,7 +19232,7 @@
   "confidence": 0.4,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20178,7 +20180,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20772,7 +20774,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20832,7 +20834,7 @@
   "confidence": 0.4,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20870,7 +20872,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20908,7 +20910,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20998,7 +21000,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-12",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -21882,6 +21884,90 @@
   "message": "پخش ویدیو و اخبار پرس تی‌وی",
   "domain_guess": "presstv.ir",
   "confidence": 0.85,
+  "source": "vision",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "tries": 1,
+  "last_try": "2026-12-12"
+ },
+ "t:1dd627debc": {
+  "name": "ایرانسل",
+  "name_en": "Irancell",
+  "vertical": "telecom",
+  "level": "none",
+  "message": "تبلیغ سرویس آهنگ پیشواز ایرانسل با شعار توی عاشقی پلی کن",
+  "domain_guess": "irancell.ir",
+  "confidence": 0.9,
+  "source": "vision",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "tries": 1,
+  "last_try": "2026-12-12"
+ },
+ "as:Artboard_2--a5969f0f": {
+  "name": "پردیس دانشگاهی",
+  "name_en": "Pardis Daneshgahi",
+  "vertical": "education",
+  "level": "none",
+  "message": "اخذ مدرک معتبر دانشگاهی غیرحضوری و بدون آزمون",
+  "domain_guess": "pardis.ir",
+  "confidence": 0.9,
+  "source": "vision",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "tries": 1,
+  "last_try": "2026-12-12"
+ },
+ "as:%D8%AF%D9%86%D8%AF%D8%A7%D9%86%D9%BE%D8%--210a402a": {
+  "name": "دندانپزشکی ایثار",
+  "name_en": "Isar Dental Clinic",
+  "vertical": "services",
+  "level": "none",
+  "message": "ایمپلنت اقساطی بدون چک و ضامن",
+  "domain_guess": "isardental.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "tries": 1,
+  "last_try": "2026-12-12"
+ },
+ "as:77821376-1a2b-40be-8b0e-cad1ab5823be--68b20b33": {
+  "name": "مرکز سلامت ایران",
+  "name_en": "Markaz Salamat Iran",
+  "vertical": "beauty_health",
+  "level": "none",
+  "message": "آنالیز رایگان وضعیت موها در مرکز سلامت ایران",
+  "domain_guess": null,
+  "confidence": 0.85,
+  "source": "vision",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "tries": 1,
+  "last_try": "2026-12-12"
+ },
+ "as:PlayStation_Giveaway_with_Cheerful_Cow--4982480f": {
+  "name": "رامک",
+  "name_en": "Ramak",
+  "vertical": "supermarket",
+  "level": "vertical",
+  "message": "شرکت در بازی رامک و دریافت جایزه PS5 بدون قرعه‌کشی",
+  "domain_guess": "ramakdairy.com",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "tries": 1,
+  "last_try": "2026-12-12"
+ },
+ "as:kebrin-rewards-center-violet-kebi-600x40--3797a87e": {
+  "name": "کبرین",
+  "name_en": "Kebrin",
+  "vertical": "crypto_finance",
+  "level": "none",
+  "message": "دریافت تا ۸۰ میلیون تومان جایزه با انجام معاملات اهرم‌دار در کبرین",
+  "domain_guess": "kebrin.ir",
+  "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-12",
   "last_seen": "2026-12-12",
