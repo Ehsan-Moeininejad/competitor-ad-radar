@@ -49,7 +49,7 @@
   "vertical": "books_stationery",
   "level": "own",
   "source": "config",
-  "last_seen": "2026-10-24"
+  "last_seen": "2026-12-13"
  },
  "snappshop.ir": {
   "name": "اسنپ‌شاپ",
@@ -708,7 +708,7 @@
   "level": "vertical",
   "source": "name-match",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-13"
  },
  "aflo.ir": {
   "name": "دیجی‌کالا",
@@ -1046,7 +1046,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-13"
  },
  "t:37225d860f": {
   "name": "ردتون",
@@ -2090,7 +2090,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-13"
  },
  "meschi.ir": {
   "name": "مس چی",
@@ -2706,7 +2706,7 @@
   "confidence": 0.98,
   "source": "vision",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-13"
  },
  "brand:طلاسی": {
   "name": "طلاسی",
@@ -3428,7 +3428,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-13"
  },
  "navatel.ir": {
   "name": "نواتل",
@@ -3438,7 +3438,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-13"
  },
  "t:51b8805fa8": {
   "name": "نوین وان",
@@ -3768,7 +3768,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-13"
  },
  "versland.io": {
   "name": "ورسلند",
@@ -5114,7 +5114,7 @@
   "confidence": 0.5,
   "source": "llm",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-13"
  },
  "t:a0011c94af": {
   "name": "t:a0011c94af",
@@ -7468,7 +7468,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-24",
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-13"
  },
  "lifewebco.com": {
   "name": "لایف وب",
@@ -8166,7 +8166,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-13"
  },
  "nikpardakht.com": {
   "name": "اوکی اکسچنج",
@@ -12118,7 +12118,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-11-01",
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-13"
  },
  "t:e41dc71c86": {
   "name": "اسنپ",
@@ -13304,7 +13304,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-10"
+  "last_seen": "2026-12-13"
  },
  "t:81f179fedd": {
   "name": "کاریزما",
@@ -17338,7 +17338,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-13"
  },
  "img:fb7a886603bd13": {
   "name": "دندانپزشکی ایثار",
@@ -17604,7 +17604,7 @@
   "level": "vertical",
   "source": "name-match",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-13"
  },
  "brand:افق کوروش": {
   "name": "افق کوروش",
@@ -18836,7 +18836,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "tries": 1,
   "last_try": "2026-12-10"
  },
@@ -19004,7 +19004,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-13",
   "tries": 1,
   "last_try": "2026-12-10"
  },
@@ -19052,7 +19052,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "tries": 1,
   "last_try": "2026-12-10"
  },
@@ -19550,7 +19550,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-13",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -19672,7 +19672,7 @@
   "confidence": 0.6,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-13",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -19724,7 +19724,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-13",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -19844,7 +19844,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20036,7 +20036,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20144,7 +20144,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20204,7 +20204,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-13",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20278,7 +20278,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20556,7 +20556,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-13",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20860,7 +20860,7 @@
   "confidence": 0.85,
   "source": "vision",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-13",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -21170,7 +21170,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "tries": 1,
   "last_try": "2026-12-12"
  },
@@ -21218,7 +21218,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "tries": 1,
   "last_try": "2026-12-12"
  },
@@ -21266,7 +21266,7 @@
   "confidence": 0.2,
   "source": "llm",
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "tries": 1,
   "last_try": "2026-12-12"
  },
@@ -21278,7 +21278,7 @@
   "confidence": 0.2,
   "source": "llm",
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "tries": 1,
   "last_try": "2026-12-12"
  },
@@ -21574,7 +21574,7 @@
   "confidence": 0.25,
   "source": "llm",
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "tries": 1,
   "last_try": "2026-12-12"
  },
@@ -21586,7 +21586,7 @@
   "confidence": 0.3,
   "source": "llm",
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "tries": 1,
   "last_try": "2026-12-12"
  },
@@ -21638,7 +21638,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "tries": 1,
   "last_try": "2026-12-12"
  },
@@ -21666,7 +21666,7 @@
   "confidence": 0.85,
   "source": "vision",
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "tries": 1,
   "last_try": "2026-12-12"
  },
@@ -21728,7 +21728,7 @@
   "confidence": 0.3,
   "source": "llm",
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "tries": 1,
   "last_try": "2026-12-12"
  },
@@ -21788,7 +21788,7 @@
   "confidence": 0.2,
   "source": "llm",
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "tries": 1,
   "last_try": "2026-12-12"
  },
@@ -21802,7 +21802,7 @@
   "confidence": 0.98,
   "source": "vision",
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "tries": 1,
   "last_try": "2026-12-12"
  },
