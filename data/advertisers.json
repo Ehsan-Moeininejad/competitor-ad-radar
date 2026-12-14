@@ -1509,7 +1509,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-11-07"
+  "last_seen": "2026-12-14"
  },
  "lg.com": {
   "name": "ال‌جی",
@@ -5115,7 +5115,7 @@
   "confidence": 0.5,
   "source": "llm",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-13"
+  "last_seen": "2026-12-14"
  },
  "t:a0011c94af": {
   "name": "t:a0011c94af",
@@ -15869,7 +15869,7 @@
   "confidence": 0.98,
   "source": "vision",
   "first_seen": "2026-11-15",
-  "last_seen": "2026-12-13"
+  "last_seen": "2026-12-14"
  },
  "viraidc.ir": {
   "name": "ابرویدا",
@@ -16249,7 +16249,7 @@
   "confidence": 0.8,
   "source": "vision",
   "first_seen": "2026-11-17",
-  "last_seen": "2026-12-13"
+  "last_seen": "2026-12-14"
  },
  "t:7548f2c558": {
   "name": "محک",
@@ -17569,7 +17569,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "tries": 1,
   "last_try": "2026-12-06"
  },
@@ -18529,7 +18529,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-14",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -18711,7 +18711,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -19139,7 +19139,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-14",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20457,7 +20457,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-14",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20469,7 +20469,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-14",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20821,7 +20821,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-14",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20907,7 +20907,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-14",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -21071,7 +21071,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -22545,7 +22545,7 @@
   "confidence": 0.25,
   "source": "llm",
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "tries": 1,
   "last_try": "2026-12-13"
  },
@@ -22605,7 +22605,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "tries": 1,
   "last_try": "2026-12-13"
  },
@@ -22629,7 +22629,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "tries": 1,
   "last_try": "2026-12-13"
  },
@@ -23782,6 +23782,48 @@
   "level": "none",
   "message": "ارزیابی تخصصی و رایگان امنیت زیرساخت سازمان در برابر نفوذ",
   "domain_guess": "athena.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14",
+  "tries": 1,
+  "last_try": "2026-12-14"
+ },
+ "saatchico.com": {
+  "name": "ساعتچی",
+  "name_en": "Saatchi",
+  "vertical": "jewelry",
+  "level": "vertical",
+  "message": "خرید زیورآلات طلای ۱۸ عیار با ارسال فوری",
+  "domain_guess": "saatchico.com",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14",
+  "tries": 1,
+  "last_try": "2026-12-14"
+ },
+ "as:e9d88224-da86-4d78-9deb-3455906f1c2d--59bf6905": {
+  "name": "ماز",
+  "name_en": "Maze",
+  "vertical": "education",
+  "level": "none",
+  "message": "دسترسی رایگان به ویدیوهای جمع‌بندی امتحانات ترم اول در طرح سکو",
+  "domain_guess": "biomaze.ir",
+  "confidence": 0.85,
+  "source": "vision",
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14",
+  "tries": 1,
+  "last_try": "2026-12-14"
+ },
+ "as:600-400_%DB%8C%DA%A9%D8%AA%D8%A7%D9%86%D--36fdfad8": {
+  "name": "نواتل",
+  "name_en": "Navatel",
+  "vertical": "telecom",
+  "level": "none",
+  "message": "تا ۵۰ درصد تخفیف خرید خطوط رند نواتل با پیش‌شماره ۸ و ۹ برای کسب‌وکارها",
+  "domain_guess": "navatel.ir",
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-14",
