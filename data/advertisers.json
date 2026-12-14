@@ -237,7 +237,8 @@
   "name": "میم گلد",
   "vertical": "jewelry",
   "level": "vertical",
-  "source": "config"
+  "source": "config",
+  "last_seen": "2026-12-14"
  },
  "milli.gold": {
   "name": "میلی",
@@ -2460,7 +2461,7 @@
   "confidence": 0.75,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-13"
+  "last_seen": "2026-12-14"
  },
  "t:ce13682acd": {
   "name": "پیش بینی توپ طلا",
@@ -4532,7 +4533,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-06"
+  "last_seen": "2026-12-14"
  },
  "t:a34b2b9b4e": {
   "name": "نامشخص",
@@ -5194,7 +5195,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-13"
+  "last_seen": "2026-12-14"
  },
  "t:1f99237a35": {
   "name": "صندوق طلای مثقال",
@@ -5534,7 +5535,7 @@
   "confidence": 0.6,
   "source": "llm",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-11-15"
+  "last_seen": "2026-12-14"
  },
  "t:bc0cebb1e3": {
   "name": "t:bc0cebb1e3",
@@ -7058,7 +7059,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-12-13"
+  "last_seen": "2026-12-14"
  },
  "t:6bc3c2e661": {
   "name": "فرنا",
@@ -7372,7 +7373,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-10-23",
-  "last_seen": "2026-12-13"
+  "last_seen": "2026-12-14"
  },
  "t:5b3ae780ae": {
   "name": "فرنا",
@@ -7468,7 +7469,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-24",
-  "last_seen": "2026-12-13"
+  "last_seen": "2026-12-14"
  },
  "lifewebco.com": {
   "name": "لایف وب",
@@ -15928,7 +15929,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-11-15",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-14"
  },
  "t:78573e9f53": {
   "name": "مفید",
@@ -17326,7 +17327,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-14"
  },
  "t:d6e2760fa4": {
   "name": "فریزفروت",
@@ -19470,7 +19471,7 @@
   "confidence": 0.75,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -19590,7 +19591,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20214,7 +20215,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-14",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20312,7 +20313,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20352,7 +20353,7 @@
   "confidence": 0.2,
   "source": "llm",
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "tries": 2,
   "last_try": "2026-12-13"
  },
@@ -20504,7 +20505,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -21788,7 +21789,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-14",
   "tries": 1,
   "last_try": "2026-12-12"
  },
@@ -21800,7 +21801,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "tries": 1,
   "last_try": "2026-12-12"
  },
@@ -22066,7 +22067,7 @@
   "confidence": 0.1,
   "source": "llm",
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "tries": 1,
   "last_try": "2026-12-13"
  },
@@ -22102,7 +22103,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "tries": 1,
   "last_try": "2026-12-13"
  },
@@ -22162,7 +22163,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "tries": 1,
   "last_try": "2026-12-13"
  },
@@ -22344,7 +22345,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "tries": 1,
   "last_try": "2026-12-13"
  },
@@ -22368,7 +22369,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "tries": 1,
   "last_try": "2026-12-13"
  },
@@ -22452,7 +22453,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "tries": 1,
   "last_try": "2026-12-13"
  },
@@ -23740,6 +23741,48 @@
   "message": "اجاره آنلاین ویلاها و کلبه‌های شمال در جاجیگا",
   "domain_guess": "jajiga.com",
   "confidence": 0.98,
+  "source": "vision",
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14",
+  "tries": 1,
+  "last_try": "2026-12-14"
+ },
+ "t:2b921114a0": {
+  "name": "بیزویزن",
+  "name_en": "Bizvision",
+  "vertical": "services",
+  "level": "none",
+  "message": "نرم‌افزار حسابداری آنلاین و ابری با ۱۴ روز استفاده رایگان",
+  "domain_guess": "bizvision.ir",
+  "confidence": 0.9,
+  "source": "vision",
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14",
+  "tries": 1,
+  "last_try": "2026-12-14"
+ },
+ "as:600x400--eced54d8": {
+  "name": "پول نو",
+  "name_en": "Poolno",
+  "vertical": "crypto_finance",
+  "level": "none",
+  "message": "دریافت ۳ میلیون تومان سرمایه اولیه برای شروع سرمایه‌گذاری بدون ریسک",
+  "domain_guess": "poolno.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14",
+  "tries": 1,
+  "last_try": "2026-12-14"
+ },
+ "athena.ir": {
+  "name": "آتنا",
+  "name_en": "Athena",
+  "vertical": "services",
+  "level": "none",
+  "message": "ارزیابی تخصصی و رایگان امنیت زیرساخت سازمان در برابر نفوذ",
+  "domain_guess": "athena.ir",
+  "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-14",
   "last_seen": "2026-12-14",
