@@ -3679,7 +3679,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  "t:e5f6b99015": {
   "name": "t:e5f6b99015",
@@ -5445,7 +5445,7 @@
   "confidence": 0.3,
   "source": "llm",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-13"
+  "last_seen": "2026-12-15"
  },
  "t:3a563e1ed1": {
   "name": "t:3a563e1ed1",
@@ -5859,7 +5859,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-13"
+  "last_seen": "2026-12-15"
  },
  "t:75681ed909": {
   "name": "نامشخص",
@@ -7059,7 +7059,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  "t:6bc3c2e661": {
   "name": "فرنا",
@@ -7511,7 +7511,7 @@
   "confidence": 0.98,
   "source": "vision",
   "first_seen": "2026-10-24",
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-15"
  },
  "pishgaman.net": {
   "name": "پیشگامان",
@@ -7951,7 +7951,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  "khobregan-sarmaye.com": {
   "name": "خبرگان سرمایه",
@@ -14151,7 +14151,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-11-08",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  "t:bb2c97e173": {
   "name": "خودرو۴۵",
@@ -15917,7 +15917,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-11-15",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-15"
  },
  "t:233f4620e8": {
   "name": "فیروزه",
@@ -15941,7 +15941,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-11-15",
-  "last_seen": "2026-12-10"
+  "last_seen": "2026-12-15"
  },
  "t:746cedda55": {
   "name": "فیروزه",
@@ -16513,7 +16513,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  "t:9fd77ec612": {
   "name": "بیت پین",
@@ -16643,7 +16643,7 @@
   "confidence": 0.2,
   "source": "llm",
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-15",
   "tries": 1,
   "last_try": "2026-12-14"
  },
@@ -17845,7 +17845,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-15",
   "tries": 1,
   "last_try": "2026-12-08"
  },
@@ -18529,7 +18529,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-15",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -18557,7 +18557,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-15",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -18837,7 +18837,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-15",
   "tries": 2,
   "last_try": "2026-12-12"
  },
@@ -19495,7 +19495,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-15",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20227,7 +20227,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-15",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20857,7 +20857,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-15",
   "tries": 2,
   "last_try": "2026-12-13"
  },
@@ -22323,7 +22323,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-15",
   "tries": 1,
   "last_try": "2026-12-13"
  },
@@ -23495,7 +23495,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-15",
   "tries": 1,
   "last_try": "2026-12-14"
  },
@@ -24462,6 +24462,20 @@
   "level": "vertical",
   "message": "تولیدکننده انواع باتری خودرویی، صنعتی و موتوری",
   "domain_guess": "acobattery.com",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
+  "tries": 1,
+  "last_try": "2026-12-15"
+ },
+ "t:6fde71a1a8": {
+  "name": "خدمات خودرویی عبادی",
+  "name_en": "Ebadi",
+  "vertical": "auto",
+  "level": "none",
+  "message": "کارشناسی رسمی و نصب کاور بدنه خودرو عبادی",
+  "domain_guess": "ebadicar.com",
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-15",
