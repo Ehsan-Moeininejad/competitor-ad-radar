@@ -1389,7 +1389,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  "zarpin.com": {
   "name": "زرپین",
@@ -4567,13 +4567,15 @@
  },
  "t:83b13e83a6": {
   "name": "نامشخص",
-  "name_en": null,
+  "name_en": "Unknown",
   "vertical": "other",
   "level": "none",
-  "confidence": 0.1,
+  "confidence": 0.0,
   "source": "llm",
-  "first_seen": "2026-10-19",
-  "last_seen": "2026-11-18"
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
+  "tries": 1,
+  "last_try": "2026-12-15"
  },
  "t:8af248fa16": {
   "name": "نامشخص",
@@ -5115,7 +5117,7 @@
   "confidence": 0.5,
   "source": "llm",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  "t:a0011c94af": {
   "name": "t:a0011c94af",
@@ -13229,7 +13231,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-13"
+  "last_seen": "2026-12-15"
  },
  "t:ee2011246e": {
   "name": "نامشخص",
@@ -13619,7 +13621,7 @@
   "level": "vertical",
   "source": "name-match",
   "first_seen": "2026-11-06",
-  "last_seen": "2026-12-10"
+  "last_seen": "2026-12-15"
  },
  "ebidar.com": {
   "name": "ای بیدار",
@@ -18015,7 +18017,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-15",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -19031,7 +19033,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-15",
   "tries": 1,
   "last_try": "2026-12-10"
  },
@@ -22075,15 +22077,15 @@
  },
  "as:image--fd43e4d5": {
   "name": "نامشخص",
-  "name_en": null,
+  "name_en": "Unknown",
   "vertical": "beauty_health",
   "level": "none",
   "confidence": 0.2,
   "source": "llm",
-  "first_seen": "2026-12-13",
-  "last_seen": "2026-12-14",
-  "tries": 1,
-  "last_try": "2026-12-13"
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
+  "tries": 2,
+  "last_try": "2026-12-15"
  },
  "t:0293132fe8": {
   "name": "تامین سرمایه لوتوس پارسیان",
@@ -22755,7 +22757,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-15",
   "tries": 1,
   "last_try": "2026-12-13"
  },
@@ -23421,7 +23423,7 @@
   "confidence": 0.2,
   "source": "llm",
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-15",
   "tries": 1,
   "last_try": "2026-12-14"
  },
@@ -23815,7 +23817,7 @@
   "confidence": 0.85,
   "source": "vision",
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-15",
   "tries": 1,
   "last_try": "2026-12-14"
  },
@@ -23829,7 +23831,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-15",
   "tries": 1,
   "last_try": "2026-12-14"
  },
@@ -24478,6 +24480,198 @@
   "domain_guess": "ebadicar.com",
   "confidence": 0.95,
   "source": "vision",
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
+  "tries": 1,
+  "last_try": "2026-12-15"
+ },
+ "sdbroker.ir": {
+  "name": "کارگزاری تدبیرگران فردا",
+  "name_en": "SD Broker",
+  "vertical": "crypto_finance",
+  "level": "none",
+  "confidence": 0.85,
+  "source": "llm",
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
+  "tries": 1,
+  "last_try": "2026-12-15"
+ },
+ "t:7a56285534": {
+  "name": "آکوباتری",
+  "name_en": "Ako Battery",
+  "vertical": "auto",
+  "level": "vertical",
+  "confidence": 0.9,
+  "source": "llm",
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
+  "tries": 1,
+  "last_try": "2026-12-15"
+ },
+ "as:9-600-400--7fec72f5": {
+  "name": "کارگزاری تدبیرگران فردا",
+  "name_en": "SD Broker",
+  "vertical": "crypto_finance",
+  "level": "none",
+  "confidence": 0.85,
+  "source": "llm",
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
+  "tries": 1,
+  "last_try": "2026-12-15"
+ },
+ "as:fb332823-b012-4947-8070-e35c19d48bcb--ed2f8c15": {
+  "name": "سکو",
+  "name_en": "Sakkoo",
+  "vertical": "education",
+  "level": "none",
+  "confidence": 0.9,
+  "source": "llm",
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
+  "tries": 1,
+  "last_try": "2026-12-15"
+ },
+ "t:e74a409615": {
+  "name": "نامشخص",
+  "name_en": "Unknown",
+  "vertical": "tools",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
+  "tries": 1,
+  "last_try": "2026-12-15"
+ },
+ "as:600.400_1..--0048944e": {
+  "name": "سکو",
+  "name_en": "Sakkoo",
+  "vertical": "education",
+  "level": "none",
+  "confidence": 0.9,
+  "source": "llm",
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
+  "tries": 1,
+  "last_try": "2026-12-15"
+ },
+ "t:13b6d70d06": {
+  "name": "قطارهای فدک",
+  "name_en": "Fadak Trains",
+  "vertical": "travel_services",
+  "level": "none",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
+  "tries": 1,
+  "last_try": "2026-12-15"
+ },
+ "t:fdb73480b3": {
+  "name": "نامشخص",
+  "name_en": "Unknown",
+  "vertical": "jewelry",
+  "level": "vertical",
+  "confidence": 0.25,
+  "source": "llm",
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
+  "tries": 1,
+  "last_try": "2026-12-15"
+ },
+ "t:546e864729": {
+  "name": "نامشخص",
+  "name_en": "Unknown",
+  "vertical": "other",
+  "level": "none",
+  "confidence": 0.1,
+  "source": "llm",
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
+  "tries": 1,
+  "last_try": "2026-12-15"
+ },
+ "netstore.app": {
+  "name": "نت باکس",
+  "name_en": "Netbox",
+  "vertical": "digital",
+  "level": "none",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
+  "tries": 1,
+  "last_try": "2026-12-15"
+ },
+ "as:0a725bec-5bbd-432e-a9e3-7587eea3d7f2--6661f3b1": {
+  "name": "نامشخص",
+  "name_en": "Unknown",
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
+  "tries": 1,
+  "last_try": "2026-12-15"
+ },
+ "nyx-dentaloffice.com": {
+  "name": "کلینیک دندانپزشکی نیکس",
+  "name_en": "Nyx Dental Office",
+  "vertical": "beauty_health",
+  "level": "none",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
+  "tries": 1,
+  "last_try": "2026-12-15"
+ },
+ "as:IMG_20261214_135943_759--24ada545": {
+  "name": "کاور بدنه عبادی",
+  "name_en": "Ebadi",
+  "vertical": "auto",
+  "level": "none",
+  "confidence": 0.9,
+  "source": "llm",
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
+  "tries": 1,
+  "last_try": "2026-12-15"
+ },
+ "as:image--726f8363": {
+  "name": "نامشخص",
+  "name_en": "Unknown",
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
+  "tries": 1,
+  "last_try": "2026-12-15"
+ },
+ "t:0f869f8cbe": {
+  "name": "وال‌گلد",
+  "name_en": "WallGold",
+  "vertical": "digital_gold",
+  "level": "vertical",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
+  "tries": 1,
+  "last_try": "2026-12-15"
+ },
+ "t:d895d9fbbf": {
+  "name": "کاور بدنه عبادی",
+  "name_en": "Ebadi",
+  "vertical": "auto",
+  "level": "none",
+  "confidence": 0.9,
+  "source": "llm",
   "first_seen": "2026-12-15",
   "last_seen": "2026-12-15",
   "tries": 1,
