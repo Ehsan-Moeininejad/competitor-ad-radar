@@ -4533,7 +4533,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-16"
  },
  "t:a34b2b9b4e": {
   "name": "نامشخص",
@@ -5377,7 +5377,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-15"
+  "last_seen": "2026-12-16"
  },
  "t:8fdef83c85": {
   "name": "بای کیف",
@@ -7375,7 +7375,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-10-23",
-  "last_seen": "2026-12-15"
+  "last_seen": "2026-12-16"
  },
  "t:5b3ae780ae": {
   "name": "فرنا",
@@ -8353,7 +8353,7 @@
   "confidence": 0.98,
   "source": "llm",
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-16"
  },
  "karmaye.com": {
   "name": "کارمایه",
@@ -13231,7 +13231,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-15"
+  "last_seen": "2026-12-16"
  },
  "t:ee2011246e": {
   "name": "نامشخص",
@@ -14153,7 +14153,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-11-08",
-  "last_seen": "2026-12-15"
+  "last_seen": "2026-12-16"
  },
  "t:bb2c97e173": {
   "name": "خودرو۴۵",
@@ -16395,7 +16395,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-15"
+  "last_seen": "2026-12-16"
  },
  "t:c0c18cfab3": {
   "name": "ازکی سلر",
@@ -17199,7 +17199,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-15"
+  "last_seen": "2026-12-16"
  },
  "t:31e98a3b3d": {
   "name": "ازکی",
@@ -17351,7 +17351,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-15"
+  "last_seen": "2026-12-16"
  },
  "img:fb7a886603bd13": {
   "name": "دندانپزشکی ایثار",
@@ -17531,7 +17531,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "tries": 1,
   "last_try": "2026-12-06"
  },
@@ -18797,7 +18797,7 @@
   "confidence": 0.85,
   "source": "vision",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-16",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -19339,7 +19339,7 @@
   "confidence": 0.8,
   "source": "vision",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-16",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20433,7 +20433,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -21315,7 +21315,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "tries": 1,
   "last_try": "2026-12-12"
  },
@@ -22373,7 +22373,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-16",
   "tries": 1,
   "last_try": "2026-12-13"
  },
@@ -22457,7 +22457,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "tries": 1,
   "last_try": "2026-12-13"
  },
@@ -23131,7 +23131,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "tries": 1,
   "last_try": "2026-12-14"
  },
@@ -23464,16 +23464,18 @@
   "last_try": "2026-12-14"
  },
  "as:image_600x400_03_2x--c8ba5a14": {
-  "name": "نامشخص",
-  "name_en": "Unknown",
+  "name": "آیو",
+  "name_en": "Aiyu",
   "vertical": "services",
   "level": "none",
-  "confidence": 0.2,
-  "source": "llm",
-  "first_seen": "2026-12-14",
-  "last_seen": "2026-12-14",
-  "tries": 1,
-  "last_try": "2026-12-14"
+  "message": "ارائه ابزار سئوی خودکار و هوشمند برای بهینه‌سازی محتوا و افزایش ترافیک",
+  "domain_guess": "aiyu.ir",
+  "confidence": 0.85,
+  "source": "vision",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "tries": 2,
+  "last_try": "2026-12-16"
  },
  "as:image_600x400_01--0d612e54": {
   "name": "آلپس",
@@ -24425,7 +24427,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "tries": 1,
   "last_try": "2026-12-15"
  },
@@ -24481,7 +24483,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "tries": 1,
   "last_try": "2026-12-15"
  },
@@ -24505,7 +24507,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "tries": 1,
   "last_try": "2026-12-15"
  },
@@ -24517,7 +24519,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "tries": 1,
   "last_try": "2026-12-15"
  },
@@ -24625,7 +24627,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "tries": 1,
   "last_try": "2026-12-15"
  },
@@ -24706,6 +24708,202 @@
   "level": "vertical",
   "message": "تجهیزات و صندلی‌های ارگونومیک ارگوتک",
   "domain_guess": "ergotech.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "tries": 1,
+  "last_try": "2026-12-16"
+ },
+ "hoofer.cloud": {
+  "name": "هوفر",
+  "name_en": "Hoofer",
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "tries": 1,
+  "last_try": "2026-12-16"
+ },
+ "as:600--63bc8d19": {
+  "name": "شاتل",
+  "name_en": "Shatel",
+  "vertical": "telecom",
+  "level": "none",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "tries": 1,
+  "last_try": "2026-12-16"
+ },
+ "as:shahre_bozorg-600--680544af": {
+  "name": "شهر بزرگ",
+  "name_en": "Shahre Bozorg",
+  "vertical": "other",
+  "level": "none",
+  "confidence": 0.6,
+  "source": "llm",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "tries": 1,
+  "last_try": "2026-12-16"
+ },
+ "t:732c84a833": {
+  "name": "ساعتچی",
+  "name_en": "Saatchi",
+  "vertical": "jewelry",
+  "level": "vertical",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "tries": 1,
+  "last_try": "2026-12-16"
+ },
+ "rasmesh.com": {
+  "name": "رسمش",
+  "name_en": "Rasmesh",
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.8,
+  "source": "llm",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "tries": 1,
+  "last_try": "2026-12-16"
+ },
+ "as:yk-600x400-1-logo--5e32e9ca": {
+  "name": "اسکای فایر",
+  "name_en": "SkyFire",
+  "vertical": "media",
+  "level": "none",
+  "message": "بازی شوتر ایرانی اسکای فایر؛ تجربه نبرد سوم‌شخص به صورت رایگان",
+  "domain_guess": "skyfire.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "tries": 1,
+  "last_try": "2026-12-16"
+ },
+ "mikaland.ir": {
+  "name": "میکالند",
+  "name_en": "Mikaland",
+  "vertical": "baby_kids",
+  "level": "vertical",
+  "confidence": 0.8,
+  "source": "llm",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "tries": 1,
+  "last_try": "2026-12-16"
+ },
+ "gvest.gold": {
+  "name": "جی وست",
+  "name_en": "Gvest",
+  "vertical": "digital_gold",
+  "level": "vertical",
+  "confidence": 0.9,
+  "source": "llm",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "tries": 1,
+  "last_try": "2026-12-16"
+ },
+ "t:580dd0bc4b": {
+  "name": "سئول",
+  "name_en": "Seoul",
+  "vertical": "home_appliances",
+  "level": "vertical",
+  "confidence": 0.85,
+  "source": "llm",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "tries": 1,
+  "last_try": "2026-12-16"
+ },
+ "as:7847F692-61A4-4249-9EC4-C3103451B771--a1bb9872": {
+  "name": "لیلی پت",
+  "name_en": "Lili Pet",
+  "vertical": "pet",
+  "level": "vertical",
+  "confidence": 0.75,
+  "source": "llm",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "tries": 1,
+  "last_try": "2026-12-16"
+ },
+ "as:699B77D3-E412-42A3-9BB6-923B2818C284--73409d40": {
+  "name": "لیلی پت",
+  "name_en": "Lili Pet",
+  "vertical": "pet",
+  "level": "vertical",
+  "confidence": 0.75,
+  "source": "llm",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "tries": 1,
+  "last_try": "2026-12-16"
+ },
+ "moritaimplant.com": {
+  "name": "موریتا",
+  "name_en": "Morita",
+  "vertical": "beauty_health",
+  "level": "none",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "tries": 1,
+  "last_try": "2026-12-16"
+ },
+ "as:morita_600x400_design32x--c1466249": {
+  "name": "موریتا",
+  "name_en": "Morita",
+  "vertical": "beauty_health",
+  "level": "none",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "tries": 1,
+  "last_try": "2026-12-16"
+ },
+ "farshmode.ir": {
+  "name": "فرش مد",
+  "name_en": "Farshmode",
+  "vertical": "home_appliances",
+  "level": "vertical",
+  "confidence": 0.9,
+  "source": "llm",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "tries": 1,
+  "last_try": "2026-12-16"
+ },
+ "as:1111111111111--15337f7b": {
+  "name": "هوفر",
+  "name_en": "Hoofer",
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "tries": 1,
+  "last_try": "2026-12-16"
+ },
+ "img:64271029ef7447": {
+  "name": "آکو باتری",
+  "name_en": "ACO Battery",
+  "vertical": "auto",
+  "level": "vertical",
+  "message": "تولیدکننده انواع باتری خودرویی، صنعتی و موتوری",
+  "domain_guess": "acobattery.com",
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-16",
