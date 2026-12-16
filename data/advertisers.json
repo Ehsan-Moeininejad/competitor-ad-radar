@@ -2581,7 +2581,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-15"
+  "last_seen": "2026-12-16"
  },
  "t:dc8e838bf5": {
   "name": "فروش خودرو (خودرو45 / باما)",
@@ -2805,7 +2805,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-16"
  },
  "t:8ba70da1d4": {
   "name": "t:8ba70da1d4",
@@ -5617,7 +5617,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-15"
+  "last_seen": "2026-12-16"
  },
  "t:3c3299c263": {
   "name": "t:3c3299c263",
@@ -15907,7 +15907,7 @@
   "confidence": 0.85,
   "source": "vision",
   "first_seen": "2026-11-15",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-16"
  },
  "t:7d181c5834": {
   "name": "دیجی‌پی",
@@ -17847,7 +17847,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "tries": 1,
   "last_try": "2026-12-08"
  },
@@ -18017,7 +18017,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -18029,7 +18029,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -18151,7 +18151,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -18559,7 +18559,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -19743,7 +19743,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-16",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -21279,7 +21279,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "tries": 1,
   "last_try": "2026-12-12"
  },
@@ -22495,7 +22495,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-16",
   "tries": 1,
   "last_try": "2026-12-13"
  },
@@ -22537,7 +22537,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-16",
   "tries": 1,
   "last_try": "2026-12-13"
  },
@@ -23735,7 +23735,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "tries": 1,
   "last_try": "2026-12-14"
  },
@@ -23805,7 +23805,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "tries": 1,
   "last_try": "2026-12-14"
  },
@@ -24651,7 +24651,7 @@
   "confidence": 0.2,
   "source": "llm",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "tries": 1,
   "last_try": "2026-12-15"
  },
@@ -24904,6 +24904,160 @@
   "level": "vertical",
   "message": "تولیدکننده انواع باتری خودرویی، صنعتی و موتوری",
   "domain_guess": "acobattery.com",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "tries": 1,
+  "last_try": "2026-12-16"
+ },
+ "as:rasmesh-pooya2-600-400--37967ae8": {
+  "name": "رسمش",
+  "name_en": "Rasmash",
+  "vertical": "services",
+  "level": "none",
+  "message": "معرفی سامانه اطلاعات شرکت‌ها و آگهی‌های رسمی رسمش",
+  "domain_guess": "rasmash.ir",
+  "confidence": 0.85,
+  "source": "vision",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "tries": 1,
+  "last_try": "2026-12-16"
+ },
+ "t:6b5ea7c733": {
+  "name": "شرکت ملی گاز ایران",
+  "name_en": "National Iranian Gas Company",
+  "vertical": "services",
+  "level": "none",
+  "message": "پاداش تا ۲۰ میلیون تومان ماهانه با کاهش مصرف گاز",
+  "domain_guess": "nigc.ir",
+  "confidence": 0.85,
+  "source": "vision",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "tries": 1,
+  "last_try": "2026-12-16"
+ },
+ "kamanlend.com": {
+  "name": "کمان لند",
+  "name_en": "Kamanland",
+  "vertical": "fintech_bnpl",
+  "level": "vertical",
+  "message": "دریافت تا ۳۰۰ میلیون تومان اعتبار از کمان لند",
+  "domain_guess": "kamanland.com",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "tries": 1,
+  "last_try": "2026-12-16"
+ },
+ "as:16324512-7c8f-458a-8ca6-ad65b9968d0d--a9486137": {
+  "name": "خودرو۴۵",
+  "name_en": "Khodro45",
+  "vertical": "auto",
+  "level": "none",
+  "message": "فروش سریع و آسان خودرو بدون نیاز به آگهی",
+  "domain_guess": "khodro45.com",
+  "confidence": 0.9,
+  "source": "vision",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "tries": 1,
+  "last_try": "2026-12-16"
+ },
+ "as:400x600--20b6d7b6": {
+  "name": "قیاس",
+  "name_en": "Gheyas",
+  "vertical": "services",
+  "level": "none",
+  "message": "تا ۳۰٪ تخفیف خرید نرم‌افزار حسابداری تحت وب و ابری قیاس به مناسبت هفته حسابدار",
+  "domain_guess": "gheyas.com",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "tries": 1,
+  "last_try": "2026-12-16"
+ },
+ "as:600x400--6ee6ed3c": {
+  "name": "آی تی هوم",
+  "name_en": "IT Home",
+  "vertical": "digital",
+  "level": "core",
+  "message": "خرید انواع کالای دیجیتال و لوازم خانگی اقساطی با بهترین قیمت و تخفیف ۳۰ درصدی",
+  "domain_guess": "ithome.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "tries": 1,
+  "last_try": "2026-12-16"
+ },
+ "zarsam.com": {
+  "name": "دیجی‌پی",
+  "name_en": "Digipay",
+  "vertical": "fintech_bnpl",
+  "level": "own",
+  "message": "خرید هدیه روز پدر در ۴ قسط با دیجی‌پی",
+  "domain_guess": "mydigipay.com",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "tries": 1,
+  "last_try": "2026-12-16"
+ },
+ "t:b8e3140d45": {
+  "name": "فرادرس",
+  "name_en": "Faradars",
+  "vertical": "education",
+  "level": "none",
+  "message": "دسترسی رایگان و تخفیف ویژه دوره‌های آموزشی به مناسبت ۱۸ سالگی فرادرس",
+  "domain_guess": "faradars.org",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "tries": 1,
+  "last_try": "2026-12-16"
+ },
+ "drmtn.com": {
+  "name": "کلینیک فشار خون و قلب تهران",
+  "name_en": "Tehran Blood Pressure and Heart Clinic",
+  "vertical": "services",
+  "level": "none",
+  "message": "۵۰ درصد تخفیف رزرو آنلاین نوبت کلینیک تخصصی فشار خون و بیماری‌های کلیوی دکتر محمدتقی نجفی",
+  "domain_guess": null,
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "tries": 1,
+  "last_try": "2026-12-16"
+ },
+ "img:9d7c6fbedbcc69": {
+  "name": "دیجی‌کالا سوپرمارکت",
+  "name_en": "Digikala Supermarket",
+  "vertical": "supermarket",
+  "level": "own",
+  "message": "ارسال رایگان، تا ۹۹٪ تخفیف و خرید اقساطی با دیجی‌پی",
+  "domain_guess": "digikala.com",
+  "confidence": 0.98,
+  "source": "vision",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "tries": 1,
+  "last_try": "2026-12-16"
+ },
+ "arzcredit.com": {
+  "name": "ارز کردیت",
+  "name_en": "ArzCredit",
+  "vertical": "services",
+  "level": "none",
+  "message": "خرید اکانت و اشتراک هوش مصنوعی",
+  "domain_guess": "arzcredit.com",
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-16",
