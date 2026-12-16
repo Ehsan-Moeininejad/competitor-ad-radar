@@ -143,23 +143,11 @@
   "network": "yektanet",
   "last_seen": "2026-12-15"
  },
- "namnak.com|home|header|native|mobile": {
-  "first_seen": "2026-10-18",
-  "size": "Native widget ×1",
-  "network": "yektanet",
-  "last_seen": "2026-11-14"
- },
  "mehrnews.com|home|above_fold|native|mobile": {
   "first_seen": "2026-10-18",
   "size": "Native widget ×1",
   "network": "mediaad_tapsell",
   "last_seen": "2026-12-09"
- },
- "namnak.com|home|header|native|desktop": {
-  "first_seen": "2026-10-18",
-  "size": "Native widget ×1",
-  "network": "yektanet",
-  "last_seen": "2026-11-14"
  },
  "shahrekhabar.com|home|sticky|sticky_banner|mobile": {
   "first_seen": "2026-10-18",
@@ -2699,12 +2687,6 @@
   "network": "yektanet",
   "last_seen": "2026-12-11"
  },
- "tarafdari.com|home|sticky|sticky_banner|desktop": {
-  "first_seen": "2026-10-22",
-  "size": "Custom ~90x60",
-  "network": "yektanet",
-  "last_seen": "2026-11-14"
- },
  "par30games.net|home|sidebar|video|mobile": {
   "first_seen": "2026-10-23",
   "size": "Custom ~380x890",
@@ -3127,12 +3109,6 @@
   "first_seen": "2026-11-12",
   "last_seen": "2026-12-07"
  },
- "technolife.com|home|above_fold|text|mobile": {
-  "first_seen": "2026-11-14",
-  "size": "Custom ~100x30",
-  "network": "direct",
-  "last_seen": "2026-11-14"
- },
  "7sobh.com|home|sidebar|display|desktop": {
   "first_seen": "2026-11-14",
   "size": "300x100",
@@ -3150,12 +3126,6 @@
   "size": "Banner 468x60",
   "network": "direct",
   "last_seen": "2026-12-06"
- },
- "zoomon.ir|home|above_fold|display|desktop": {
-  "first_seen": "2026-11-14",
-  "size": "Custom ~620x160",
-  "network": "direct",
-  "last_seen": "2026-11-14"
  },
  "rasekhoon.net|home|sticky|sticky_banner|desktop": {
   "first_seen": "2026-11-14",
