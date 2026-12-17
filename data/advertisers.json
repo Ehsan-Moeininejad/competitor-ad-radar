@@ -157,7 +157,7 @@
   "vertical": "digital",
   "level": "vertical",
   "source": "config",
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-17"
  },
  "shahrsakhtafzar.com": {
   "name": "شهر سخت‌افزار",
@@ -4533,7 +4533,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-16"
+  "last_seen": "2026-12-17"
  },
  "t:a34b2b9b4e": {
   "name": "نامشخص",
@@ -9225,7 +9225,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-28",
-  "last_seen": "2026-11-01"
+  "last_seen": "2026-12-17"
  },
  "t:661bd9391e": {
   "name": "بیت پین",
@@ -13231,7 +13231,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-16"
+  "last_seen": "2026-12-17"
  },
  "t:ee2011246e": {
   "name": "نامشخص",
@@ -14061,7 +14061,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-11-08",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-17"
  },
  "t:13b59dd59e": {
   "name": "نامشخص",
@@ -16395,7 +16395,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-16"
+  "last_seen": "2026-12-17"
  },
  "t:c0c18cfab3": {
   "name": "ازکی سلر",
@@ -17471,7 +17471,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-12"
+  "last_seen": "2026-12-17"
  },
  "img:3280e1a36233bc": {
   "name": "مهان",
@@ -17847,7 +17847,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "tries": 1,
   "last_try": "2026-12-08"
  },
@@ -18103,7 +18103,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -23295,7 +23295,7 @@
   "confidence": 0.75,
   "source": "vision",
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-17",
   "tries": 1,
   "last_try": "2026-12-14"
  },
@@ -23833,7 +23833,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "tries": 1,
   "last_try": "2026-12-14"
  },
@@ -24265,7 +24265,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-17",
   "tries": 1,
   "last_try": "2026-12-15"
  },
@@ -24608,16 +24608,18 @@
   "last_try": "2026-12-15"
  },
  "as:0a725bec-5bbd-432e-a9e3-7587eea3d7f2--6661f3b1": {
-  "name": "نامشخص",
-  "name_en": "Unknown",
-  "vertical": "services",
+  "name": "چی شی",
+  "name_en": "Chishi",
+  "vertical": "media",
   "level": "none",
-  "confidence": 0.2,
-  "source": "llm",
-  "first_seen": "2026-12-15",
-  "last_seen": "2026-12-16",
-  "tries": 1,
-  "last_try": "2026-12-15"
+  "message": "وب‌سایت آموزشی و مجله دستور و نکات آشپزی چی شی",
+  "domain_guess": "chishi.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17",
+  "tries": 2,
+  "last_try": "2026-12-17"
  },
  "nyx-dentaloffice.com": {
   "name": "کلینیک دندانپزشکی نیکس",
@@ -24735,7 +24737,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "tries": 1,
   "last_try": "2026-12-16"
  },
@@ -25372,6 +25374,62 @@
   "level": "none",
   "message": "شناسایی همزاد فوتبالی و شرکت در قرعه‌کشی PS5",
   "domain_guess": "atena.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17",
+  "tries": 1,
+  "last_try": "2026-12-17"
+ },
+ "kamanstore.ir": {
+  "name": "آلن استور",
+  "name_en": "Alanstore",
+  "vertical": "digital",
+  "level": "vertical",
+  "message": "جشنواره فصل هدیه‌های آلن استور از یلدا تا سال نو میلادی",
+  "domain_guess": "alanstore.com",
+  "confidence": 0.9,
+  "source": "vision",
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17",
+  "tries": 1,
+  "last_try": "2026-12-17"
+ },
+ "t:a80a6cc038": {
+  "name": "سکو",
+  "name_en": "Sakoo",
+  "vertical": "education",
+  "level": "none",
+  "message": "فرصت طلایی شب امتحان با جمع‌بندی رایگان سکو",
+  "domain_guess": "sakoo.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17",
+  "tries": 1,
+  "last_try": "2026-12-17"
+ },
+ "zarebin.ir": {
+  "name": "کافه ویدیو",
+  "name_en": "Cafe Video",
+  "vertical": "media",
+  "level": "none",
+  "message": "تماشای فیلم‌های کمدی ایرانی با اشتراک رایگان",
+  "domain_guess": "cafevideo.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17",
+  "tries": 1,
+  "last_try": "2026-12-17"
+ },
+ "as:Abryon_AD07_v2_600x400--e0f20fa8": {
+  "name": "هاست ایران",
+  "name_en": "HostIran",
+  "vertical": "services",
+  "level": "none",
+  "message": "ارائه ماشین‌های ابری و دیتاسنتر مجازی ابریون در مشهد",
+  "domain_guess": "hostiran.net",
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-17",
