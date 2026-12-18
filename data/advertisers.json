@@ -2022,14 +2022,14 @@
  "t:252489371f": {
   "name": "نامشخص",
   "name_en": "Unknown",
-  "vertical": "sports_travel",
-  "level": "vertical",
+  "vertical": "beauty_health",
+  "level": "none",
   "confidence": 0.2,
   "source": "llm",
-  "first_seen": "2026-12-15",
-  "last_seen": "2026-12-16",
-  "tries": 3,
-  "last_try": "2026-12-15"
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "tries": 4,
+  "last_try": "2026-12-18"
  },
  "t:89e83dcb39": {
   "name": "آکادمی هلو",
@@ -2044,14 +2044,14 @@
  "t:b3e3f6aa59": {
   "name": "نامشخص",
   "name_en": "Unknown",
-  "vertical": "sports_travel",
-  "level": "vertical",
+  "vertical": "beauty_health",
+  "level": "none",
   "confidence": 0.2,
   "source": "llm",
-  "first_seen": "2026-12-15",
-  "last_seen": "2026-12-16",
-  "tries": 3,
-  "last_try": "2026-12-15"
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "tries": 4,
+  "last_try": "2026-12-18"
  },
  "t:0158c2ad44": {
   "name": "نامشخص",
@@ -19647,15 +19647,15 @@
  },
  "as:Persian_Donation_Screen_with_Controller--0d51477c": {
   "name": "نامشخص",
-  "name_en": null,
+  "name_en": "Unknown",
   "vertical": "services",
   "level": "none",
   "confidence": 0.2,
   "source": "llm",
-  "first_seen": "2026-12-15",
-  "last_seen": "2026-12-16",
-  "tries": 3,
-  "last_try": "2026-12-15"
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "tries": 4,
+  "last_try": "2026-12-18"
  },
  "as:af500--58ec116e": {
   "name": "توانا هوم",
@@ -19743,7 +19743,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-18",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -23155,7 +23155,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-18",
   "tries": 1,
   "last_try": "2026-12-14"
  },
@@ -24557,7 +24557,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "tries": 1,
   "last_try": "2026-12-15"
  },
@@ -25142,16 +25142,18 @@
   "last_try": "2026-12-16"
  },
  "as:%DB%8C%DA%A9%D8%B3%D8%A7%D9%86_%D8%A8%D8--fc70f163": {
-  "name": "نامشخص",
-  "name_en": "Unknown",
+  "name": "بات لایزر",
+  "name_en": "Botlyzer",
   "vertical": "crypto_finance",
   "level": "none",
-  "confidence": 0.25,
-  "source": "llm",
-  "first_seen": "2026-12-16",
-  "last_seen": "2026-12-17",
-  "tries": 1,
-  "last_try": "2026-12-16"
+  "message": "ترید خودکار با ربات‌های معاملاتی هوشمند بات لایزر",
+  "domain_guess": "botlyzer.com",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "tries": 2,
+  "last_try": "2026-12-18"
  },
  "cartonbistoon.com": {
   "name": "کارتن بیستون",
@@ -25337,7 +25339,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-18",
   "tries": 1,
   "last_try": "2026-12-17"
  },
@@ -25844,6 +25846,68 @@
   "domain_guess": "bookura.ir",
   "confidence": 0.95,
   "source": "vision",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "tries": 1,
+  "last_try": "2026-12-18"
+ },
+ "tethera.io": {
+  "name": "تترا",
+  "name_en": "Tethera",
+  "vertical": "crypto_finance",
+  "level": "none",
+  "confidence": 0.9,
+  "source": "llm",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "tries": 1,
+  "last_try": "2026-12-18"
+ },
+ "as:Frame_287--eba30431": {
+  "name": "میلی",
+  "name_en": "Milli",
+  "vertical": "digital_gold",
+  "level": "vertical",
+  "message": "۱۰ سوت طلا هدیه ثبت‌نام و اولین خرید (هدیه ۲۵۰ هزار تومانی)",
+  "domain_guess": "milli.gold",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "tries": 1,
+  "last_try": "2026-12-18"
+ },
+ "as:image_600x400_03--61b00e34": {
+  "name": "نامشخص",
+  "name_en": "Unknown",
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "tries": 1,
+  "last_try": "2026-12-18"
+ },
+ "t:fe0dcfa3cb": {
+  "name": "نامشخص",
+  "name_en": "Unknown",
+  "vertical": "other",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "tries": 1,
+  "last_try": "2026-12-18"
+ },
+ "t:db7d58ec2e": {
+  "name": "نامشخص",
+  "name_en": "Unknown",
+  "vertical": "media",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
   "first_seen": "2026-12-18",
   "last_seen": "2026-12-18",
   "tries": 1,
