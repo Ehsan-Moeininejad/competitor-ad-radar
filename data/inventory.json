@@ -2013,12 +2013,6 @@
   "network": "unknown:app.gapify.ai",
   "last_seen": "2026-12-09"
  },
- "fardayetaze.ir|home|popup|interstitial|desktop": {
-  "first_seen": "2026-10-18",
-  "size": "Custom ~190x200",
-  "network": "yektanet",
-  "last_seen": "2026-11-17"
- },
  "fardayetaze.ir|home|sticky|sticky_banner|desktop": {
   "first_seen": "2026-10-18",
   "size": "Custom ~130x100",
@@ -2127,18 +2121,6 @@
   "network": "yektanet",
   "last_seen": "2026-12-12"
  },
- "jamaran.news|home|popup|interstitial|mobile": {
-  "first_seen": "2026-10-18",
-  "size": "Custom ~120x80",
-  "network": "yektanet",
-  "last_seen": "2026-11-17"
- },
- "entekhab.ir|home|footer|video|mobile": {
-  "first_seen": "2026-10-18",
-  "size": "Custom ~370x290",
-  "network": "yektanet",
-  "last_seen": "2026-11-17"
- },
  "bahalmag.ir|home|popup|interstitial|mobile": {
   "first_seen": "2026-10-18",
   "size": "Custom ~200x120",
@@ -2244,10 +2226,6 @@
  "bahalmag.ir|net|digiad": {
   "first_seen": "2026-10-18",
   "last_seen": "2026-12-16"
- },
- "testchi.ir|net|digiad": {
-  "first_seen": "2026-10-18",
-  "last_seen": "2026-11-17"
  },
  "nexload.ir|net|yektanet": {
   "first_seen": "2026-10-18",
@@ -2571,18 +2549,6 @@
   "network": "direct",
   "last_seen": "2026-12-17"
  },
- "khabarfarsi.com|home|in_content|reportage|mobile": {
-  "first_seen": "2026-10-20",
-  "size": "-",
-  "network": "direct",
-  "last_seen": "2026-11-17"
- },
- "khabarfarsi.com|home|in_content|reportage|desktop": {
-  "first_seen": "2026-10-20",
-  "size": "-",
-  "network": "direct",
-  "last_seen": "2026-11-17"
- },
  "entekhab.ir|home|header|native|mobile": {
   "first_seen": "2026-10-20",
   "size": "Native widget ×1",
@@ -2622,12 +2588,6 @@
  "alef.ir|net|digiad": {
   "first_seen": "2026-10-20",
   "last_seen": "2026-12-18"
- },
- "alef.ir|home|header|native|mobile": {
-  "first_seen": "2026-10-21",
-  "size": "Native widget ×1",
-  "network": "yektanet",
-  "last_seen": "2026-11-17"
  },
  "par30games.net|home|sidebar|native|mobile": {
   "first_seen": "2026-10-21",
@@ -2851,10 +2811,6 @@
   "network": "direct",
   "last_seen": "2026-12-18"
  },
- "par30games.net|net|digiad": {
-  "first_seen": "2026-10-27",
-  "last_seen": "2026-11-17"
- },
  "nexload.ir|net|digiad": {
   "first_seen": "2026-10-27",
   "last_seen": "2026-12-18"
@@ -2976,10 +2932,6 @@
  "daneshchi.ir|net|digiad": {
   "first_seen": "2026-11-03",
   "last_seen": "2026-12-17"
- },
- "hamshahrionline.ir|net|digiad": {
-  "first_seen": "2026-11-04",
-  "last_seen": "2026-11-17"
  },
  "fararu.com|net|digiad": {
   "first_seen": "2026-11-04",
@@ -3165,33 +3117,17 @@
   "first_seen": "2026-11-16",
   "last_seen": "2026-12-12"
  },
- "entekhab.ir|home|above_fold|video|mobile": {
-  "first_seen": "2026-11-17",
-  "size": "Custom ~390x170",
-  "network": "yektanet",
-  "last_seen": "2026-11-17"
- },
  "etemadonline.com|home|above_fold|video|mobile": {
   "first_seen": "2026-11-17",
   "size": "Custom ~390x150",
   "network": "yektanet",
   "last_seen": "2026-12-09"
  },
- "entekhab.ir|home|below_fold|native|desktop": {
-  "first_seen": "2026-11-17",
-  "size": "Native widget ×8",
-  "network": "yektanet",
-  "last_seen": "2026-11-17"
- },
  "soft98.ir|home|popup|interstitial|mobile": {
   "first_seen": "2026-11-17",
   "size": "Custom ~390x570",
   "network": "unknown:recaptcha.net",
   "last_seen": "2026-12-14"
- },
- "iranpokht.ir|net|digiad": {
-  "first_seen": "2026-11-17",
-  "last_seen": "2026-11-17"
  },
  "downloadha.com|net|mediaad_tapsell": {
   "first_seen": "2026-11-17",
