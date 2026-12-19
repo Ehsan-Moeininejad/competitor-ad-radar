@@ -1985,11 +1985,13 @@
  "انتشارات صدرا|sadra_131_keyword_desktop": {
   "first_seen": "2026-12-10",
   "days": [
-   "2026-12-10"
+   "2026-12-10",
+   "2026-12-19"
   ],
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-19",
   "sites": [
-   "delgarm.com"
+   "delgarm.com",
+   "khabaronline.ir"
   ]
  },
  "البسکو|adv_1007071_3744859": {
@@ -2319,6 +2321,7 @@
   "last_seen": "2026-12-19",
   "sites": [
    "khabarfoori.com",
+   "tala.ir",
    "tgju.org"
   ]
  },
@@ -2421,6 +2424,7 @@
   ],
   "last_seen": "2026-12-19",
   "sites": [
+   "bahalmag.ir",
    "delgarm.com",
    "nexload.ir"
   ]
@@ -2559,9 +2563,10 @@
  "جی وست|pouya-kw-ecpc": {
   "first_seen": "2026-12-16",
   "days": [
-   "2026-12-16"
+   "2026-12-16",
+   "2026-12-19"
   ],
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-19",
   "sites": [
    "tala.ir"
   ]
@@ -2581,11 +2586,13 @@
  "سپاهان باتری|pouya-cntx-ecpc": {
   "first_seen": "2026-12-16",
   "days": [
-   "2026-12-16"
+   "2026-12-16",
+   "2026-12-19"
   ],
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-19",
   "sites": [
-   "alef.ir"
+   "alef.ir",
+   "khabarfoori.com"
   ]
  },
  "کمان لند|2407": {
@@ -2657,20 +2664,24 @@
  "دیجی شهر|pouya-cntx-loan400": {
   "first_seen": "2026-12-16",
   "days": [
-   "2026-12-16"
+   "2026-12-16",
+   "2026-12-19"
   ],
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-19",
   "sites": [
-   "bahalmag.ir"
+   "bahalmag.ir",
+   "entekhab.ir",
+   "khabaronline.ir"
   ]
  },
  "ایزی‌پی|p-kw-ecpc": {
   "first_seen": "2026-12-17",
   "days": [
    "2026-12-17",
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-19"
   ],
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-19",
   "sites": [
    "tala.ir",
    "tgju.org"
@@ -2926,6 +2937,16 @@
   ]
  },
  "آی‌تی‌هوم|pouya-behave": {
+  "first_seen": "2026-12-19",
+  "days": [
+   "2026-12-19"
+  ],
+  "last_seen": "2026-12-19",
+  "sites": [
+   "iranjib.ir"
+  ]
+ },
+ "تی سی اچ مارکت|D-kw-yalda": {
   "first_seen": "2026-12-19",
   "days": [
    "2026-12-19"
