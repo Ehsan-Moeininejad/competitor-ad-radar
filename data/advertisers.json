@@ -1300,7 +1300,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "t:0642969274": {
   "name": "هراز",
@@ -2050,7 +2050,7 @@
   "confidence": 0.2,
   "source": "llm",
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "tries": 4,
   "last_try": "2026-12-18"
  },
@@ -2572,7 +2572,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-20"
  },
  "isarclinic.com": {
   "name": "کلینیک ایثار",
@@ -2582,7 +2582,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "t:dc8e838bf5": {
   "name": "فروش خودرو (خودرو45 / باما)",
@@ -2886,7 +2886,7 @@
   "confidence": 0.5,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-20"
  },
  "a-ads.com": {
   "name": "ای ادز",
@@ -4816,7 +4816,7 @@
   "confidence": 0.75,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-20"
  },
  "https%": {
   "name": "نامشخص",
@@ -8788,7 +8788,7 @@
   "level": "vertical",
   "source": "name-match",
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-15"
+  "last_seen": "2026-12-20"
  },
  "t:797eeb0d2e": {
   "name": "t:797eeb0d2e",
@@ -9104,7 +9104,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-10-28",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-20"
  },
  "t:de532dfac5": {
   "name": "اسپری چندمنظوره پاک‌کننده",
@@ -11896,7 +11896,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-11-01",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-20"
  },
  "t:0cac0ea22f": {
   "name": "تجهیزات شبکه و سرور",
@@ -12566,7 +12566,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-11-02",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "t:a829b0559a": {
   "name": "پانلا",
@@ -12672,7 +12672,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-11-02",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-20"
  },
  "t:dd356bba69": {
   "name": "نامشخص",
@@ -14030,7 +14030,7 @@
   "confidence": 0.2,
   "source": "llm",
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "tries": 2,
   "last_try": "2026-12-19"
  },
@@ -16398,7 +16398,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "t:c0c18cfab3": {
   "name": "ازکی سلر",
@@ -18008,7 +18008,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-20",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -18154,7 +18154,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-20",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -18492,7 +18492,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-20",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -18562,7 +18562,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -19036,7 +19036,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-20",
   "tries": 1,
   "last_try": "2026-12-10"
  },
@@ -19120,7 +19120,7 @@
   "confidence": 0.75,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -19500,7 +19500,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -19734,7 +19734,7 @@
   "confidence": 0.5,
   "source": "vision",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20078,7 +20078,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -21090,7 +21090,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-20",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -22836,7 +22836,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-20",
   "tries": 1,
   "last_try": "2026-12-14"
  },
@@ -22848,7 +22848,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-20",
   "tries": 1,
   "last_try": "2026-12-14"
  },
@@ -23222,7 +23222,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "tries": 1,
   "last_try": "2026-12-14"
  },
@@ -24090,7 +24090,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-20",
   "tries": 1,
   "last_try": "2026-12-15"
  },
@@ -24540,7 +24540,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-20",
   "tries": 1,
   "last_try": "2026-12-15"
  },
@@ -24564,7 +24564,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "tries": 1,
   "last_try": "2026-12-15"
  },
@@ -24626,7 +24626,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "tries": 2,
   "last_try": "2026-12-17"
  },
@@ -25030,7 +25030,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-20",
   "tries": 1,
   "last_try": "2026-12-16"
  },
@@ -25182,7 +25182,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-20",
   "tries": 1,
   "last_try": "2026-12-16"
  },
@@ -25770,7 +25770,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "tries": 1,
   "last_try": "2026-12-18"
  },
@@ -25854,7 +25854,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "tries": 1,
   "last_try": "2026-12-18"
  },
@@ -26194,7 +26194,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "tries": 1,
   "last_try": "2026-12-19"
  },
@@ -26480,7 +26480,7 @@
   "confidence": 0.2,
   "source": "llm",
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "tries": 1,
   "last_try": "2026-12-19"
  },
@@ -26504,7 +26504,7 @@
   "confidence": 0.2,
   "source": "llm",
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "tries": 1,
   "last_try": "2026-12-19"
  },
@@ -26516,7 +26516,7 @@
   "confidence": 0.2,
   "source": "llm",
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "tries": 1,
   "last_try": "2026-12-19"
  },
@@ -26783,6 +26783,76 @@
   "level": "none",
   "message": "نصب کاور محافظ بدنه PPF عبادی با ضمانت ۵ سال بیمه ایران",
   "domain_guess": "ebadicover.com",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20",
+  "tries": 1,
+  "last_try": "2026-12-20"
+ },
+ "vitmob.com": {
+  "name": "ویت موب",
+  "name_en": "Vitmob",
+  "vertical": "digital",
+  "level": "vertical",
+  "message": "جشنواره یلدایی ویت موب همراه با تخفیف‌ها و ارسال رایگان تا روز پدر",
+  "domain_guess": "vitmob.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20",
+  "tries": 1,
+  "last_try": "2026-12-20"
+ },
+ "as:ChatGPT_Image_Dec_20_2026_12_50_33_PM--6c62ff1a": {
+  "name": "الوپیک",
+  "name_en": "Alopeyk",
+  "vertical": "services",
+  "level": "vertical",
+  "message": "خدمات ارسال و پیک اختصاصی برای فروش و ثبت‌نام کسب‌وکارها در الوپیک",
+  "domain_guess": "alopeyk.com",
+  "confidence": 0.98,
+  "source": "vision",
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20",
+  "tries": 1,
+  "last_try": "2026-12-20"
+ },
+ "as:d0889b7e07004e23b38d248991ad4905--ef1fa039": {
+  "name": "پلت",
+  "name_en": "Palette",
+  "vertical": "services",
+  "level": "none",
+  "message": "دستیار هوشمند فروش در اینستاگرام، تلگرام، بله و وبسایت",
+  "domain_guess": "palette.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20",
+  "tries": 1,
+  "last_try": "2026-12-20"
+ },
+ "img:fed8c74c3e34cd": {
+  "name": "دیجی‌کالا سوپرمارکت",
+  "name_en": "Digikala Supermarket",
+  "vertical": "supermarket",
+  "level": "own",
+  "message": "خرید از سوپرمارکت دیجی‌کالا با تا ۹۹٪ تخفیف، ارسال رایگان و امکان خرید اقساطی",
+  "domain_guess": "digikala.com",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20",
+  "tries": 1,
+  "last_try": "2026-12-20"
+ },
+ "as:yalda1405-600x400--7b2643d0": {
+  "name": "پایتخت کتاب",
+  "name_en": "Paytakhte Ketab",
+  "vertical": "books_stationery",
+  "level": "vertical",
+  "message": "تا ۶۰ درصد تخفیف ویژه کتاب به مناسبت شب یلدا",
+  "domain_guess": "paytakhteketab.com",
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-20",
