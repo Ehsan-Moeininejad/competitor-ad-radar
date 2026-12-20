@@ -47,12 +47,6 @@
   "network": "direct",
   "last_seen": "2026-12-19"
  },
- "ninisite.com|home|sticky|sticky_banner|desktop": {
-  "first_seen": "2026-10-18",
-  "size": "Custom ~190x200",
-  "network": "yektanet",
-  "last_seen": "2026-11-18"
- },
  "ninisite.com|home|header|native|desktop": {
   "first_seen": "2026-10-18",
   "size": "Native widget ×1",
@@ -581,12 +575,6 @@
   "network": "direct",
   "last_seen": "2026-12-19"
  },
- "jamaran.news|home|sticky|sticky_banner|mobile": {
-  "first_seen": "2026-10-18",
-  "size": "Wide banner ~390x80",
-  "network": "yektanet",
-  "last_seen": "2026-11-18"
- },
  "jamaran.news|home|sidebar|native|mobile": {
   "first_seen": "2026-10-18",
   "size": "Native widget ×8",
@@ -707,12 +695,6 @@
   "network": "direct",
   "last_seen": "2026-12-19"
  },
- "par30games.net|home|sticky|sticky_banner|mobile": {
-  "first_seen": "2026-10-18",
-  "size": "Wide banner ~390x60",
-  "network": "direct",
-  "last_seen": "2026-11-18"
- },
  "par30games.net|home|header|display|mobile": {
   "first_seen": "2026-10-18",
   "size": "Wide banner ~390x60",
@@ -820,24 +802,6 @@
   "size": "Custom ~1370x140",
   "network": "direct",
   "last_seen": "2026-12-19"
- },
- "downloadha.com|home|header|native|mobile": {
-  "first_seen": "2026-10-18",
-  "size": "Native widget ×8",
-  "network": "yektanet",
-  "last_seen": "2026-11-18"
- },
- "downloadha.com|home|header|native|desktop": {
-  "first_seen": "2026-10-18",
-  "size": "Native widget ×8",
-  "network": "yektanet",
-  "last_seen": "2026-11-18"
- },
- "downloadha.com|home|sticky|sticky_banner|desktop": {
-  "first_seen": "2026-10-18",
-  "size": "Custom ~180x420",
-  "network": "yektanet",
-  "last_seen": "2026-11-18"
  },
  "downloadha.com|home|header|display|desktop": {
   "first_seen": "2026-10-18",
@@ -1361,12 +1325,6 @@
   "network": "kaprila",
   "last_seen": "2026-12-19"
  },
- "p30download.ir|home|above_fold|native|mobile": {
-  "first_seen": "2026-10-18",
-  "size": "Native widget ×1",
-  "network": "kaprila",
-  "last_seen": "2026-11-18"
- },
  "soft98.ir|home|above_fold|native|desktop": {
   "first_seen": "2026-10-18",
   "size": "Native widget ×1",
@@ -1396,12 +1354,6 @@
   "size": "Wide banner ~360x80",
   "network": "direct",
   "last_seen": "2026-12-19"
- },
- "p30download.ir|home|above_fold|native|desktop": {
-  "first_seen": "2026-10-18",
-  "size": "Native widget ×1",
-  "network": "kaprila",
-  "last_seen": "2026-11-18"
  },
  "p30download.ir|home|sticky|sticky_banner|desktop": {
   "first_seen": "2026-10-18",
@@ -1651,10 +1603,6 @@
   "first_seen": "2026-10-18",
   "last_seen": "2026-12-09"
  },
- "eghtesadnews.com|net|mediaad_tapsell": {
-  "first_seen": "2026-10-18",
-  "last_seen": "2026-11-18"
- },
  "sharghdaily.com|net|mediaad_tapsell": {
   "first_seen": "2026-10-18",
   "last_seen": "2026-12-09"
@@ -1715,10 +1663,6 @@
   "first_seen": "2026-10-18",
   "last_seen": "2026-12-19"
  },
- "yjc.ir|net|yektanet": {
-  "first_seen": "2026-10-18",
-  "last_seen": "2026-11-18"
- },
  "akharinkhabar.ir|net|google": {
   "first_seen": "2026-10-18",
   "last_seen": "2026-12-19"
@@ -1730,10 +1674,6 @@
  "bartarinha.ir|net|digiad": {
   "first_seen": "2026-10-18",
   "last_seen": "2026-12-19"
- },
- "bartarinha.ir|net|mediaad_tapsell": {
-  "first_seen": "2026-10-18",
-  "last_seen": "2026-11-18"
  },
  "bartarinha.ir|net|yektanet": {
   "first_seen": "2026-10-18",
@@ -1799,21 +1739,9 @@
   "first_seen": "2026-10-18",
   "last_seen": "2026-12-19"
  },
- "p30download.ir|net|google": {
-  "first_seen": "2026-10-18",
-  "last_seen": "2026-11-18"
- },
  "p30download.ir|net|kaprila": {
   "first_seen": "2026-10-18",
   "last_seen": "2026-12-19"
- },
- "p30download.ir|net|najva": {
-  "first_seen": "2026-10-18",
-  "last_seen": "2026-11-18"
- },
- "p30download.ir|net|yektanet": {
-  "first_seen": "2026-10-18",
-  "last_seen": "2026-11-18"
  },
  "p30day.ir|net|google": {
   "first_seen": "2026-10-18",
@@ -2024,12 +1952,6 @@
   "size": "Wide banner ~820x110",
   "network": "direct",
   "last_seen": "2026-12-19"
- },
- "ninisite.com|home|sticky|video|desktop": {
-  "first_seen": "2026-10-18",
-  "size": "Custom ~190x180",
-  "network": "yektanet",
-  "last_seen": "2026-11-18"
  },
  "entekhab.ir|home|header|display|desktop": {
   "first_seen": "2026-10-18",
@@ -2255,12 +2177,6 @@
   "network": "direct",
   "last_seen": "2026-12-17"
  },
- "namnak.com|home|header|display|desktop": {
-  "first_seen": "2026-10-18",
-  "size": "Wide banner ~450x60",
-  "network": "yektanet",
-  "last_seen": "2026-11-18"
- },
  "nexload.ir|home|sticky|sticky_banner|mobile": {
   "first_seen": "2026-10-18",
   "size": "Custom ~140x100",
@@ -2369,12 +2285,6 @@
   "network": "direct",
   "last_seen": "2026-12-09"
  },
- "rasekhoon.net|home|popup|interstitial|desktop": {
-  "first_seen": "2026-10-18",
-  "size": "Custom ~150x100",
-  "network": "direct",
-  "last_seen": "2026-11-18"
- },
  "ettelaat.com|home|popup|interstitial|desktop": {
   "first_seen": "2026-10-18",
   "size": "Custom ~150x100",
@@ -2392,12 +2302,6 @@
   "size": "Custom ~260x270",
   "network": "direct",
   "last_seen": "2026-12-14"
- },
- "rasekhoon.net|home|sticky|video|mobile": {
-  "first_seen": "2026-10-18",
-  "size": "Custom ~140x80",
-  "network": "direct",
-  "last_seen": "2026-11-18"
  },
  "mojnews.com|net|sabavision": {
   "first_seen": "2026-10-18",
@@ -2429,12 +2333,6 @@
   "network": "yektanet",
   "last_seen": "2026-12-19"
  },
- "alef.ir|home|sticky|video|desktop": {
-  "first_seen": "2026-10-19",
-  "size": "Custom ~190x190",
-  "network": "yektanet",
-  "last_seen": "2026-11-18"
- },
  "alef.ir|home|sidebar|video|desktop": {
   "first_seen": "2026-10-19",
   "size": "Custom ~300x370",
@@ -2458,12 +2356,6 @@
   "size": "MPU 300x250",
   "network": "yektanet",
   "last_seen": "2026-12-19"
- },
- "rasekhoon.net|home|sticky|sticky_banner|mobile": {
-  "first_seen": "2026-10-19",
-  "size": "Custom ~150x100",
-  "network": "direct",
-  "last_seen": "2026-11-18"
  },
  "ensafnews.com|home|popup|interstitial|mobile": {
   "first_seen": "2026-10-19",
@@ -2507,12 +2399,6 @@
   "network": "mediaad_tapsell",
   "last_seen": "2026-12-09"
  },
- "alef.ir|home|sticky|sticky_banner|desktop": {
-  "first_seen": "2026-10-19",
-  "size": "Custom ~190x210",
-  "network": "yektanet",
-  "last_seen": "2026-11-18"
- },
  "ninisite.com|home|header|display|mobile": {
   "first_seen": "2026-10-19",
   "size": "Wide banner ~390x50",
@@ -2526,10 +2412,6 @@
  "ensafnews.com|net|digiad": {
   "first_seen": "2026-10-19",
   "last_seen": "2026-12-09"
- },
- "shahraranews.ir|net|digiad": {
-  "first_seen": "2026-10-19",
-  "last_seen": "2026-11-18"
  },
  "alef.ir|home|sticky|sticky_banner|mobile": {
   "first_seen": "2026-10-20",
@@ -2619,12 +2501,6 @@
   "network": "yektanet",
   "last_seen": "2026-12-19"
  },
- "namnak.com|home|header|display|mobile": {
-  "first_seen": "2026-10-22",
-  "size": "Wide banner ~360x50",
-  "network": "yektanet",
-  "last_seen": "2026-11-18"
- },
  "nexload.ir|home|header|display|desktop": {
   "first_seen": "2026-10-22",
   "size": "Custom ~660x240",
@@ -2691,18 +2567,6 @@
   "network": "direct",
   "last_seen": "2026-12-18"
  },
- "mehrnews.com|home|sidebar|display|mobile": {
-  "first_seen": "2026-10-24",
-  "size": "Wide banner ~370x120",
-  "network": "direct",
-  "last_seen": "2026-11-18"
- },
- "mehrnews.com|home|header|display|desktop": {
-  "first_seen": "2026-10-24",
-  "size": "300x100",
-  "network": "direct",
-  "last_seen": "2026-11-18"
- },
  "nexload.ir|home|header|video|mobile": {
   "first_seen": "2026-10-24",
   "size": "Custom ~390x430",
@@ -2744,12 +2608,6 @@
   "size": "Custom ~70x70",
   "network": "direct",
   "last_seen": "2026-12-19"
- },
- "technolife.com|home|sidebar|display|mobile": {
-  "first_seen": "2026-10-25",
-  "size": "Custom ~360x150",
-  "network": "direct",
-  "last_seen": "2026-11-18"
  },
  "technolife.com|home|footer|display|mobile": {
   "first_seen": "2026-10-25",
@@ -2815,18 +2673,6 @@
   "first_seen": "2026-10-27",
   "last_seen": "2026-12-19"
  },
- "downloadly.ir|home|sticky|sticky_banner|mobile": {
-  "first_seen": "2026-10-28",
-  "size": "Wide banner ~360x50",
-  "network": "direct",
-  "last_seen": "2026-11-18"
- },
- "downloadly.ir|home|sticky|sticky_banner|desktop": {
-  "first_seen": "2026-10-28",
-  "size": "Wide banner ~640x90",
-  "network": "direct",
-  "last_seen": "2026-11-18"
- },
  "testchi.ir|home|above_fold|native|mobile": {
   "first_seen": "2026-10-28",
   "size": "Native widget ×1",
@@ -2891,12 +2737,6 @@
   "network": "yektanet",
   "last_seen": "2026-12-06"
  },
- "jamaran.news|home|below_fold|display|desktop": {
-  "first_seen": "2026-11-02",
-  "size": "Leaderboard 728x90",
-  "network": "yektanet",
-  "last_seen": "2026-11-18"
- },
  "digikala.com|net|mediaad_tapsell": {
   "first_seen": "2026-11-02",
   "last_seen": "2026-12-10"
@@ -2949,23 +2789,11 @@
   "network": "mediaad_tapsell",
   "last_seen": "2026-12-09"
  },
- "teh-dl.ir|home|sidebar|native|mobile": {
-  "first_seen": "2026-11-08",
-  "size": "Native widget ×3",
-  "network": "mediaad_tapsell",
-  "last_seen": "2026-11-18"
- },
  "teh-dl.ir|home|header|native|desktop": {
   "first_seen": "2026-11-08",
   "size": "Native widget ×1",
   "network": "mediaad_tapsell",
   "last_seen": "2026-12-09"
- },
- "teh-dl.ir|home|sidebar|native|desktop": {
-  "first_seen": "2026-11-08",
-  "size": "Native widget ×3",
-  "network": "mediaad_tapsell",
-  "last_seen": "2026-11-18"
  },
  "nexload.ir|home|below_fold|native|mobile": {
   "first_seen": "2026-11-09",
@@ -3004,24 +2832,6 @@
   "size": "Custom ~140x20",
   "network": "direct",
   "last_seen": "2026-12-19"
- },
- "technolife.com|home|above_fold|text|desktop": {
-  "first_seen": "2026-11-11",
-  "size": "Custom ~140x20",
-  "network": "direct",
-  "last_seen": "2026-11-18"
- },
- "jobvision.ir|home|header|text|mobile": {
-  "first_seen": "2026-11-11",
-  "size": "Custom ~50x40",
-  "network": "direct",
-  "last_seen": "2026-11-18"
- },
- "jobvision.ir|home|header|text|desktop": {
-  "first_seen": "2026-11-11",
-  "size": "Custom ~150x60",
-  "network": "direct",
-  "last_seen": "2026-11-18"
  },
  "p30day.ir|home|sidebar|native|mobile": {
   "first_seen": "2026-11-12",
@@ -3069,12 +2879,6 @@
   "network": "direct",
   "last_seen": "2026-12-06"
  },
- "rasekhoon.net|home|sticky|sticky_banner|desktop": {
-  "first_seen": "2026-11-14",
-  "size": "Banner 468x60",
-  "network": "direct",
-  "last_seen": "2026-11-18"
- },
  "zoomon.ir|home|header|display|mobile": {
   "first_seen": "2026-11-15",
   "size": "Wide banner ~390x100",
@@ -3096,10 +2900,6 @@
   "size": "Custom ~230x50",
   "network": "direct",
   "last_seen": "2026-12-19"
- },
- "ninisite.com|net|najva": {
-  "first_seen": "2026-11-16",
-  "last_seen": "2026-11-18"
  },
  "bitfa.io|net|google": {
   "first_seen": "2026-11-16",
@@ -3128,10 +2928,6 @@
   "size": "Custom ~390x570",
   "network": "unknown:recaptcha.net",
   "last_seen": "2026-12-14"
- },
- "downloadha.com|net|mediaad_tapsell": {
-  "first_seen": "2026-11-17",
-  "last_seen": "2026-11-18"
  },
  "delgarm.com|home|header|native|desktop": {
   "first_seen": "2026-11-17",
@@ -3210,18 +3006,6 @@
   "size": "Native widget ×3",
   "network": "mediaad_tapsell",
   "last_seen": "2026-12-06"
- },
- "zoomon.ir|home|in_feed|display|mobile": {
-  "first_seen": "2026-11-18",
-  "size": "Custom ~310x210",
-  "network": "direct",
-  "last_seen": "2026-11-18"
- },
- "zoomon.ir|home|sidebar|display|desktop": {
-  "first_seen": "2026-11-18",
-  "size": "Custom ~300x200",
-  "network": "direct",
-  "last_seen": "2026-11-18"
  },
  "didbaniran.ir|net|mediaad_tapsell": {
   "first_seen": "2026-11-18",
