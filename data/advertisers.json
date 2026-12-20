@@ -213,7 +213,8 @@
   "name": "گالری ماوی",
   "vertical": "jewelry",
   "level": "vertical",
-  "source": "config"
+  "source": "config",
+  "last_seen": "2026-12-20"
  },
  "nabigold.com": {
   "name": "نبی‌زاده",
@@ -390,7 +391,7 @@
   "vertical": "beauty_health",
   "level": "vertical",
   "source": "config",
-  "last_seen": "2026-10-25"
+  "last_seen": "2026-12-20"
  },
  "atrafshan.ir": {
   "name": "عطرافشان",
@@ -1379,7 +1380,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "yeklinks.ir": {
   "name": "یک لینک",
@@ -2027,7 +2028,7 @@
   "confidence": 0.2,
   "source": "llm",
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "tries": 4,
   "last_try": "2026-12-18"
  },
@@ -2091,7 +2092,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "meschi.ir": {
   "name": "مس چی",
@@ -2381,7 +2382,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "ivira.ai": {
   "name": "ویرا",
@@ -2935,7 +2936,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "rsmta.ir": {
   "name": "راکستار ام تی ای",
@@ -3479,7 +3480,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-18"
+  "last_seen": "2026-12-20"
  },
  "alpariclub.com": {
   "name": "آلپاری",
@@ -4069,7 +4070,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-11-09"
+  "last_seen": "2026-12-20"
  },
  "t:f0a37f923b": {
   "name": "ازکی",
@@ -5117,7 +5118,7 @@
   "confidence": 0.5,
   "source": "llm",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "t:a0011c94af": {
   "name": "t:a0011c94af",
@@ -5197,7 +5198,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "t:1f99237a35": {
   "name": "صندوق طلای مثقال",
@@ -7375,7 +7376,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-10-23",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "t:5b3ae780ae": {
   "name": "فرنا",
@@ -9465,7 +9466,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-28",
-  "last_seen": "2026-11-09"
+  "last_seen": "2026-12-20"
  },
  "telya.ir": {
   "name": "تلیا",
@@ -13231,7 +13232,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "t:ee2011246e": {
   "name": "نامشخص",
@@ -16149,7 +16150,7 @@
   "confidence": 0.98,
   "source": "vision",
   "first_seen": "2026-11-17",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "img:682e1b0af7c7ac": {
   "name": "وینزی",
@@ -17301,7 +17302,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  "t:9b05de3bea": {
   "name": "نامشخص",
@@ -17801,7 +17802,7 @@
   "confidence": 0.2,
   "source": "llm",
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "tries": 4,
   "last_try": "2026-12-19"
  },
@@ -17813,7 +17814,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-20",
   "tries": 1,
   "last_try": "2026-12-08"
  },
@@ -17825,7 +17826,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-20",
   "tries": 1,
   "last_try": "2026-12-08"
  },
@@ -17849,7 +17850,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "tries": 1,
   "last_try": "2026-12-08"
  },
@@ -18715,7 +18716,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -20053,7 +20054,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20137,7 +20138,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-20",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20499,7 +20500,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -21199,7 +21200,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-20",
   "tries": 1,
   "last_try": "2026-12-12"
  },
@@ -22613,7 +22614,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "tries": 1,
   "last_try": "2026-12-13"
  },
@@ -23111,7 +23112,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-20",
   "tries": 1,
   "last_try": "2026-12-14"
  },
@@ -23739,7 +23740,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-20",
   "tries": 1,
   "last_try": "2026-12-14"
  },
@@ -23823,7 +23824,7 @@
   "confidence": 0.85,
   "source": "vision",
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "tries": 1,
   "last_try": "2026-12-14"
  },
@@ -23861,7 +23862,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "tries": 1,
   "last_try": "2026-12-15"
  },
@@ -24101,7 +24102,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-20",
   "tries": 1,
   "last_try": "2026-12-15"
  },
@@ -24142,16 +24143,18 @@
   "last_try": "2026-12-15"
  },
  "as:1136x640_sarmayegozar_noncta--3e57458d": {
-  "name": "نامشخص",
-  "name_en": null,
-  "vertical": "crypto_finance",
+  "name": "اینوی",
+  "name_en": "Invey",
+  "vertical": "fintech_bnpl",
   "level": "none",
-  "confidence": 0.2,
-  "source": "llm",
-  "first_seen": "2026-12-15",
-  "last_seen": "2026-12-15",
-  "tries": 1,
-  "last_try": "2026-12-15"
+  "message": "۵۰ درصد سود موثر سالانه با کیف پول اینوی",
+  "domain_guess": "invey.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20",
+  "tries": 2,
+  "last_try": "2026-12-20"
  },
  "as:image--bd17a8c2": {
   "name": "ازکی",
@@ -24489,7 +24492,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "tries": 1,
   "last_try": "2026-12-15"
  },
@@ -24659,7 +24662,7 @@
   "confidence": 0.2,
   "source": "llm",
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "tries": 2,
   "last_try": "2026-12-19"
  },
@@ -25069,7 +25072,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "tries": 1,
   "last_try": "2026-12-16"
  },
@@ -25275,7 +25278,7 @@
   "level": "vertical",
   "source": "name-match",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-18"
+  "last_seen": "2026-12-20"
  },
  "img:bdacc2f308f235": {
   "name": "آکو باتری",
@@ -25427,7 +25430,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-20",
   "tries": 1,
   "last_try": "2026-12-17"
  },
@@ -26063,7 +26066,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "tries": 1,
   "last_try": "2026-12-19"
  },
@@ -26311,7 +26314,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "tries": 1,
   "last_try": "2026-12-19"
  },
@@ -26489,7 +26492,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-20",
   "tries": 1,
   "last_try": "2026-12-19"
  },
@@ -26668,6 +26671,118 @@
   "level": "own",
   "message": "خرید کالاهای سوپرمارکتی با نرخ قدیم به مناسبت شب یلدا",
   "domain_guess": "digikala.com",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20",
+  "tries": 1,
+  "last_try": "2026-12-20"
+ },
+ "as:iuric-600400--4eef054d": {
+  "name": "دیجی‌کالا سوپرمارکت",
+  "name_en": "Digikala Supermarket",
+  "vertical": "supermarket",
+  "level": "own",
+  "message": "حراج یلدا با ماشین زمان سوپرمارکت دیجی‌کالا با تا ۴۹٪ تخفیف و ارسال رایگان",
+  "domain_guess": "digikala.com",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20",
+  "tries": 1,
+  "last_try": "2026-12-20"
+ },
+ "eligoldgallery.com": {
+  "name": "الی گلد گالری",
+  "name_en": "Eli Gold Gallery",
+  "vertical": "jewelry",
+  "level": "vertical",
+  "message": "خرید اقساطی طلا و جواهرات با اسنپ‌پی از الی گلد گالری",
+  "domain_guess": "eligoldgallery.com",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20",
+  "tries": 1,
+  "last_try": "2026-12-20"
+ },
+ "palette-tech.io": {
+  "name": "پالت",
+  "name_en": "Palette",
+  "vertical": "services",
+  "level": "none",
+  "message": "دستیار هوشمند واقعی فروش و فروش هوشمندانه",
+  "domain_guess": "palette.ir",
+  "confidence": 0.85,
+  "source": "vision",
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20",
+  "tries": 1,
+  "last_try": "2026-12-20"
+ },
+ "iblink.ir": {
+  "name": "آی بی شاپ",
+  "name_en": "iBshop",
+  "vertical": "crypto_finance",
+  "level": "none",
+  "message": "سرمایه‌گذاری و شرکت در قرعه‌کشی یلدای آی‌بی‌شاپ",
+  "domain_guess": "ibshop.ir",
+  "confidence": 0.98,
+  "source": "vision",
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20",
+  "tries": 1,
+  "last_try": "2026-12-20"
+ },
+ "as:0892bbbd-0dd1-4e0f-84c4-114c62ea257b--d7e10e19": {
+  "name": "طلاین",
+  "name_en": "TalaIn",
+  "vertical": "digital_gold",
+  "level": "vertical",
+  "message": "خرید اقساطی طلای آب‌شده از پلتفرم طلاین",
+  "domain_guess": "talain.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20",
+  "tries": 1,
+  "last_try": "2026-12-20"
+ },
+ "as:600--624321da": {
+  "name": "الی گلد گالری",
+  "name_en": "Eli Gold Gallery",
+  "vertical": "jewelry",
+  "level": "vertical",
+  "message": "خرید قسطی طلا به مناسبت یلدا با اسنپ پی",
+  "domain_guess": "eligoldgallery.com",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20",
+  "tries": 1,
+  "last_try": "2026-12-20"
+ },
+ "modai.fashion": {
+  "name": "مدآی",
+  "name_en": "Modai",
+  "vertical": "fashion",
+  "level": "vertical",
+  "message": "فال شب یلدا و تا ۱۰۰٪ تخفیف یلدایی",
+  "domain_guess": "modai.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20",
+  "tries": 1,
+  "last_try": "2026-12-20"
+ },
+ "as:IMG_20261214_135943_517--cc9fc423": {
+  "name": "کاور عبادی",
+  "name_en": "Ebadi Cover",
+  "vertical": "auto",
+  "level": "none",
+  "message": "نصب کاور محافظ بدنه PPF عبادی با ضمانت ۵ سال بیمه ایران",
+  "domain_guess": "ebadicover.com",
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-20",
