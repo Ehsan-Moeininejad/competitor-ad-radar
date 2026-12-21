@@ -1301,7 +1301,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-20"
+  "last_seen": "2026-12-21"
  },
  "t:0642969274": {
   "name": "هراز",
@@ -7515,7 +7515,7 @@
   "confidence": 0.98,
   "source": "vision",
   "first_seen": "2026-10-24",
-  "last_seen": "2026-12-17"
+  "last_seen": "2026-12-21"
  },
  "pishgaman.net": {
   "name": "پیشگامان",
@@ -7799,7 +7799,7 @@
   "confidence": 0.6,
   "source": "llm",
   "first_seen": "2026-10-24",
-  "last_seen": "2026-12-17"
+  "last_seen": "2026-12-21"
  },
  "t:52ac5718d9": {
   "name": "نامشخص",
@@ -14197,7 +14197,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-11-08",
-  "last_seen": "2026-12-20"
+  "last_seen": "2026-12-21"
  },
  "t:63e96cf812": {
   "name": "نامشخص",
@@ -14507,7 +14507,7 @@
   "level": "core",
   "source": "name-match",
   "first_seen": "2026-11-10",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-21"
  },
  "img:7d450f1e8c46f8": {
   "name": "بادی اسپینر",
@@ -17827,7 +17827,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-21",
   "tries": 1,
   "last_try": "2026-12-08"
  },
@@ -18879,7 +18879,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-21",
   "tries": 1,
   "last_try": "2026-12-10"
  },
@@ -20031,7 +20031,7 @@
   "confidence": 0.6,
   "source": "llm",
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-21",
   "tries": 2,
   "last_try": "2026-12-13"
  },
@@ -21569,7 +21569,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-21",
   "tries": 1,
   "last_try": "2026-12-12"
  },
@@ -23825,7 +23825,7 @@
   "confidence": 0.85,
   "source": "vision",
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-21",
   "tries": 1,
   "last_try": "2026-12-14"
  },
@@ -24153,7 +24153,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-21",
   "tries": 2,
   "last_try": "2026-12-20"
  },
@@ -24747,7 +24747,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-21",
   "tries": 1,
   "last_try": "2026-12-16"
  },
@@ -25183,7 +25183,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-21",
   "tries": 1,
   "last_try": "2026-12-16"
  },
@@ -25855,7 +25855,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-21",
   "tries": 1,
   "last_try": "2026-12-18"
  },
@@ -26815,7 +26815,7 @@
   "confidence": 0.98,
   "source": "vision",
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-21",
   "tries": 1,
   "last_try": "2026-12-20"
  },
