@@ -1977,9 +1977,10 @@
   "first_seen": "2026-12-11",
   "days": [
    "2026-12-11",
-   "2026-12-14"
+   "2026-12-14",
+   "2026-12-21"
   ],
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-21",
   "sites": [
    "delgarm.com"
   ]
@@ -2979,6 +2980,7 @@
    "ettelaat.com",
    "hamshahrionline.ir",
    "jamejamonline.ir",
+   "khabarvarzeshi.com",
    "tebyan.net"
   ]
  },
@@ -2992,6 +2994,36 @@
    "khabarfoori.com",
    "khabaronline.ir",
    "tgju.org"
+  ]
+ },
+ "اکوگلد|pouya-kw-start": {
+  "first_seen": "2026-12-21",
+  "days": [
+   "2026-12-21"
+  ],
+  "last_seen": "2026-12-21",
+  "sites": [
+   "khabaronline.ir"
+  ]
+ },
+ "طالین|p-cntx-lg-web": {
+  "first_seen": "2026-12-21",
+  "days": [
+   "2026-12-21"
+  ],
+  "last_seen": "2026-12-21",
+  "sites": [
+   "etemadonline.com"
+  ]
+ },
+ "چرم منط|pouya--targeted_segment": {
+  "first_seen": "2026-12-21",
+  "days": [
+   "2026-12-21"
+  ],
+  "last_seen": "2026-12-21",
+  "sites": [
+   "bahalmag.ir"
   ]
  }
 }

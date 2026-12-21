@@ -2147,7 +2147,7 @@
  },
  "bahalmag.ir|net|digiad": {
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-20"
+  "last_seen": "2026-12-21"
  },
  "nexload.ir|net|yektanet": {
   "first_seen": "2026-10-18",
@@ -2927,7 +2927,7 @@
   "first_seen": "2026-11-17",
   "size": "Custom ~390x570",
   "network": "unknown:recaptcha.net",
-  "last_seen": "2026-12-20"
+  "last_seen": "2026-12-21"
  },
  "delgarm.com|home|header|native|desktop": {
   "first_seen": "2026-11-17",
@@ -3313,7 +3313,7 @@
  },
  "footballi.net|net|digiad": {
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-06"
+  "last_seen": "2026-12-21"
  },
  "delsamusic.com|net|google": {
   "first_seen": "2026-12-06",
@@ -3789,6 +3789,24 @@
  },
  "khabarvarzeshi.com|net|digiad": {
   "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21"
+ },
+ "downloadha.com|home|sticky|sticky_banner|mobile": {
+  "first_seen": "2026-12-21",
+  "size": "Custom ~260x60",
+  "network": "unknown:recaptcha.net",
+  "last_seen": "2026-12-21"
+ },
+ "downloadha.com|home|popup|interstitial|mobile": {
+  "first_seen": "2026-12-21",
+  "size": "Custom ~390x570",
+  "network": "unknown:recaptcha.net",
+  "last_seen": "2026-12-21"
+ },
+ "downloadha.com|home|sticky|sticky_banner|desktop": {
+  "first_seen": "2026-12-21",
+  "size": "Custom ~260x60",
+  "network": "unknown:recaptcha.net",
   "last_seen": "2026-12-21"
  }
 }
