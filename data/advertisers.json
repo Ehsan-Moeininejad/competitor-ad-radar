@@ -442,7 +442,7 @@
   "vertical": "auto",
   "level": "vertical",
   "source": "config",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-21"
  },
  "khodro45.com": {
   "name": "خودرو ۴۵",
@@ -529,7 +529,8 @@
   "name": "اسنپ‌فود",
   "vertical": "supermarket",
   "level": "vertical",
-  "source": "config"
+  "source": "config",
+  "last_seen": "2026-12-21"
  },
  "okcs.com": {
   "name": "افق کوروش",
@@ -1252,7 +1253,7 @@
   "level": "vertical",
   "source": "name-match",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-18"
+  "last_seen": "2026-12-21"
  },
  "hoosha.com": {
   "name": "هوشا",
@@ -1440,7 +1441,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-21"
  },
  "megagpt.io": {
   "name": "بیمه دات کام",
@@ -2028,7 +2029,7 @@
   "confidence": 0.2,
   "source": "llm",
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-21",
   "tries": 4,
   "last_try": "2026-12-18"
  },
@@ -2050,7 +2051,7 @@
   "confidence": 0.2,
   "source": "llm",
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-21",
   "tries": 4,
   "last_try": "2026-12-18"
  },
@@ -2092,7 +2093,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-20"
+  "last_seen": "2026-12-21"
  },
  "meschi.ir": {
   "name": "مس چی",
@@ -2532,7 +2533,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-20"
+  "last_seen": "2026-12-21"
  },
  "t:988ce6a25a": {
   "name": "ارتباطات خراسان رضوی",
@@ -3430,7 +3431,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-21"
  },
  "navatel.ir": {
   "name": "نواتل",
@@ -3480,7 +3481,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-20"
+  "last_seen": "2026-12-21"
  },
  "alpariclub.com": {
   "name": "آلپاری",
@@ -4070,7 +4071,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-20"
+  "last_seen": "2026-12-21"
  },
  "t:f0a37f923b": {
   "name": "ازکی",
@@ -4534,7 +4535,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-18"
+  "last_seen": "2026-12-21"
  },
  "t:a34b2b9b4e": {
   "name": "نامشخص",
@@ -7256,7 +7257,7 @@
   "level": "vertical",
   "source": "name-match",
   "first_seen": "2026-10-23",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-21"
  },
  "img:060e28124350fa": {
   "name": "سیف",
@@ -13028,7 +13029,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-11-02",
-  "last_seen": "2026-11-15"
+  "last_seen": "2026-12-21"
  },
  "t:961a0c3283": {
   "name": "درمان درد کمر",
@@ -13070,7 +13071,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-11-02",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-21"
  },
  "img:0c14feb35148da": {
   "name": "ازکی‌وام",
@@ -13282,7 +13283,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-21"
  },
  "t:ef15211a96": {
   "name": "کاریزما",
@@ -13312,7 +13313,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-21"
  },
  "t:81f179fedd": {
   "name": "کاریزما",
@@ -13920,7 +13921,7 @@
   "confidence": 0.85,
   "source": "vision",
   "first_seen": "2026-11-07",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-21"
  },
  "t:90457680d6": {
   "name": "توچال گلد",
@@ -14144,7 +14145,7 @@
   "confidence": 0.75,
   "source": "llm",
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-21",
   "tries": 1,
   "last_try": "2026-12-14"
  },
@@ -14156,7 +14157,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-11-08",
-  "last_seen": "2026-12-16"
+  "last_seen": "2026-12-21"
  },
  "t:bb2c97e173": {
   "name": "خودرو۴۵",
@@ -14630,7 +14631,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-11-11",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-21"
  },
  "t:03cbd4c103": {
   "name": "اسنپ پی",
@@ -15398,7 +15399,7 @@
   "confidence": 1.0,
   "source": "llm",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-14"
+  "last_seen": "2026-12-21"
  },
  "t:b11c034a8a": {
   "name": "میلی",
@@ -15922,7 +15923,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-11-15",
-  "last_seen": "2026-12-15"
+  "last_seen": "2026-12-21"
  },
  "t:233f4620e8": {
   "name": "فیروزه",
@@ -16398,7 +16399,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-20"
+  "last_seen": "2026-12-21"
  },
  "t:c0c18cfab3": {
   "name": "ازکی سلر",
@@ -16690,7 +16691,7 @@
   "confidence": 0.99,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-21"
  },
  "hostdl.com": {
   "name": "هاست دی ال",
@@ -17850,7 +17851,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-21",
   "tries": 1,
   "last_try": "2026-12-08"
  },
@@ -17912,7 +17913,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-21",
   "tries": 1,
   "last_try": "2026-12-08"
  },
@@ -18716,7 +18717,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-21",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -18800,7 +18801,7 @@
   "confidence": 0.85,
   "source": "vision",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-21",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -19426,7 +19427,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-21",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -19596,7 +19597,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-21",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -19746,7 +19747,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-21",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -19800,7 +19801,7 @@
   "confidence": 0.98,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-21",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20162,7 +20163,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-21",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20210,7 +20211,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-21",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20234,7 +20235,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-21",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20294,7 +20295,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-21",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20438,7 +20439,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-21",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20730,7 +20731,7 @@
   "confidence": 0.85,
   "source": "vision",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-21",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20744,7 +20745,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-21",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -21224,7 +21225,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-21",
   "tries": 1,
   "last_try": "2026-12-12"
  },
@@ -22172,7 +22173,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-21",
   "tries": 1,
   "last_try": "2026-12-13"
  },
@@ -22462,7 +22463,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-21",
   "tries": 1,
   "last_try": "2026-12-13"
  },
@@ -22500,7 +22501,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-21",
   "tries": 1,
   "last_try": "2026-12-13"
  },
@@ -22626,7 +22627,7 @@
   "confidence": 0.75,
   "source": "llm",
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "tries": 1,
   "last_try": "2026-12-13"
  },
@@ -22650,7 +22651,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-21",
   "tries": 1,
   "last_try": "2026-12-13"
  },
@@ -22968,7 +22969,7 @@
   "confidence": 0.75,
   "source": "llm",
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-21",
   "tries": 1,
   "last_try": "2026-12-14"
  },
@@ -22980,7 +22981,7 @@
   "confidence": 0.75,
   "source": "llm",
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-21",
   "tries": 1,
   "last_try": "2026-12-14"
  },
@@ -23124,7 +23125,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-21",
   "tries": 1,
   "last_try": "2026-12-14"
  },
@@ -23970,7 +23971,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-21",
   "tries": 1,
   "last_try": "2026-12-15"
  },
@@ -24138,7 +24139,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-21",
   "tries": 1,
   "last_try": "2026-12-15"
  },
@@ -24436,7 +24437,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-21",
   "tries": 1,
   "last_try": "2026-12-15"
  },
@@ -24540,7 +24541,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-21",
   "tries": 1,
   "last_try": "2026-12-15"
  },
@@ -24564,7 +24565,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-21",
   "tries": 1,
   "last_try": "2026-12-15"
  },
@@ -24758,7 +24759,7 @@
   "confidence": 0.6,
   "source": "llm",
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-21",
   "tries": 1,
   "last_try": "2026-12-16"
  },
@@ -24782,7 +24783,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-21",
   "tries": 1,
   "last_try": "2026-12-16"
  },
@@ -24932,7 +24933,7 @@
   "confidence": 0.85,
   "source": "vision",
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-21",
   "tries": 1,
   "last_try": "2026-12-16"
  },
@@ -25388,7 +25389,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-21",
   "tries": 1,
   "last_try": "2026-12-17"
  },
@@ -26206,7 +26207,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-21",
   "tries": 1,
   "last_try": "2026-12-19"
  },
@@ -26931,6 +26932,42 @@
   "level": "none",
   "message": "خرید ویزاکارت و مسترکارت به نام شخص برای پرداخت در سایت‌های خارجی",
   "domain_guess": "farakanesh.com",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21",
+  "tries": 1,
+  "last_try": "2026-12-21"
+ },
+ "wallex.ir": {
+  "name": "اکوگلد",
+  "vertical": "digital_gold",
+  "level": "vertical",
+  "source": "name-match",
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21"
+ },
+ "as:image--067550d6": {
+  "name": "خودرو۴۵",
+  "name_en": "Khodro45",
+  "vertical": "auto",
+  "level": "none",
+  "message": "فروش فوری و امن خودرو تنها با یک مراجعه",
+  "domain_guess": "khodro45.com",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21",
+  "tries": 1,
+  "last_try": "2026-12-21"
+ },
+ "as:rasmesh-pooya3-600-400--50bb5dda": {
+  "name": "رسمش",
+  "name_en": "Rasmish",
+  "vertical": "services",
+  "level": "none",
+  "message": "دریافت پاداش ۲۰۰ هزار تا ۲۰ میلیون تومانی با ثبت شماره اشتراک و صرفه‌جویی گاز در رسمش",
+  "domain_guess": "rasmish.ir",
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-21",
