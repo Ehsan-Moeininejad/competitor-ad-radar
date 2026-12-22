@@ -737,7 +737,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-22"
  },
  "google.com": {
   "name": "گوگل",
@@ -1391,7 +1391,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-22"
  },
  "zarpin.com": {
   "name": "زرپین",
@@ -2029,7 +2029,7 @@
   "confidence": 0.2,
   "source": "llm",
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "tries": 4,
   "last_try": "2026-12-18"
  },
@@ -2093,7 +2093,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-21"
+  "last_seen": "2026-12-22"
  },
  "meschi.ir": {
   "name": "مس چی",
@@ -2807,7 +2807,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-20"
+  "last_seen": "2026-12-22"
  },
  "t:8ba70da1d4": {
   "name": "t:8ba70da1d4",
@@ -4071,7 +4071,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-21"
+  "last_seen": "2026-12-22"
  },
  "t:f0a37f923b": {
   "name": "ازکی",
@@ -4777,7 +4777,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-20"
+  "last_seen": "2026-12-22"
  },
  "t:759a346db4": {
   "name": "روبی گلد",
@@ -5039,7 +5039,7 @@
   "level": "vertical",
   "source": "name-match",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-13"
+  "last_seen": "2026-12-22"
  },
  "axon.me": {
   "name": "اکسون",
@@ -5119,7 +5119,7 @@
   "confidence": 0.5,
   "source": "llm",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-20"
+  "last_seen": "2026-12-22"
  },
  "t:a0011c94af": {
   "name": "t:a0011c94af",
@@ -5529,7 +5529,7 @@
   "confidence": 0.6,
   "source": "llm",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-21"
+  "last_seen": "2026-12-22"
  },
  "t:cadd2a8e67": {
   "name": "t:cadd2a8e67",
@@ -5805,7 +5805,7 @@
   "confidence": 0.98,
   "source": "vision",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-15"
+  "last_seen": "2026-12-22"
  },
  "brand:میلی": {
   "name": "میلی",
@@ -7659,7 +7659,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-10-24",
-  "last_seen": "2026-10-30"
+  "last_seen": "2026-12-22"
  },
  "t:f352005c1f": {
   "name": "نامشخص",
@@ -7955,7 +7955,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-21"
+  "last_seen": "2026-12-22"
  },
  "khobregan-sarmaye.com": {
   "name": "خبرگان سرمایه",
@@ -9699,7 +9699,7 @@
   "confidence": 0.6,
   "source": "llm",
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-22"
  },
  "t:786617d874": {
   "name": "هاست ایران",
@@ -13233,7 +13233,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-21"
+  "last_seen": "2026-12-22"
  },
  "t:ee2011246e": {
   "name": "نامشخص",
@@ -13283,7 +13283,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-21"
+  "last_seen": "2026-12-22"
  },
  "t:ef15211a96": {
   "name": "کاریزما",
@@ -14197,7 +14197,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-11-08",
-  "last_seen": "2026-12-21"
+  "last_seen": "2026-12-22"
  },
  "t:63e96cf812": {
   "name": "نامشخص",
@@ -16379,7 +16379,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-21"
+  "last_seen": "2026-12-22"
  },
  "hooshemasnoei.com": {
   "name": "هوش مصنوعی",
@@ -16681,7 +16681,7 @@
   "confidence": 0.75,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-22"
  },
  "mci.ir": {
   "name": "همراه اول",
@@ -17781,7 +17781,7 @@
   "level": "own",
   "source": "name-match",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-22"
  },
  "as:cbb3c470-f9c1-4b99-89bb-3526e13c97fb--bf8beea9": {
   "name": "تبدیل",
@@ -17851,7 +17851,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "tries": 1,
   "last_try": "2026-12-08"
  },
@@ -18021,7 +18021,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -18535,7 +18535,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -18703,7 +18703,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -18717,7 +18717,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -19037,7 +19037,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "tries": 1,
   "last_try": "2026-12-10"
  },
@@ -19585,7 +19585,7 @@
   "confidence": 0.75,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-22",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20055,7 +20055,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-22",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20321,7 +20321,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-22",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20439,7 +20439,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -21963,7 +21963,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-22",
   "tries": 1,
   "last_try": "2026-12-12"
  },
@@ -22221,7 +22221,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-22",
   "tries": 1,
   "last_try": "2026-12-13"
  },
@@ -22475,7 +22475,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-22",
   "tries": 1,
   "last_try": "2026-12-13"
  },
@@ -22529,7 +22529,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "tries": 1,
   "last_try": "2026-12-13"
  },
@@ -23173,7 +23173,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-22",
   "tries": 1,
   "last_try": "2026-12-14"
  },
@@ -23301,7 +23301,7 @@
   "confidence": 0.75,
   "source": "vision",
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "tries": 1,
   "last_try": "2026-12-14"
  },
@@ -23329,7 +23329,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-22",
   "tries": 1,
   "last_try": "2026-12-14"
  },
@@ -23357,7 +23357,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "tries": 1,
   "last_try": "2026-12-14"
  },
@@ -23923,7 +23923,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "tries": 1,
   "last_try": "2026-12-15"
  },
@@ -24439,7 +24439,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "tries": 1,
   "last_try": "2026-12-15"
  },
@@ -24567,7 +24567,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "tries": 1,
   "last_try": "2026-12-15"
  },
@@ -24629,7 +24629,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "tries": 2,
   "last_try": "2026-12-17"
  },
@@ -24785,7 +24785,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "tries": 1,
   "last_try": "2026-12-16"
  },
@@ -25019,7 +25019,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-22",
   "tries": 1,
   "last_try": "2026-12-16"
  },
@@ -25099,7 +25099,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "tries": 1,
   "last_try": "2026-12-16"
  },
@@ -25123,7 +25123,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "tries": 1,
   "last_try": "2026-12-16"
  },
@@ -25185,7 +25185,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "tries": 1,
   "last_try": "2026-12-16"
  },
@@ -25233,7 +25233,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-22",
   "tries": 1,
   "last_try": "2026-12-16"
  },
@@ -25419,7 +25419,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-22",
   "tries": 1,
   "last_try": "2026-12-17"
  },
@@ -26209,7 +26209,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "tries": 1,
   "last_try": "2026-12-19"
  },
@@ -26817,7 +26817,7 @@
   "confidence": 0.98,
   "source": "vision",
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "tries": 1,
   "last_try": "2026-12-20"
  },
@@ -26973,7 +26973,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-21",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "tries": 1,
   "last_try": "2026-12-21"
  },
@@ -26998,6 +26998,196 @@
   "level": "none",
   "message": "نکات و آموزش آشپزی در مجله چی شی",
   "domain_guess": "chishi.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22",
+  "tries": 1,
+  "last_try": "2026-12-22"
+ },
+ "bahman.ir": {
+  "name": "همراه مکانیک",
+  "vertical": "auto",
+  "level": "vertical",
+  "source": "name-match",
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ "img:01458a57cbdce2": {
+  "name": "نواتل",
+  "name_en": "Nawatell",
+  "vertical": "telecom",
+  "level": "none",
+  "message": "خدمات مرکز تلفن ابری نواتل به همراه خط اختصاصی و مشاوره رایگان",
+  "domain_guess": "nawatell.com",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22",
+  "tries": 1,
+  "last_try": "2026-12-22"
+ },
+ "as:download_26.png--570c29ad": {
+  "name": "پردیسان",
+  "name_en": "Pardisan",
+  "vertical": "education",
+  "level": "none",
+  "message": "آموزش ۶ ماهه زبان انگلیسی، فرانسوی و ترکی در آموزشگاه پردیسان",
+  "domain_guess": "pardisan-edu.com",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22",
+  "tries": 1,
+  "last_try": "2026-12-22"
+ },
+ "as:download_2.png--7bb9e2fb": {
+  "name": "پردیسان",
+  "name_en": "Pardisan",
+  "vertical": "education",
+  "level": "none",
+  "message": "آموزش زبان انگلیسی در ۶ ماه در آموزشگاه زبان پردیسان",
+  "domain_guess": "pardisan-edu.com",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22",
+  "tries": 1,
+  "last_try": "2026-12-22"
+ },
+ "as:IMG_6527--1c6aee55": {
+  "name": "فردای اقتصاد",
+  "name_en": "Fardaye Eghtesad",
+  "vertical": "media",
+  "level": "none",
+  "message": "بررسی و پیش‌بینی دیدگاه مدیران عامل ایرانی درباره آینده کسب‌وکارها",
+  "domain_guess": "fardayeeghtesad.com",
+  "confidence": 0.85,
+  "source": "vision",
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22",
+  "tries": 1,
+  "last_try": "2026-12-22"
+ },
+ "as:600x400--b61b0238": {
+  "name": "آدم و حوا",
+  "name_en": "Adam and Hawa",
+  "vertical": "services",
+  "level": "none",
+  "message": "سامانه همسریابی و آشنایی برای ازدواج آدم و حوا",
+  "domain_guess": "adamvahava.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22",
+  "tries": 1,
+  "last_try": "2026-12-22"
+ },
+ "img:a62cdda2711f3a": {
+  "name": "دیجی‌کالا",
+  "name_en": "Digikala",
+  "vertical": "supermarket",
+  "level": "own",
+  "message": "کمپین یلدا با ماشین زمان و خرید محصولات سوپرمارکتی با نرخ قدیم",
+  "domain_guess": "digikala.com",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22",
+  "tries": 1,
+  "last_try": "2026-12-22"
+ },
+ "as:d8f25832-517f-4d42-8c91-42ff95bff810.png--21ca7b8b": {
+  "name": "پردیسان",
+  "name_en": "Pardisan",
+  "vertical": "education",
+  "level": "none",
+  "message": "آموزش مکالمه در ۶ ماه به ۴ زبان انگلیسی، فرانسوی، آلمانی و ترکی",
+  "domain_guess": "pardisan-edu.com",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22",
+  "tries": 1,
+  "last_try": "2026-12-22"
+ },
+ "as:%D8%AF%D8%B1%DB%8C%D9%84_1--5d9f6475": {
+  "name": "لیپک",
+  "name_en": "Lipak",
+  "vertical": "digital",
+  "level": "vertical",
+  "message": "خرید دریل شارژی شیائومی با قیمت مناسب و امکان خرید قسطی از لیپک",
+  "domain_guess": "lipak.com",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22",
+  "tries": 1,
+  "last_try": "2026-12-22"
+ },
+ "img:02acd5760f3d6c": {
+  "name": "دیجی‌کالا",
+  "name_en": "Digikala",
+  "vertical": "supermarket",
+  "level": "own",
+  "message": "کمپین یلدا با ماشین زمان برای خرید کالاهای سوپرمارکتی با نرخ قدیم",
+  "domain_guess": "digikala.com",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22",
+  "tries": 1,
+  "last_try": "2026-12-22"
+ },
+ "t:d330e5d7a7": {
+  "name": "جاجیگا",
+  "name_en": "Jajiga",
+  "vertical": "travel_services",
+  "level": "none",
+  "message": "رزرو و اجاره هتل آپارتمان ۲ تخته در مشهد - اتاق ۰۳",
+  "domain_guess": "jajiga.com",
+  "confidence": 0.98,
+  "source": "vision",
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22",
+  "tries": 1,
+  "last_try": "2026-12-22"
+ },
+ "as:%D9%85%D8%A7%D8%B3%D8%A7%DA%98%D9%88%D8%--61ec139b": {
+  "name": "لیپک",
+  "name_en": "Lipak",
+  "vertical": "digital",
+  "level": "core",
+  "message": "خرید قسطی انواع ماساژور با قیمت مناسب از لیپک",
+  "domain_guess": "lipak.com",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22",
+  "tries": 1,
+  "last_try": "2026-12-22"
+ },
+ "as:general_signal--affd6190": {
+  "name": "بهار مگ",
+  "name_en": "BaharMag",
+  "vertical": "media",
+  "level": "none",
+  "message": "مجله اینترنتی بهارمگ ارائه دهنده مقالات گردشگری، راهنمای خرید و سبک زندگی",
+  "domain_guess": "baharmag.ir",
+  "confidence": 0.9,
+  "source": "vision",
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22",
+  "tries": 1,
+  "last_try": "2026-12-22"
+ },
+ "as:600x400__signal--d5b3fcfb": {
+  "name": "سیگنال",
+  "name_en": "Signal",
+  "vertical": "beauty_health",
+  "level": "vertical",
+  "message": "توصیه به تعویض مسواک هر سه ماه یک‌بار از برند سیگنال",
+  "domain_guess": "signal.com",
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-22",
