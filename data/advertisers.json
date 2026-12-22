@@ -88,7 +88,7 @@
   "vertical": "marketplace",
   "level": "core",
   "source": "config",
-  "last_seen": "2026-12-17"
+  "last_seen": "2026-12-22"
  },
  "offch.com": {
   "name": "آف‌چ",
@@ -2051,7 +2051,7 @@
   "confidence": 0.2,
   "source": "llm",
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "tries": 4,
   "last_try": "2026-12-18"
  },
@@ -2603,7 +2603,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-17"
+  "last_seen": "2026-12-22"
  },
  "alparireg.com": {
   "name": "آلپاری",
@@ -3167,7 +3167,7 @@
   "confidence": 0.5,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-21"
+  "last_seen": "2026-12-22"
  },
  "vibe.ir": {
   "name": "وایب",
@@ -3651,7 +3651,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-21"
+  "last_seen": "2026-12-22"
  },
  "t:1b45065b72": {
   "name": "t:1b45065b72",
@@ -7301,7 +7301,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-10-23",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-22"
  },
  "t:22e1a76f1d": {
   "name": "ویتاورس",
@@ -7799,7 +7799,7 @@
   "confidence": 0.6,
   "source": "llm",
   "first_seen": "2026-10-24",
-  "last_seen": "2026-12-21"
+  "last_seen": "2026-12-22"
  },
  "t:52ac5718d9": {
   "name": "نامشخص",
@@ -17427,7 +17427,7 @@
   "confidence": 0.85,
   "source": "vision",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-22"
  },
  "img:45f4dd11709009": {
   "name": "محک",
@@ -17927,7 +17927,7 @@
   "confidence": 0.85,
   "source": "vision",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-22",
   "tries": 1,
   "last_try": "2026-12-08"
  },
@@ -18033,7 +18033,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -18287,7 +18287,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-22",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -19735,7 +19735,7 @@
   "confidence": 0.5,
   "source": "vision",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -19747,7 +19747,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -21091,7 +21091,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-22",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -23839,7 +23839,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-22",
   "tries": 1,
   "last_try": "2026-12-14"
  },
@@ -24977,7 +24977,7 @@
   "confidence": 0.9,
   "source": "vision",
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-22",
   "tries": 1,
   "last_try": "2026-12-16"
  },
@@ -25349,7 +25349,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-22",
   "tries": 1,
   "last_try": "2026-12-17"
  },
@@ -25773,7 +25773,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-20",
+  "last_seen": "2026-12-22",
   "tries": 1,
   "last_try": "2026-12-18"
  },
@@ -26869,7 +26869,7 @@
   "level": "vertical",
   "source": "name-match",
   "first_seen": "2026-12-21",
-  "last_seen": "2026-12-21"
+  "last_seen": "2026-12-22"
  },
  "img:ddb23b8f99180f": {
   "name": "دیجی‌کالا سوپرمارکت",
