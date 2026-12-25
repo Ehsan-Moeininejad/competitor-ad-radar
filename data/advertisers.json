@@ -2051,7 +2051,7 @@
   "confidence": 0.2,
   "source": "llm",
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-25",
   "tries": 4,
   "last_try": "2026-12-18"
  },
@@ -2383,7 +2383,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  "ivira.ai": {
   "name": "ویرا",
@@ -5119,7 +5119,7 @@
   "confidence": 0.5,
   "source": "llm",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  "t:a0011c94af": {
   "name": "t:a0011c94af",
@@ -5863,7 +5863,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  "t:75681ed909": {
   "name": "نامشخص",
@@ -8285,7 +8285,7 @@
   "confidence": 0.99,
   "source": "llm",
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-25"
  },
  "t:65c54d7dd6": {
   "name": "بیت پین",
@@ -17841,7 +17841,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "tries": 2,
   "last_try": "2026-12-10"
  },
@@ -18719,7 +18719,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -19737,7 +19737,7 @@
   "confidence": 0.5,
   "source": "vision",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20629,7 +20629,7 @@
   "confidence": 0.9,
   "source": "vision",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-25",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -26559,7 +26559,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-25",
   "tries": 1,
   "last_try": "2026-12-19"
  },
@@ -28308,6 +28308,212 @@
   "level": "none",
   "message": "فرصت برنده شدن ۲۰۰ دلار در هر هفته با بازی در تبدیل",
   "domain_guess": "tabdeal.org",
+  "confidence": 0.98,
+  "source": "vision",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25",
+  "tries": 1,
+  "last_try": "2026-12-25"
+ },
+ "t:45abe6e967": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "digital_gold",
+  "level": "vertical",
+  "confidence": 0.25,
+  "source": "llm",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25",
+  "tries": 1,
+  "last_try": "2026-12-25"
+ },
+ "t:49c84ad74d": {
+  "name": "شرکت ملی گاز",
+  "name_en": "NIGC",
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.7,
+  "source": "llm",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25",
+  "tries": 1,
+  "last_try": "2026-12-25"
+ },
+ "as:600x400-1--a997f9f2": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "crypto_finance",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25",
+  "tries": 1,
+  "last_try": "2026-12-25"
+ },
+ "as:BitHome-Yalda-Yektanet-600x400-Area-Refi--ace40eb6": {
+  "name": "بیت هوم",
+  "name_en": "BitHome",
+  "vertical": "crypto_finance",
+  "level": "none",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25",
+  "tries": 1,
+  "last_try": "2026-12-25"
+ },
+ "zagrospoosh.com": {
+  "name": "زاگرس پوش",
+  "name_en": "Zagros Poosh",
+  "vertical": "fashion",
+  "level": "vertical",
+  "confidence": 0.98,
+  "source": "llm",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25",
+  "tries": 1,
+  "last_try": "2026-12-25"
+ },
+ "as:a99fcf39-ef2c-4dae-8c8d-2f8a23bd8004--9d158d82": {
+  "name": "شرکت ملی گاز",
+  "name_en": "NIGC",
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.7,
+  "source": "llm",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25",
+  "tries": 1,
+  "last_try": "2026-12-25"
+ },
+ "as:how-long-will-the-pain-last-after-gettin--068e31b3": {
+  "name": "بیمه دات کام",
+  "name_en": "Bimeh.com",
+  "vertical": "services",
+  "level": "none",
+  "message": "کسب درآمد و ایجاد مسیر درآمدی جدید از طریق فروش بیمه",
+  "domain_guess": "bimeh.com",
+  "confidence": 0.85,
+  "source": "vision",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25",
+  "tries": 1,
+  "last_try": "2026-12-25"
+ },
+ "bithome.ir": {
+  "name": "بیت هوم",
+  "name_en": "BitHome",
+  "vertical": "crypto_finance",
+  "level": "none",
+  "confidence": 0.98,
+  "source": "llm",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25",
+  "tries": 1,
+  "last_try": "2026-12-25"
+ },
+ "t:b064e74950": {
+  "name": "دکتریاب",
+  "name_en": "Doctoryab",
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25",
+  "tries": 1,
+  "last_try": "2026-12-25"
+ },
+ "t:c12f3797b7": {
+  "name": "دکتریاب",
+  "name_en": "Doctoryab",
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25",
+  "tries": 1,
+  "last_try": "2026-12-25"
+ },
+ "as:2025-03-10_140154--f43d2e85": {
+  "name": "اپ جت",
+  "name_en": "AppJet",
+  "vertical": "digital",
+  "level": "none",
+  "message": "تولید عکس و تصویر با هوش مصنوعی ویژه شب یلدا",
+  "domain_guess": "appjet.chat",
+  "confidence": 0.85,
+  "source": "vision",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25",
+  "tries": 1,
+  "last_try": "2026-12-25"
+ },
+ "img:f1734f057c15e3": {
+  "name": "پرواز",
+  "name_en": "Parvaz",
+  "vertical": "crypto_finance",
+  "level": "none",
+  "message": "دستیار شخصی سرمایه‌گذاری برای پیشنهاد فرصت‌های خرید و فروش",
+  "domain_guess": "parvaz.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25",
+  "tries": 1,
+  "last_try": "2026-12-25"
+ },
+ "img:fedc9ce5bf135a": {
+  "name": "دیجی‌کالا",
+  "name_en": "Digikala",
+  "vertical": "marketplace",
+  "level": "own",
+  "message": "دعوت به خرید از دیجی‌کالا",
+  "domain_guess": "digikala.com",
+  "confidence": 0.99,
+  "source": "vision",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25",
+  "tries": 1,
+  "last_try": "2026-12-25"
+ },
+ "img:c20c2f0a29a5ea": {
+  "name": "دستیار پرواز",
+  "name_en": "Dastyar Parvaz",
+  "vertical": "crypto_finance",
+  "level": "none",
+  "message": "مشاوره و تحلیل فرصت‌های شخصی سرمایه‌گذاری در بازار ارز دیجیتال",
+  "domain_guess": "parvaz.app",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25",
+  "tries": 1,
+  "last_try": "2026-12-25"
+ },
+ "img:65998b240fc7c7": {
+  "name": "دیجی‌کالا سوپرمارکت",
+  "name_en": "Digikala Supermarket",
+  "vertical": "supermarket",
+  "level": "own",
+  "message": "خرید کالاهای سوپرمارکتی با تا ۹۹٪ تخفیف و ارسال رایگان",
+  "domain_guess": "digikala.com",
+  "confidence": 0.98,
+  "source": "vision",
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25",
+  "tries": 1,
+  "last_try": "2026-12-25"
+ },
+ "img:e31b3f4366f4b1": {
+  "name": "دیجی‌کالا سوپرمارکت",
+  "name_en": "Digikala Supermarket",
+  "vertical": "supermarket",
+  "level": "own",
+  "message": "خرید کالای سوپرمارکتی با تا ۹۹٪ تخفیف و ارسال رایگان از دیجی‌کالا",
+  "domain_guess": "digikala.com",
   "confidence": 0.98,
   "source": "vision",
   "first_seen": "2026-12-25",
