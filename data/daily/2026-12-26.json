@@ -1,0 +1,2188 @@
+{
+ "date": "2026-12-26",
+ "competitors": {
+  "اکسیر": {
+   "sov": 0.0932,
+   "sov_all": 0.0295,
+   "sov_ci": [
+    0.0,
+    0.1699
+   ],
+   "sov_vertical": 0.4536,
+   "weight": 9.6,
+   "sites": [
+    "khabaronline.ir",
+    "tgju.org"
+   ],
+   "threat": 32,
+   "level": "vertical",
+   "vertical": "digital_gold",
+   "ads": 20
+  },
+  "دلکو صنعت": {
+   "sov": 0.0903,
+   "sov_all": 0.0286,
+   "sov_ci": [
+    0.0142,
+    0.2023
+   ],
+   "sov_vertical": 1.0,
+   "weight": 9.3,
+   "sites": [
+    "entekhab.ir",
+    "khabaronline.ir",
+    "ninisite.com",
+    "tgju.org"
+   ],
+   "threat": 63,
+   "level": "vertical",
+   "vertical": "tools",
+   "ads": 18
+  },
+  "دیجی‌کالا جت": {
+   "sov": 0.0883,
+   "sov_all": 0.028,
+   "sov_ci": [
+    0.0,
+    0.2216
+   ],
+   "sov_vertical": 0.9795,
+   "weight": 9.1,
+   "sites": [
+    "digikala.com"
+   ],
+   "threat": 0,
+   "level": "own",
+   "vertical": "supermarket",
+   "ads": 12
+  },
+  "اکوگلد": {
+   "sov": 0.067,
+   "sov_all": 0.0212,
+   "sov_ci": [
+    0.0,
+    0.1557
+   ],
+   "sov_vertical": 0.3258,
+   "weight": 6.9,
+   "sites": [
+    "isignal.ir",
+    "tgju.org"
+   ],
+   "threat": 20,
+   "level": "vertical",
+   "vertical": "digital_gold",
+   "ads": 21
+  },
+  "همراه مکانیک": {
+   "sov": 0.0658,
+   "sov_all": 0.0209,
+   "sov_ci": [
+    0.0002,
+    0.1551
+   ],
+   "sov_vertical": 0.909,
+   "weight": 6.8,
+   "sites": [
+    "hamshahrionline.ir",
+    "rokna.net",
+    "tgju.org"
+   ],
+   "threat": 47,
+   "level": "vertical",
+   "vertical": "auto",
+   "ads": 15
+  },
+  "گروه فیروزه": {
+   "sov": 0.0662,
+   "sov_all": 0.021,
+   "sov_ci": [
+    0.0,
+    0.186
+   ],
+   "sov_vertical": 0.2792,
+   "weight": 6.8,
+   "sites": [
+    "entekhab.ir",
+    "khabarfoori.com"
+   ],
+   "threat": 20,
+   "level": "vertical",
+   "vertical": "fintech_bnpl",
+   "ads": 19
+  },
+  "اسنپ‌پی": {
+   "sov": 0.0573,
+   "sov_all": 0.0181,
+   "sov_ci": [
+    0.0202,
+    0.1024
+   ],
+   "sov_vertical": 0.2414,
+   "weight": 5.9,
+   "sites": [
+    "bahalmag.ir",
+    "ensafnews.com",
+    "isignal.ir",
+    "khabaronline.ir",
+    "tgju.org",
+    "zoomit.ir"
+   ],
+   "threat": 46,
+   "level": "vertical",
+   "vertical": "fintech_bnpl",
+   "ads": 42
+  },
+  "کمان لند": {
+   "sov": 0.0414,
+   "sov_all": 0.0131,
+   "sov_ci": [
+    0.0043,
+    0.0886
+   ],
+   "sov_vertical": 0.1745,
+   "weight": 4.3,
+   "sites": [
+    "7sobh.com",
+    "aftabnews.ir",
+    "ettelaat.com",
+    "hamshahrionline.ir",
+    "khabarvarzeshi.com",
+    "rokna.net"
+   ],
+   "threat": 35,
+   "level": "vertical",
+   "vertical": "fintech_bnpl",
+   "ads": 37
+  },
+  "یک لینک": {
+   "sov": 0.0341,
+   "sov_all": 0.0108,
+   "sov_ci": [
+    0.003,
+    0.0797
+   ],
+   "sov_vertical": 0.3547,
+   "weight": 3.5,
+   "sites": [
+    "alef.ir",
+    "khabarfoori.com",
+    "khabaronline.ir",
+    "ninisite.com"
+   ],
+   "threat": 35,
+   "level": "vertical",
+   "vertical": "beauty_health",
+   "ads": 14
+  },
+  "تیرزکتو": {
+   "sov": 0.0264,
+   "sov_all": 0.0084,
+   "sov_ci": [
+    0.0,
+    0.0847
+   ],
+   "sov_vertical": 0.2743,
+   "weight": 2.7,
+   "sites": [
+    "darooyab.ir"
+   ],
+   "threat": 31,
+   "level": "vertical",
+   "vertical": "beauty_health",
+   "ads": 24
+  },
+  "تکنوپی": {
+   "sov": 0.025,
+   "sov_all": 0.0079,
+   "sov_ci": [
+    0.0,
+    0.0761
+   ],
+   "sov_vertical": 0.1055,
+   "weight": 2.6,
+   "sites": [
+    "technolife.com"
+   ],
+   "threat": 14,
+   "level": "vertical",
+   "vertical": "fintech_bnpl",
+   "ads": 28
+  },
+  "تکنوگلد": {
+   "sov": 0.025,
+   "sov_all": 0.0079,
+   "sov_ci": [
+    0.0,
+    0.0761
+   ],
+   "sov_vertical": 0.1218,
+   "weight": 2.6,
+   "sites": [
+    "technolife.com"
+   ],
+   "threat": 18,
+   "level": "vertical",
+   "vertical": "digital_gold",
+   "ads": 28
+  },
+  "فلای تودی": {
+   "sov": 0.0234,
+   "sov_all": 0.0074,
+   "sov_ci": [
+    0.0,
+    0.0679
+   ],
+   "sov_vertical": 1.0,
+   "weight": 2.4,
+   "sites": [
+    "ninisite.com"
+   ],
+   "threat": 64,
+   "level": "vertical",
+   "vertical": "travel_services",
+   "ads": 1
+  },
+  "ال‌جی": {
+   "sov": 0.0184,
+   "sov_all": 0.0058,
+   "sov_ci": [
+    0.0,
+    0.0587
+   ],
+   "sov_vertical": 0.297,
+   "weight": 1.9,
+   "sites": [
+    "zoomit.ir"
+   ],
+   "threat": 31,
+   "level": "vertical",
+   "vertical": "home_appliances",
+   "ads": 6
+  },
+  "دیجی‌پی": {
+   "sov": 0.0187,
+   "sov_all": 0.0059,
+   "sov_ci": [
+    0.0,
+    0.0379
+   ],
+   "sov_vertical": 0.0788,
+   "weight": 1.9,
+   "sites": [
+    "entekhab.ir",
+    "khabaronline.ir"
+   ],
+   "threat": 0,
+   "level": "own",
+   "vertical": "fintech_bnpl",
+   "ads": 5
+  },
+  "ایکس گیم استور": {
+   "sov": 0.018,
+   "sov_all": 0.0057,
+   "sov_ci": [
+    0.0017,
+    0.0483
+   ],
+   "sov_vertical": 0.1814,
+   "weight": 1.9,
+   "sites": [
+    "gamefa.com",
+    "p30day.ir",
+    "par30games.net"
+   ],
+   "threat": 23,
+   "level": "vertical",
+   "vertical": "digital",
+   "ads": 36
+  },
+  "انتخاب": {
+   "sov": 0.0168,
+   "sov_all": 0.0053,
+   "sov_ci": [
+    0.0011,
+    0.0469
+   ],
+   "sov_vertical": 0.2716,
+   "weight": 1.7,
+   "sites": [
+    "bahalmag.ir",
+    "ensafnews.com",
+    "soft98.ir",
+    "vgdl.ir"
+   ],
+   "threat": 49,
+   "level": "vertical",
+   "vertical": "home_appliances",
+   "ads": 21
+  },
+  "کامتل": {
+   "sov": 0.0156,
+   "sov_all": 0.005,
+   "sov_ci": [
+    0.0,
+    0.0498
+   ],
+   "sov_vertical": 0.1571,
+   "weight": 1.6,
+   "sites": [
+    "zoomit.ir"
+   ],
+   "threat": 12,
+   "level": "vertical",
+   "vertical": "digital",
+   "ads": 11
+  },
+  "ازکی‌وام": {
+   "sov": 0.0142,
+   "sov_all": 0.0045,
+   "sov_ci": [
+    0.0041,
+    0.0335
+   ],
+   "sov_vertical": 0.0598,
+   "weight": 1.5,
+   "sites": [
+    "alef.ir",
+    "chishi.ir",
+    "delgarm.com",
+    "entekhab.ir",
+    "etemadonline.com",
+    "iranjib.ir",
+    "khabarfoori.com",
+    "khabaronline.ir",
+    "parsine.com"
+   ],
+   "threat": 20,
+   "level": "vertical",
+   "vertical": "fintech_bnpl",
+   "ads": 19
+  },
+  "آی خونه": {
+   "sov": 0.0122,
+   "sov_all": 0.0039,
+   "sov_ci": [
+    0.0,
+    0.0401
+   ],
+   "sov_vertical": 0.1976,
+   "weight": 1.3,
+   "sites": [
+    "gamefa.com"
+   ],
+   "threat": 22,
+   "level": "vertical",
+   "vertical": "home_appliances",
+   "ads": 12
+  },
+  "روژا": {
+   "sov": 0.0124,
+   "sov_all": 0.0039,
+   "sov_ci": [
+    0.0008,
+    0.027
+   ],
+   "sov_vertical": 0.1285,
+   "weight": 1.3,
+   "sites": [
+    "aftabnews.ir",
+    "ettelaat.com",
+    "hamshahrionline.ir",
+    "khabarvarzeshi.com"
+   ],
+   "threat": 24,
+   "level": "vertical",
+   "vertical": "beauty_health",
+   "ads": 9
+  },
+  "توچال گلد": {
+   "sov": 0.012,
+   "sov_all": 0.0038,
+   "sov_ci": [
+    0.0,
+    0.0431
+   ],
+   "sov_vertical": 0.0582,
+   "weight": 1.2,
+   "sites": [
+    "isignal.ir",
+    "tala.ir"
+   ],
+   "threat": 13,
+   "level": "vertical",
+   "vertical": "digital_gold",
+   "ads": 17
+  },
+  "ویپاد": {
+   "sov": 0.0112,
+   "sov_all": 0.0035,
+   "sov_ci": [
+    0.0008,
+    0.03
+   ],
+   "sov_vertical": 0.0472,
+   "weight": 1.2,
+   "sites": [
+    "alef.ir",
+    "ilna.ir",
+    "khabaronline.ir",
+    "shahraranews.ir",
+    "tejaratnews.com"
+   ],
+   "threat": 24,
+   "level": "vertical",
+   "vertical": "fintech_bnpl",
+   "ads": 28
+  },
+  "آلن استور": {
+   "sov": 0.0107,
+   "sov_all": 0.0034,
+   "sov_ci": [
+    0.0018,
+    0.0224
+   ],
+   "sov_vertical": 0.108,
+   "weight": 1.1,
+   "sites": [
+    "aftabnews.ir",
+    "hamshahrionline.ir",
+    "jamejamonline.ir",
+    "tebyan.net"
+   ],
+   "threat": 42,
+   "level": "vertical",
+   "vertical": "digital",
+   "ads": 7
+  },
+  "برجیس": {
+   "sov": 0.0106,
+   "sov_all": 0.0034,
+   "sov_ci": [
+    0.0,
+    0.0311
+   ],
+   "sov_vertical": 0.1102,
+   "weight": 1.1,
+   "sites": [
+    "khabaronline.ir"
+   ],
+   "threat": 10,
+   "level": "vertical",
+   "vertical": "beauty_health",
+   "ads": 14
+  },
+  "فرنا": {
+   "sov": 0.0095,
+   "sov_all": 0.003,
+   "sov_ci": [
+    0.0,
+    0.0295
+   ],
+   "sov_vertical": 0.0951,
+   "weight": 1.0,
+   "sites": [
+    "alef.ir",
+    "beytoote.com"
+   ],
+   "threat": 16,
+   "level": "vertical",
+   "vertical": "digital",
+   "ads": 10
+  },
+  "نیلپر هوم": {
+   "sov": 0.0095,
+   "sov_all": 0.003,
+   "sov_ci": [
+    0.0,
+    0.0226
+   ],
+   "sov_vertical": 0.1527,
+   "weight": 1.0,
+   "sites": [
+    "hamshahrionline.ir"
+   ],
+   "threat": 37,
+   "level": "vertical",
+   "vertical": "home_appliances",
+   "ads": 2
+  },
+  "دیجی‌کالا": {
+   "sov": 0.0089,
+   "sov_all": 0.0028,
+   "sov_ci": [
+    0.0014,
+    0.0207
+   ],
+   "sov_vertical": 0.5777,
+   "weight": 0.9,
+   "sites": [
+    "ensafnews.com",
+    "hamshahrionline.ir",
+    "ilna.ir",
+    "khabarvarzeshi.com",
+    "mobile.ir",
+    "rokna.net"
+   ],
+   "threat": 0,
+   "level": "own",
+   "vertical": "marketplace",
+   "ads": 29
+  },
+  "لپ تاپ کارکرده": {
+   "sov": 0.0075,
+   "sov_all": 0.0024,
+   "sov_ci": [
+    0.0,
+    0.0247
+   ],
+   "sov_vertical": 0.0758,
+   "weight": 0.8,
+   "sites": [
+    "gamefa.com"
+   ],
+   "threat": 12,
+   "level": "vertical",
+   "vertical": "digital",
+   "ads": 12
+  },
+  "آوانید": {
+   "sov": 0.0067,
+   "sov_all": 0.0021,
+   "sov_ci": [
+    0.0,
+    0.015
+   ],
+   "sov_vertical": 0.0676,
+   "weight": 0.7,
+   "sites": [
+    "aftabnews.ir",
+    "hamshahrionline.ir"
+   ],
+   "threat": 38,
+   "level": "vertical",
+   "vertical": "digital",
+   "ads": 4
+  },
+  "اسنپ‌شاپ": {
+   "sov": 0.004,
+   "sov_all": 0.0013,
+   "sov_ci": [
+    0.0,
+    0.0121
+   ],
+   "sov_vertical": 0.2597,
+   "weight": 0.4,
+   "sites": [
+    "gadgetnews.net",
+    "tejaratnews.com"
+   ],
+   "threat": 20,
+   "level": "core",
+   "vertical": "marketplace",
+   "ads": 24
+  },
+  "تکنولایف": {
+   "sov": 0.0039,
+   "sov_all": 0.0013,
+   "sov_ci": [
+    0.0,
+    0.0118
+   ],
+   "sov_vertical": 0.0397,
+   "weight": 0.4,
+   "sites": [
+    "gadgetnews.net"
+   ],
+   "threat": 5,
+   "level": "vertical",
+   "vertical": "digital",
+   "ads": 24
+  },
+  "پی اس نکس": {
+   "sov": 0.0037,
+   "sov_all": 0.0012,
+   "sov_ci": [
+    0.0,
+    0.0118
+   ],
+   "sov_vertical": 0.0369,
+   "weight": 0.4,
+   "sites": [
+    "p30day.ir"
+   ],
+   "threat": 8,
+   "level": "vertical",
+   "vertical": "digital",
+   "ads": 18
+  },
+  "کلش فور اور": {
+   "sov": 0.0038,
+   "sov_all": 0.0012,
+   "sov_ci": [
+    0.0,
+    0.0123
+   ],
+   "sov_vertical": 0.0379,
+   "weight": 0.4,
+   "sites": [
+    "gamefa.com"
+   ],
+   "threat": 10,
+   "level": "vertical",
+   "vertical": "digital",
+   "ads": 12
+  },
+  "وب گیفت": {
+   "sov": 0.0041,
+   "sov_all": 0.0013,
+   "sov_ci": [
+    0.0,
+    0.0143
+   ],
+   "sov_vertical": 0.0408,
+   "weight": 0.4,
+   "sites": [
+    "par30games.net"
+   ],
+   "threat": 14,
+   "level": "vertical",
+   "vertical": "digital",
+   "ads": 12
+  },
+  "مایتندو": {
+   "sov": 0.0034,
+   "sov_all": 0.0011,
+   "sov_ci": [
+    0.0,
+    0.0105
+   ],
+   "sov_vertical": 0.0346,
+   "weight": 0.4,
+   "sites": [
+    "zoomg.ir"
+   ],
+   "threat": 19,
+   "level": "vertical",
+   "vertical": "digital",
+   "ads": 8
+  },
+  "فالنیک": {
+   "sov": 0.0041,
+   "sov_all": 0.0013,
+   "sov_ci": [
+    0.0,
+    0.0152
+   ],
+   "sov_vertical": 0.0415,
+   "weight": 0.4,
+   "sites": [
+    "soft98.ir"
+   ],
+   "threat": 19,
+   "level": "vertical",
+   "vertical": "digital",
+   "ads": 7
+  },
+  "کفش ملی": {
+   "sov": 0.0041,
+   "sov_all": 0.0013,
+   "sov_ci": [
+    0.0,
+    0.0093
+   ],
+   "sov_vertical": 1.0,
+   "weight": 0.4,
+   "sites": [
+    "entekhab.ir",
+    "khabaronline.ir"
+   ],
+   "threat": 62,
+   "level": "vertical",
+   "vertical": "fashion",
+   "ads": 9
+  },
+  "رویش سبز": {
+   "sov": 0.0034,
+   "sov_all": 0.0011,
+   "sov_ci": [
+    0.0,
+    0.0099
+   ],
+   "sov_vertical": 0.0351,
+   "weight": 0.3,
+   "sites": [
+    "khabaronline.ir"
+   ],
+   "threat": 17,
+   "level": "vertical",
+   "vertical": "beauty_health",
+   "ads": 2
+  },
+  "اورلوم": {
+   "sov": 0.0027,
+   "sov_all": 0.0009,
+   "sov_ci": [
+    0.0,
+    0.0095
+   ],
+   "sov_vertical": 0.0281,
+   "weight": 0.3,
+   "sites": [
+    "par30games.net"
+   ],
+   "threat": 12,
+   "level": "vertical",
+   "vertical": "beauty_health",
+   "ads": 12
+  },
+  "ملی گلد": {
+   "sov": 0.0032,
+   "sov_all": 0.001,
+   "sov_ci": [
+    0.0,
+    0.0086
+   ],
+   "sov_vertical": 0.0155,
+   "weight": 0.3,
+   "sites": [
+    "isignal.ir",
+    "tala.ir"
+   ],
+   "threat": 3,
+   "level": "vertical",
+   "vertical": "digital_gold",
+   "ads": 10
+  },
+  "ایکس ویژن": {
+   "sov": 0.0028,
+   "sov_all": 0.0009,
+   "sov_ci": [
+    0.0,
+    0.0084
+   ],
+   "sov_vertical": 0.0448,
+   "weight": 0.3,
+   "sites": [
+    "zoomg.ir"
+   ],
+   "threat": 8,
+   "level": "vertical",
+   "vertical": "home_appliances",
+   "ads": 12
+  },
+  "بانک پاسارگاد": {
+   "sov": 0.0032,
+   "sov_all": 0.001,
+   "sov_ci": [
+    0.0,
+    0.0091
+   ],
+   "sov_vertical": 0.0156,
+   "weight": 0.3,
+   "sites": [
+    "alef.ir",
+    "entekhab.ir"
+   ],
+   "threat": 22,
+   "level": "vertical",
+   "vertical": "digital_gold",
+   "ads": 4
+  },
+  "کارنامه": {
+   "sov": 0.0025,
+   "sov_all": 0.0008,
+   "sov_ci": [
+    0.0,
+    0.0102
+   ],
+   "sov_vertical": 0.035,
+   "weight": 0.3,
+   "sites": [
+    "ensafnews.com",
+    "hamshahrionline.ir",
+    "khabarvarzeshi.com"
+   ],
+   "threat": 33,
+   "level": "vertical",
+   "vertical": "auto",
+   "ads": 13
+  },
+  "صمیم": {
+   "sov": 0.0031,
+   "sov_all": 0.001,
+   "sov_ci": [
+    0.0,
+    0.0101
+   ],
+   "sov_vertical": 0.0322,
+   "weight": 0.3,
+   "sites": [
+    "asriran.com",
+    "khabarvarzeshi.com"
+   ],
+   "threat": 23,
+   "level": "vertical",
+   "vertical": "beauty_health",
+   "ads": 2
+  },
+  "الوپیک": {
+   "sov": 0.0025,
+   "sov_all": 0.0008,
+   "sov_ci": [
+    0.0,
+    0.0072
+   ],
+   "sov_vertical": 1.0,
+   "weight": 0.3,
+   "sites": [
+    "khabaronline.ir",
+    "tala.ir"
+   ],
+   "threat": 38,
+   "level": "vertical",
+   "vertical": "services",
+   "ads": 5
+  },
+  "میلی": {
+   "sov": 0.002,
+   "sov_all": 0.0006,
+   "sov_ci": [
+    0.0,
+    0.0059
+   ],
+   "sov_vertical": 0.0096,
+   "weight": 0.2,
+   "sites": [
+    "gadgetnews.net"
+   ],
+   "threat": 7,
+   "level": "vertical",
+   "vertical": "digital_gold",
+   "ads": 12
+  },
+  "گیم پردایس": {
+   "sov": 0.0023,
+   "sov_all": 0.0007,
+   "sov_ci": [
+    0.0,
+    0.0074
+   ],
+   "sov_vertical": 0.0231,
+   "weight": 0.2,
+   "sites": [
+    "p30day.ir"
+   ],
+   "threat": 9,
+   "level": "vertical",
+   "vertical": "digital",
+   "ads": 12
+  },
+  "خودروشاپ": {
+   "sov": 0.002,
+   "sov_all": 0.0006,
+   "sov_ci": [
+    0.0,
+    0.0076
+   ],
+   "sov_vertical": 0.0282,
+   "weight": 0.2,
+   "sites": [
+    "tejaratnews.com"
+   ],
+   "threat": 10,
+   "level": "vertical",
+   "vertical": "auto",
+   "ads": 12
+  },
+  "سپاهان باتری": {
+   "sov": 0.002,
+   "sov_all": 0.0006,
+   "sov_ci": [
+    0.0,
+    0.006
+   ],
+   "sov_vertical": 0.0278,
+   "weight": 0.2,
+   "sites": [
+    "pedal.ir"
+   ],
+   "threat": 19,
+   "level": "vertical",
+   "vertical": "auto",
+   "ads": 8
+  },
+  "۱۹ کالا": {
+   "sov": 0.0021,
+   "sov_all": 0.0007,
+   "sov_ci": [
+    0.0,
+    0.0072
+   ],
+   "sov_vertical": 0.1383,
+   "weight": 0.2,
+   "sites": [
+    "mobile.ir"
+   ],
+   "threat": 11,
+   "level": "core",
+   "vertical": "marketplace",
+   "ads": 12
+  },
+  "همراه تل": {
+   "sov": 0.0023,
+   "sov_all": 0.0007,
+   "sov_ci": [
+    0.0,
+    0.0078
+   ],
+   "sov_vertical": 0.0234,
+   "weight": 0.2,
+   "sites": [
+    "mobile.ir"
+   ],
+   "threat": 5,
+   "level": "vertical",
+   "vertical": "digital",
+   "ads": 12
+  },
+  "کاریزما": {
+   "sov": 0.0023,
+   "sov_all": 0.0007,
+   "sov_ci": [
+    0.0,
+    0.0066
+   ],
+   "sov_vertical": 0.0098,
+   "weight": 0.2,
+   "sites": [
+    "entekhab.ir"
+   ],
+   "threat": 21,
+   "level": "vertical",
+   "vertical": "fintech_bnpl",
+   "ads": 2
+  },
+  "درمان ریزش مو": {
+   "sov": 0.002,
+   "sov_all": 0.0006,
+   "sov_ci": [
+    0.0,
+    0.0058
+   ],
+   "sov_vertical": 0.0211,
+   "weight": 0.2,
+   "sites": [
+    "entekhab.ir"
+   ],
+   "threat": 22,
+   "level": "vertical",
+   "vertical": "beauty_health",
+   "ads": 2
+  },
+  "دل کوک": {
+   "sov": 0.0021,
+   "sov_all": 0.0007,
+   "sov_ci": [
+    0.0,
+    0.0075
+   ],
+   "sov_vertical": 0.0335,
+   "weight": 0.2,
+   "sites": [
+    "rokna.net"
+   ],
+   "threat": 5,
+   "level": "vertical",
+   "vertical": "home_appliances",
+   "ads": 9
+  },
+  "دیجی‌کالا سوپرمارکت": {
+   "sov": 0.0018,
+   "sov_all": 0.0006,
+   "sov_ci": [
+    0.0002,
+    0.0054
+   ],
+   "sov_vertical": 0.0205,
+   "weight": 0.2,
+   "sites": [
+    "chishi.ir",
+    "ilna.ir",
+    "namnak.com",
+    "nexload.ir"
+   ],
+   "threat": 0,
+   "level": "own",
+   "vertical": "supermarket",
+   "ads": 7
+  },
+  "سی دی کی شیر": {
+   "sov": 0.0009,
+   "sov_all": 0.0003,
+   "sov_ci": [
+    0.0,
+    0.0029
+   ],
+   "sov_vertical": 0.0092,
+   "weight": 0.1,
+   "sites": [
+    "p30day.ir"
+   ],
+   "threat": 9,
+   "level": "vertical",
+   "vertical": "digital",
+   "ads": 8
+  },
+  "ترمیم زخم و سوختگی": {
+   "sov": 0.0009,
+   "sov_all": 0.0003,
+   "sov_ci": [
+    0.0,
+    0.0033
+   ],
+   "sov_vertical": 0.0093,
+   "weight": 0.1,
+   "sites": [
+    "daneshchi.ir",
+    "ensafnews.com"
+   ],
+   "threat": 22,
+   "level": "vertical",
+   "vertical": "beauty_health",
+   "ads": 6
+  },
+  "تپسل (دوربین مداربسته)": {
+   "sov": 0.0012,
+   "sov_all": 0.0004,
+   "sov_ci": [
+    0.0,
+    0.0029
+   ],
+   "sov_vertical": 0.0124,
+   "weight": 0.1,
+   "sites": [
+    "ensafnews.com",
+    "hamshahrionline.ir"
+   ],
+   "threat": 26,
+   "level": "vertical",
+   "vertical": "digital",
+   "ads": 4
+  },
+  "طلابرد": {
+   "sov": 0.0012,
+   "sov_all": 0.0004,
+   "sov_ci": [
+    0.0,
+    0.0028
+   ],
+   "sov_vertical": 1.0,
+   "weight": 0.1,
+   "sites": [
+    "7sobh.com",
+    "hamshahrionline.ir"
+   ],
+   "threat": 46,
+   "level": "vertical",
+   "vertical": "jewelry",
+   "ads": 2
+  },
+  "تامین سرمایه لوتوس پارسیان": {
+   "sov": 0.0006,
+   "sov_all": 0.0002,
+   "sov_ci": [
+    0.0,
+    0.0018
+   ],
+   "sov_vertical": 0.0025,
+   "weight": 0.1,
+   "sites": [
+    "khabaronline.ir"
+   ],
+   "threat": 13,
+   "level": "vertical",
+   "vertical": "fintech_bnpl",
+   "ads": 3
+  },
+  "نت باکس": {
+   "sov": 0.0005,
+   "sov_all": 0.0002,
+   "sov_ci": [
+    0.0,
+    0.002
+   ],
+   "sov_vertical": 0.0053,
+   "weight": 0.1,
+   "sites": [
+    "filmzi.com"
+   ],
+   "threat": 15,
+   "level": "vertical",
+   "vertical": "digital",
+   "ads": 3
+  },
+  "پی سی گیم شاپ": {
+   "sov": 0.0005,
+   "sov_all": 0.0001,
+   "sov_ci": [
+    0.0,
+    0.0015
+   ],
+   "sov_vertical": 0.0046,
+   "weight": 0.0,
+   "sites": [
+    "p30day.ir"
+   ],
+   "threat": 4,
+   "level": "vertical",
+   "vertical": "digital",
+   "ads": 4
+  },
+  "تی‌سی‌شاپ": {
+   "sov": 0.0001,
+   "sov_all": 0.0,
+   "sov_ci": [
+    0.0,
+    0.0003
+   ],
+   "sov_vertical": 0.0011,
+   "weight": 0.0,
+   "sites": [
+    "ilna.ir"
+   ],
+   "threat": 6,
+   "level": "vertical",
+   "vertical": "digital",
+   "ads": 2
+  },
+  "ازکی": {
+   "sov": 0.0,
+   "sov_all": 0.0,
+   "sov_ci": [
+    0.0,
+    0.0
+   ],
+   "sov_vertical": 0.0,
+   "weight": 0.0,
+   "sites": [
+    "bahalmag.ir"
+   ],
+   "threat": 9,
+   "level": "vertical",
+   "vertical": "fintech_bnpl",
+   "ads": 1
+  },
+  "تخفیفان": {
+   "sov": 0.0004,
+   "sov_all": 0.0001,
+   "sov_ci": [
+    0.0,
+    0.0015
+   ],
+   "sov_vertical": 0.0243,
+   "weight": 0.0,
+   "sites": [
+    "khabarvarzeshi.com"
+   ],
+   "threat": 27,
+   "level": "core",
+   "vertical": "marketplace",
+   "ads": 1
+  },
+  "استیل البرز": {
+   "sov": 0.0002,
+   "sov_all": 0.0001,
+   "sov_ci": [
+    0.0,
+    0.0006
+   ],
+   "sov_vertical": 0.0029,
+   "weight": 0.0,
+   "sites": [
+    "techrato.com"
+   ],
+   "threat": 1,
+   "level": "vertical",
+   "vertical": "home_appliances",
+   "ads": 12
+  },
+  "تی سی اچ مارکت": {
+   "sov": 0.0004,
+   "sov_all": 0.0001,
+   "sov_ci": [
+    0.0,
+    0.0016
+   ],
+   "sov_vertical": 0.0045,
+   "weight": 0.0,
+   "sites": [
+    "digiato.com"
+   ],
+   "threat": 3,
+   "level": "vertical",
+   "vertical": "digital",
+   "ads": 2
+  },
+  "دیجی شهر": {
+   "sov": 0.0003,
+   "sov_all": 0.0001,
+   "sov_ci": [
+    0.0,
+    0.0009
+   ],
+   "sov_vertical": 0.0013,
+   "weight": 0.0,
+   "sites": [
+    "alef.ir",
+    "khabaronline.ir"
+   ],
+   "threat": 6,
+   "level": "vertical",
+   "vertical": "fintech_bnpl",
+   "ads": 3
+  },
+  "سیگنال": {
+   "sov": 0.0004,
+   "sov_all": 0.0001,
+   "sov_ci": [
+    0.0,
+    0.0011
+   ],
+   "sov_vertical": 0.0045,
+   "weight": 0.0,
+   "sites": [
+    "ilna.ir",
+    "namnak.com",
+    "vgdl.ir"
+   ],
+   "threat": 5,
+   "level": "vertical",
+   "vertical": "beauty_health",
+   "ads": 7
+  },
+  "پایتخت کتاب": {
+   "sov": 0.0003,
+   "sov_all": 0.0001,
+   "sov_ci": [
+    0.0,
+    0.001
+   ],
+   "sov_vertical": 1.0,
+   "weight": 0.0,
+   "sites": [
+    "nexload.ir"
+   ],
+   "threat": 49,
+   "level": "vertical",
+   "vertical": "books_stationery",
+   "ads": 5
+  },
+  "کلارسین": {
+   "sov": 0.0001,
+   "sov_all": 0.0,
+   "sov_ci": [
+    0.0,
+    0.0005
+   ],
+   "sov_vertical": 0.0015,
+   "weight": 0.0,
+   "sites": [
+    "ensafnews.com"
+   ],
+   "threat": 1,
+   "level": "vertical",
+   "vertical": "beauty_health",
+   "ads": 6
+  },
+  "گالری ماوی": {
+   "sov": 0.0,
+   "sov_all": 0.0,
+   "sov_ci": [
+    0.0,
+    0.0
+   ],
+   "sov_vertical": 0.0,
+   "weight": 0.0,
+   "sites": [
+    "tala.ir"
+   ],
+   "threat": 14,
+   "level": "vertical",
+   "vertical": "jewelry",
+   "ads": 1
+  },
+  "ماشینا": {
+   "sov": 0.0,
+   "sov_all": 0.0,
+   "sov_ci": [
+    0.0,
+    0.0
+   ],
+   "sov_vertical": 0.0,
+   "weight": 0.0,
+   "sites": [
+    "delgarm.com"
+   ],
+   "threat": 29,
+   "level": "vertical",
+   "vertical": "auto",
+   "ads": 1
+  },
+  "آربیانا": {
+   "sov": 0.0,
+   "sov_all": 0.0,
+   "sov_ci": [
+    0.0,
+    0.0002
+   ],
+   "sov_vertical": 0.0005,
+   "weight": 0.0,
+   "sites": [
+    "ensafnews.com"
+   ],
+   "threat": 26,
+   "level": "vertical",
+   "vertical": "beauty_health",
+   "ads": 2
+  }
+ },
+ "sites": {
+  "ninisite.com": {
+   "pressure": 44,
+   "opportunity": 85,
+   "advertisers": 11,
+   "competitors": [
+    "دلکو صنعت",
+    "فلای تودی",
+    "یک لینک"
+   ],
+   "own_present": false
+  },
+  "tgju.org": {
+   "pressure": 61,
+   "opportunity": 79,
+   "advertisers": 14,
+   "competitors": [
+    "اسنپ‌پی",
+    "اکسیر",
+    "اکوگلد",
+    "دلکو صنعت",
+    "همراه مکانیک"
+   ],
+   "own_present": false
+  },
+  "digikala.com": {
+   "pressure": 16,
+   "opportunity": 79,
+   "advertisers": 2,
+   "competitors": [],
+   "own_present": true
+  },
+  "modireweb.com": {
+   "pressure": 14,
+   "opportunity": 61,
+   "advertisers": 2,
+   "competitors": [],
+   "own_present": false
+  },
+  "bitfa.io": {
+   "pressure": 14,
+   "opportunity": 61,
+   "advertisers": 1,
+   "competitors": [],
+   "own_present": false
+  },
+  "tala.ir": {
+   "pressure": 47,
+   "opportunity": 60,
+   "advertisers": 13,
+   "competitors": [
+    "الوپیک",
+    "توچال گلد",
+    "ملی گلد",
+    "گالری ماوی"
+   ],
+   "own_present": false
+  },
+  "delgarm.com": {
+   "pressure": 37,
+   "opportunity": 60,
+   "advertisers": 10,
+   "competitors": [
+    "ازکی‌وام",
+    "ماشینا"
+   ],
+   "own_present": false
+  },
+  "chartiran.com": {
+   "pressure": 17,
+   "opportunity": 60,
+   "advertisers": 1,
+   "competitors": [],
+   "own_present": false
+  },
+  "iranjib.ir": {
+   "pressure": 22,
+   "opportunity": 59,
+   "advertisers": 7,
+   "competitors": [
+    "ازکی‌وام"
+   ],
+   "own_present": false
+  },
+  "asriran.com": {
+   "pressure": 23,
+   "opportunity": 57,
+   "advertisers": 3,
+   "competitors": [
+    "صمیم"
+   ],
+   "own_present": false
+  },
+  "namnak.com": {
+   "pressure": 33,
+   "opportunity": 56,
+   "advertisers": 12,
+   "competitors": [
+    "سیگنال"
+   ],
+   "own_present": true
+  },
+  "filimo.com": {
+   "pressure": 10,
+   "opportunity": 56,
+   "advertisers": 1,
+   "competitors": [],
+   "own_present": false
+  },
+  "arzdigital.com": {
+   "pressure": 20,
+   "opportunity": 55,
+   "advertisers": 3,
+   "competitors": [],
+   "own_present": false
+  },
+  "zoomit.ir": {
+   "pressure": 73,
+   "opportunity": 53,
+   "advertisers": 16,
+   "competitors": [
+    "اسنپ‌پی",
+    "ال‌جی",
+    "کامتل"
+   ],
+   "own_present": false
+  },
+  "yjc.ir": {
+   "pressure": 11,
+   "opportunity": 53,
+   "advertisers": 2,
+   "competitors": [],
+   "own_present": false
+  },
+  "tejaratnews.com": {
+   "pressure": 42,
+   "opportunity": 52,
+   "advertisers": 7,
+   "competitors": [
+    "اسنپ‌شاپ",
+    "خودروشاپ",
+    "ویپاد"
+   ],
+   "own_present": false
+  },
+  "shahrekhabar.com": {
+   "pressure": 28,
+   "opportunity": 52,
+   "advertisers": 4,
+   "competitors": [],
+   "own_present": false
+  },
+  "aftabnews.ir": {
+   "pressure": 44,
+   "opportunity": 52,
+   "advertisers": 9,
+   "competitors": [
+    "آلن استور",
+    "آوانید",
+    "روژا",
+    "کمان لند"
+   ],
+   "own_present": false
+  },
+  "entekhab.ir": {
+   "pressure": 76,
+   "opportunity": 51,
+   "advertisers": 29,
+   "competitors": [
+    "ازکی‌وام",
+    "بانک پاسارگاد",
+    "درمان ریزش مو",
+    "دلکو صنعت",
+    "کاریزما",
+    "کفش ملی",
+    "گروه فیروزه"
+   ],
+   "own_present": true
+  },
+  "khabaronline.ir": {
+   "pressure": 81,
+   "opportunity": 51,
+   "advertisers": 38,
+   "competitors": [
+    "ازکی‌وام",
+    "اسنپ‌پی",
+    "الوپیک",
+    "اکسیر",
+    "برجیس",
+    "تامین سرمایه لوتوس پارسیان",
+    "دلکو صنعت",
+    "دیجی شهر",
+    "رویش سبز",
+    "ویپاد",
+    "کفش ملی",
+    "یک لینک"
+   ],
+   "own_present": true
+  },
+  "khabarfoori.com": {
+   "pressure": 46,
+   "opportunity": 51,
+   "advertisers": 16,
+   "competitors": [
+    "ازکی‌وام",
+    "گروه فیروزه",
+    "یک لینک"
+   ],
+   "own_present": false
+  },
+  "footballi.net": {
+   "pressure": 23,
+   "opportunity": 51,
+   "advertisers": 4,
+   "competitors": [],
+   "own_present": false
+  },
+  "gamefa.com": {
+   "pressure": 59,
+   "opportunity": 50,
+   "advertisers": 9,
+   "competitors": [
+    "آی خونه",
+    "ایکس گیم استور",
+    "لپ تاپ کارکرده",
+    "کلش فور اور"
+   ],
+   "own_present": false
+  },
+  "bahalmag.ir": {
+   "pressure": 57,
+   "opportunity": 50,
+   "advertisers": 15,
+   "competitors": [
+    "ازکی",
+    "اسنپ‌پی",
+    "انتخاب"
+   ],
+   "own_present": false
+  },
+  "ensafnews.com": {
+   "pressure": 43,
+   "opportunity": 50,
+   "advertisers": 14,
+   "competitors": [
+    "آربیانا",
+    "اسنپ‌پی",
+    "انتخاب",
+    "ترمیم زخم و سوختگی",
+    "تپسل (دوربین مداربسته)",
+    "کارنامه",
+    "کلارسین"
+   ],
+   "own_present": true
+  },
+  "rokna.net": {
+   "pressure": 49,
+   "opportunity": 50,
+   "advertisers": 12,
+   "competitors": [
+    "دل کوک",
+    "همراه مکانیک",
+    "کمان لند"
+   ],
+   "own_present": true
+  },
+  "khabarvarzeshi.com": {
+   "pressure": 58,
+   "opportunity": 50,
+   "advertisers": 16,
+   "competitors": [
+    "تخفیفان",
+    "روژا",
+    "صمیم",
+    "کارنامه",
+    "کمان لند"
+   ],
+   "own_present": true
+  },
+  "daneshchi.ir": {
+   "pressure": 18,
+   "opportunity": 50,
+   "advertisers": 2,
+   "competitors": [
+    "ترمیم زخم و سوختگی"
+   ],
+   "own_present": false
+  },
+  "ilna.ir": {
+   "pressure": 54,
+   "opportunity": 49,
+   "advertisers": 24,
+   "competitors": [
+    "تی‌سی‌شاپ",
+    "سیگنال",
+    "ویپاد"
+   ],
+   "own_present": true
+  },
+  "7sobh.com": {
+   "pressure": 37,
+   "opportunity": 49,
+   "advertisers": 9,
+   "competitors": [
+    "طلابرد",
+    "کمان لند"
+   ],
+   "own_present": false
+  },
+  "mobile.ir": {
+   "pressure": 37,
+   "opportunity": 49,
+   "advertisers": 3,
+   "competitors": [
+    "همراه تل",
+    "۱۹ کالا"
+   ],
+   "own_present": true
+  },
+  "soft98.ir": {
+   "pressure": 39,
+   "opportunity": 49,
+   "advertisers": 8,
+   "competitors": [
+    "انتخاب",
+    "فالنیک"
+   ],
+   "own_present": false
+  },
+  "akharinkhabar.ir": {
+   "pressure": 9,
+   "opportunity": 49,
+   "advertisers": 1,
+   "competitors": [],
+   "own_present": false
+  },
+  "technolife.com": {
+   "pressure": 56,
+   "opportunity": 48,
+   "advertisers": 6,
+   "competitors": [
+    "تکنوپی",
+    "تکنوگلد"
+   ],
+   "own_present": false
+  },
+  "beytoote.com": {
+   "pressure": 32,
+   "opportunity": 48,
+   "advertisers": 2,
+   "competitors": [
+    "فرنا"
+   ],
+   "own_present": false
+  },
+  "dailytec.ir": {
+   "pressure": 6,
+   "opportunity": 48,
+   "advertisers": 1,
+   "competitors": [],
+   "own_present": false
+  },
+  "vgdl.ir": {
+   "pressure": 40,
+   "opportunity": 47,
+   "advertisers": 8,
+   "competitors": [
+    "انتخاب",
+    "سیگنال"
+   ],
+   "own_present": false
+  },
+  "jamejamonline.ir": {
+   "pressure": 27,
+   "opportunity": 47,
+   "advertisers": 3,
+   "competitors": [
+    "آلن استور"
+   ],
+   "own_present": false
+  },
+  "isignal.ir": {
+   "pressure": 65,
+   "opportunity": 46,
+   "advertisers": 15,
+   "competitors": [
+    "اسنپ‌پی",
+    "اکوگلد",
+    "توچال گلد",
+    "ملی گلد"
+   ],
+   "own_present": false
+  },
+  "pedal.ir": {
+   "pressure": 31,
+   "opportunity": 46,
+   "advertisers": 6,
+   "competitors": [
+    "سپاهان باتری"
+   ],
+   "own_present": false
+  },
+  "zoomon.ir": {
+   "pressure": 14,
+   "opportunity": 46,
+   "advertisers": 5,
+   "competitors": [],
+   "own_present": false
+  },
+  "drsaina.com": {
+   "pressure": 15,
+   "opportunity": 46,
+   "advertisers": 1,
+   "competitors": [],
+   "own_present": false
+  },
+  "downloadha.com": {
+   "pressure": 14,
+   "opportunity": 46,
+   "advertisers": 1,
+   "competitors": [],
+   "own_present": false
+  },
+  "digiato.com": {
+   "pressure": 34,
+   "opportunity": 45,
+   "advertisers": 7,
+   "competitors": [
+    "تی سی اچ مارکت"
+   ],
+   "own_present": false
+  },
+  "vigiato.net": {
+   "pressure": 17,
+   "opportunity": 45,
+   "advertisers": 3,
+   "competitors": [],
+   "own_present": false
+  },
+  "hamshahrionline.ir": {
+   "pressure": 80,
+   "opportunity": 44,
+   "advertisers": 36,
+   "competitors": [
+    "آلن استور",
+    "آوانید",
+    "تپسل (دوربین مداربسته)",
+    "روژا",
+    "طلابرد",
+    "نیلپر هوم",
+    "همراه مکانیک",
+    "کارنامه",
+    "کمان لند"
+   ],
+   "own_present": true
+  },
+  "shahraranews.ir": {
+   "pressure": 35,
+   "opportunity": 44,
+   "advertisers": 11,
+   "competitors": [
+    "ویپاد"
+   ],
+   "own_present": false
+  },
+  "parsine.com": {
+   "pressure": 33,
+   "opportunity": 44,
+   "advertisers": 8,
+   "competitors": [
+    "ازکی‌وام"
+   ],
+   "own_present": false
+  },
+  "filmzi.com": {
+   "pressure": 32,
+   "opportunity": 44,
+   "advertisers": 8,
+   "competitors": [
+    "نت باکس"
+   ],
+   "own_present": false
+  },
+  "tebyan.net": {
+   "pressure": 38,
+   "opportunity": 44,
+   "advertisers": 6,
+   "competitors": [
+    "آلن استور"
+   ],
+   "own_present": false
+  },
+  "tarafdari.com": {
+   "pressure": 22,
+   "opportunity": 44,
+   "advertisers": 2,
+   "competitors": [],
+   "own_present": false
+  },
+  "techrato.com": {
+   "pressure": 31,
+   "opportunity": 44,
+   "advertisers": 1,
+   "competitors": [
+    "استیل البرز"
+   ],
+   "own_present": false
+  },
+  "alef.ir": {
+   "pressure": 67,
+   "opportunity": 43,
+   "advertisers": 30,
+   "competitors": [
+    "ازکی‌وام",
+    "بانک پاسارگاد",
+    "دیجی شهر",
+    "فرنا",
+    "ویپاد",
+    "یک لینک"
+   ],
+   "own_present": false
+  },
+  "gadgetnews.net": {
+   "pressure": 66,
+   "opportunity": 43,
+   "advertisers": 13,
+   "competitors": [
+    "اسنپ‌شاپ",
+    "تکنولایف",
+    "میلی"
+   ],
+   "own_present": false
+  },
+  "p30day.ir": {
+   "pressure": 68,
+   "opportunity": 43,
+   "advertisers": 12,
+   "competitors": [
+    "ایکس گیم استور",
+    "سی دی کی شیر",
+    "پی اس نکس",
+    "پی سی گیم شاپ",
+    "گیم پردایس"
+   ],
+   "own_present": false
+  },
+  "par30games.net": {
+   "pressure": 66,
+   "opportunity": 43,
+   "advertisers": 18,
+   "competitors": [
+    "اورلوم",
+    "ایکس گیم استور",
+    "وب گیفت"
+   ],
+   "own_present": false
+  },
+  "zoomg.ir": {
+   "pressure": 53,
+   "opportunity": 43,
+   "advertisers": 9,
+   "competitors": [
+    "ایکس ویژن",
+    "مایتندو"
+   ],
+   "own_present": false
+  },
+  "darooyab.ir": {
+   "pressure": 50,
+   "opportunity": 43,
+   "advertisers": 3,
+   "competitors": [
+    "تیرزکتو"
+   ],
+   "own_present": false
+  },
+  "setare.com": {
+   "pressure": 33,
+   "opportunity": 42,
+   "advertisers": 10,
+   "competitors": [],
+   "own_present": false
+  },
+  "downloadly.ir": {
+   "pressure": 29,
+   "opportunity": 41,
+   "advertisers": 2,
+   "competitors": [],
+   "own_present": false
+  },
+  "teh-dl.ir": {
+   "pressure": 36,
+   "opportunity": 39,
+   "advertisers": 5,
+   "competitors": [],
+   "own_present": false
+  },
+  "chishi.ir": {
+   "pressure": 50,
+   "opportunity": 39,
+   "advertisers": 15,
+   "competitors": [
+    "ازکی‌وام"
+   ],
+   "own_present": true
+  },
+  "nexload.ir": {
+   "pressure": 51,
+   "opportunity": 38,
+   "advertisers": 16,
+   "competitors": [
+    "پایتخت کتاب"
+   ],
+   "own_present": true
+  },
+  "ettelaat.com": {
+   "pressure": 67,
+   "opportunity": 38,
+   "advertisers": 12,
+   "competitors": [
+    "روژا",
+    "کمان لند"
+   ],
+   "own_present": false
+  },
+  "etemadonline.com": {
+   "pressure": 57,
+   "opportunity": 37,
+   "advertisers": 17,
+   "competitors": [
+    "ازکی‌وام"
+   ],
+   "own_present": false
+  },
+  "p30download.ir": {
+   "pressure": 43,
+   "opportunity": 36,
+   "advertisers": 1,
+   "competitors": [],
+   "own_present": false
+  },
+  "kojaro.com": {
+   "pressure": 44,
+   "opportunity": 35,
+   "advertisers": 8,
+   "competitors": [],
+   "own_present": false
+  }
+ },
+ "verticals": {
+  "tools": {
+   "risk": 78,
+   "own_sov": 0,
+   "weight": 9.3,
+   "leaders": [
+    "دلکو صنعت"
+   ]
+  },
+  "travel_services": {
+   "risk": 78,
+   "own_sov": 0,
+   "weight": 2.4,
+   "leaders": [
+    "فلای تودی"
+   ]
+  },
+  "fashion": {
+   "risk": 77,
+   "own_sov": 0,
+   "weight": 0.4,
+   "leaders": [
+    "کفش ملی"
+   ]
+  },
+  "home_appliances": {
+   "risk": 69,
+   "own_sov": 0,
+   "weight": 6.4,
+   "leaders": [
+    "ال‌جی",
+    "انتخاب",
+    "آی خونه",
+    "نیلپر هوم",
+    "ایکس ویژن"
+   ]
+  },
+  "books_stationery": {
+   "risk": 69,
+   "own_sov": 0,
+   "weight": 0.0,
+   "leaders": [
+    "پایتخت کتاب"
+   ]
+  },
+  "auto": {
+   "risk": 68,
+   "own_sov": 0,
+   "weight": 7.5,
+   "leaders": [
+    "همراه مکانیک",
+    "کارنامه",
+    "خودروشاپ",
+    "سپاهان باتری",
+    "ماشینا"
+   ]
+  },
+  "jewelry": {
+   "risk": 68,
+   "own_sov": 0,
+   "weight": 0.1,
+   "leaders": [
+    "طلابرد",
+    "گالری ماوی"
+   ]
+  },
+  "digital": {
+   "risk": 65,
+   "own_sov": 0,
+   "weight": 10.3,
+   "leaders": [
+    "ایکس گیم استور",
+    "کامتل",
+    "آلن استور",
+    "فرنا",
+    "لپ تاپ کارکرده"
+   ]
+  },
+  "fintech_bnpl": {
+   "risk": 64,
+   "own_sov": 0.079,
+   "weight": 24.5,
+   "leaders": [
+    "گروه فیروزه",
+    "اسنپ‌پی",
+    "کمان لند",
+    "تکنوپی",
+    "دیجی‌پی"
+   ]
+  },
+  "services": {
+   "risk": 63,
+   "own_sov": 0,
+   "weight": 0.3,
+   "leaders": [
+    "الوپیک"
+   ]
+  },
+  "beauty_health": {
+   "risk": 61,
+   "own_sov": 0,
+   "weight": 9.9,
+   "leaders": [
+    "یک لینک",
+    "تیرزکتو",
+    "روژا",
+    "برجیس",
+    "رویش سبز"
+   ]
+  },
+  "digital_gold": {
+   "risk": 59,
+   "own_sov": 0,
+   "weight": 21.2,
+   "leaders": [
+    "اکسیر",
+    "اکوگلد",
+    "تکنوگلد",
+    "توچال گلد",
+    "ملی گلد"
+   ]
+  },
+  "marketplace": {
+   "risk": 33,
+   "own_sov": 0.578,
+   "weight": 1.6,
+   "leaders": [
+    "دیجی‌کالا",
+    "اسنپ‌شاپ",
+    "۱۹ کالا",
+    "تخفیفان"
+   ]
+  },
+  "supermarket": {
+   "risk": 0,
+   "own_sov": 1.0,
+   "weight": 9.3,
+   "leaders": [
+    "دیجی‌کالا جت",
+    "دیجی‌کالا سوپرمارکت"
+   ]
+  }
+ },
+ "campaign_mix": {
+  "installment": 256,
+  "promo": 228,
+  "unknown": 177,
+  "lead_gen": 144,
+  "product": 101,
+  "native_content": 75,
+  "seasonal": 56,
+  "targeted": 44,
+  "gamified": 39,
+  "brand": 28,
+  "app_install": 24
+ },
+ "network_share": {
+  "direct": 1983,
+  "yektanet": 1253,
+  "mediaad_tapsell": 248,
+  "kaprila": 81,
+  "digiad": 42,
+  "unknown:ad.a-ads.com": 24,
+  "unknown:recaptcha.net": 24,
+  "unknown:acceptable.a-ads.com": 12,
+  "unknown:arenasports.ir": 12,
+  "unknown:app.nim.chat": 9,
+  "unknown:app.gapify.ai": 2
+ },
+ "format_share": {
+  "display": 1729,
+  "native": 1040,
+  "sticky_banner": 519,
+  "text": 166,
+  "video": 115,
+  "interstitial": 67,
+  "reportage": 54
+ },
+ "coverage_pct": 82,
+ "n_obs": 3690,
+ "sov_method": {
+  "site_weighting": "traffic",
+  "device_weight": {
+   "mobile": 0.8,
+   "desktop": 0.2
+  },
+  "identified_share": 0.869,
+  "ecommerce_share": 0.317
+ }
+}

@@ -2051,7 +2051,7 @@
   "confidence": 0.2,
   "source": "llm",
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "tries": 4,
   "last_try": "2026-12-18"
  },
@@ -2877,7 +2877,7 @@
   "confidence": 0.75,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-06"
+  "last_seen": "2026-12-26"
  },
  "booranjobs.com": {
   "name": "booranjobs.com",
@@ -3611,7 +3611,7 @@
   "confidence": 0.98,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  "t:fcb722ad21": {
   "name": "t:fcb722ad21",
@@ -7087,7 +7087,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-12"
+  "last_seen": "2026-12-26"
  },
  "t:6849f67001": {
   "name": "فرنا",
@@ -7257,7 +7257,7 @@
   "level": "vertical",
   "source": "name-match",
   "first_seen": "2026-10-23",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  "img:060e28124350fa": {
   "name": "سیف",
@@ -8065,7 +8065,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-26"
  },
  "img:8413ff5986e795": {
   "name": "بانک تجارت",
@@ -10699,7 +10699,7 @@
   "confidence": 0.98,
   "source": "llm",
   "first_seen": "2026-10-30",
-  "last_seen": "2026-12-21"
+  "last_seen": "2026-12-26"
  },
  "t:9d16cb8293": {
   "name": "کاریزما",
@@ -12619,7 +12619,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-11-02",
-  "last_seen": "2026-11-02"
+  "last_seen": "2026-12-26"
  },
  "img:b71aa333b02df6": {
   "name": "آگاه",
@@ -13029,7 +13029,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-11-02",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-26"
  },
  "t:961a0c3283": {
   "name": "درمان درد کمر",
@@ -13503,7 +13503,7 @@
   "level": "vertical",
   "source": "name-match",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-18"
+  "last_seen": "2026-12-26"
  },
  "img:18055d2882405e": {
   "name": "وال گلد",
@@ -16381,7 +16381,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  "hooshemasnoei.com": {
   "name": "هوش مصنوعی",
@@ -18277,7 +18277,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-26",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -18325,7 +18325,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-26",
   "tries": 2,
   "last_try": "2026-12-11"
  },
@@ -18705,7 +18705,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -18719,7 +18719,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -19357,7 +19357,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20719,7 +20719,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-26",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20759,7 +20759,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-26",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -24571,7 +24571,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "tries": 1,
   "last_try": "2026-12-15"
  },
@@ -25189,7 +25189,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "tries": 1,
   "last_try": "2026-12-16"
  },
@@ -25395,7 +25395,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "tries": 1,
   "last_try": "2026-12-17"
  },
@@ -25451,7 +25451,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-26",
   "tries": 1,
   "last_try": "2026-12-17"
  },
@@ -27041,7 +27041,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-26",
   "tries": 1,
   "last_try": "2026-12-22"
  },
@@ -27055,7 +27055,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-26",
   "tries": 1,
   "last_try": "2026-12-22"
  },
@@ -27111,7 +27111,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-26",
   "tries": 1,
   "last_try": "2026-12-22"
  },
@@ -27579,7 +27579,7 @@
   "confidence": 0.98,
   "source": "vision",
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "tries": 1,
   "last_try": "2026-12-24"
  },
@@ -27819,7 +27819,7 @@
   "confidence": 0.2,
   "source": "llm",
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "tries": 1,
   "last_try": "2026-12-25"
  },
@@ -27831,7 +27831,7 @@
   "confidence": 0.2,
   "source": "llm",
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "tries": 1,
   "last_try": "2026-12-25"
  },
@@ -28323,7 +28323,7 @@
   "confidence": 0.25,
   "source": "llm",
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "tries": 1,
   "last_try": "2026-12-25"
  },
@@ -28383,7 +28383,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "tries": 1,
   "last_try": "2026-12-25"
  },
@@ -28676,6 +28676,20 @@
   "level": "vertical",
   "message": "۱۵ درصد تخفیف محصولات مبلمان نیلپر هوم",
   "domain_guess": "nilper.com",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "tries": 1,
+  "last_try": "2026-12-26"
+ },
+ "img:79e72f799a0e50": {
+  "name": "آچاره",
+  "name_en": "Achareh",
+  "vertical": "services",
+  "level": "none",
+  "message": "خدمات نظافت و تمیزکاری آچاره",
+  "domain_guess": "achareh.ir",
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-26",
