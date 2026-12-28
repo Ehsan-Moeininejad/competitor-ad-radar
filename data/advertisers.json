@@ -429,7 +429,7 @@
   "vertical": "auto",
   "level": "vertical",
   "source": "config",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  "bama.ir": {
   "name": "باما",
@@ -2214,7 +2214,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-28"
  },
  "ecotrust.ir": {
   "name": "مشاور سرمایه گذاری ترنج (اکوترست)",
@@ -10700,7 +10700,7 @@
   "confidence": 0.98,
   "source": "llm",
   "first_seen": "2026-10-30",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  "t:9d16cb8293": {
   "name": "کاریزما",
@@ -10720,7 +10720,7 @@
   "confidence": 0.6,
   "source": "llm",
   "first_seen": "2026-10-30",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  "t:f77b8bf405": {
   "name": "خودرو۴۵",
@@ -13030,7 +13030,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-11-02",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  "t:961a0c3283": {
   "name": "درمان درد کمر",
@@ -16714,7 +16714,7 @@
   "confidence": 0.75,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  "t:34635da38a": {
   "name": "درمان ریزش مو",
@@ -18472,7 +18472,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "tries": 3,
   "last_try": "2026-12-14"
  },
@@ -18720,7 +18720,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -18832,7 +18832,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "tries": 2,
   "last_try": "2026-12-12"
  },
@@ -19076,7 +19076,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "tries": 1,
   "last_try": "2026-12-10"
  },
@@ -19232,7 +19232,7 @@
   "confidence": 0.2,
   "source": "llm",
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19",
+  "last_seen": "2026-12-28",
   "tries": 4,
   "last_try": "2026-12-19"
  },
@@ -19258,7 +19258,7 @@
   "confidence": 0.2,
   "source": "llm",
   "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "tries": 4,
   "last_try": "2026-12-27"
  },
@@ -19552,7 +19552,7 @@
   "confidence": 0.2,
   "source": "llm",
   "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "tries": 4,
   "last_try": "2026-12-27"
  },
@@ -19738,7 +19738,7 @@
   "confidence": 0.5,
   "source": "vision",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -21084,7 +21084,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-14",
+  "last_seen": "2026-12-28",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -21612,7 +21612,7 @@
   "confidence": 0.2,
   "source": "llm",
   "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "tries": 2,
   "last_try": "2026-12-27"
  },
@@ -23094,7 +23094,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-28",
   "tries": 1,
   "last_try": "2026-12-14"
  },
@@ -23434,7 +23434,7 @@
   "confidence": 0.2,
   "source": "llm",
   "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "tries": 2,
   "last_try": "2026-12-27"
  },
@@ -23830,7 +23830,7 @@
   "confidence": 0.85,
   "source": "vision",
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-28",
   "tries": 1,
   "last_try": "2026-12-14"
  },
@@ -24172,7 +24172,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-28",
   "tries": 1,
   "last_try": "2026-12-15"
  },
@@ -24550,7 +24550,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-28",
   "tries": 1,
   "last_try": "2026-12-15"
  },
@@ -24574,7 +24574,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-28",
   "tries": 1,
   "last_try": "2026-12-15"
  },
@@ -25192,7 +25192,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "tries": 1,
   "last_try": "2026-12-16"
  },
@@ -28030,7 +28030,7 @@
   "confidence": 0.85,
   "source": "vision",
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "tries": 1,
   "last_try": "2026-12-25"
  },
@@ -28258,7 +28258,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "tries": 1,
   "last_try": "2026-12-25"
  },
@@ -28386,7 +28386,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "tries": 1,
   "last_try": "2026-12-25"
  },
@@ -28925,6 +28925,56 @@
   "level": "vertical",
   "message": "امکان برنده شدن شمش ۱۰ گرمی طلا با ملی‌گلد",
   "domain_guess": "melligold.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
+  "tries": 1,
+  "last_try": "2026-12-28"
+ },
+ "cloudhamoon.com": {
+  "name": "انتخاب",
+  "vertical": "home_appliances",
+  "level": "vertical",
+  "source": "name-match",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28"
+ },
+ "img:42f56966b09c0d": {
+  "name": "نیلپر",
+  "name_en": "Nilper",
+  "vertical": "fashion",
+  "level": "vertical",
+  "message": "خرید هدایای سازمانی نیلپر برای قدردانی از کارکنان و مشتریان",
+  "domain_guess": "nilper.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
+  "tries": 1,
+  "last_try": "2026-12-28"
+ },
+ "trustfxpay.co": {
+  "name": "اف‌ایکس پی",
+  "name_en": "FXPay",
+  "vertical": "crypto_finance",
+  "level": "none",
+  "message": "۲۰ درصد بونوس یا هدیه تتر در اف‌ایکس پی",
+  "domain_guess": "fxpay.io",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
+  "tries": 1,
+  "last_try": "2026-12-28"
+ },
+ "23gane.com": {
+  "name": "۲۳گانه",
+  "name_en": "23Ganeh",
+  "vertical": "services",
+  "level": "none",
+  "message": "امکان طرح سؤال و دریافت پاسخ و مشاوره آنلاین",
+  "domain_guess": "23ganeh.com",
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-28",
