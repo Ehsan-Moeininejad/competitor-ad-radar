@@ -281,7 +281,7 @@
   "vertical": "digital_gold",
   "level": "vertical",
   "source": "config",
-  "last_seen": "2026-12-21"
+  "last_seen": "2026-12-28"
  },
  "zariran.com": {
   "name": "زرایران",
@@ -2030,7 +2030,7 @@
   "confidence": 0.2,
   "source": "llm",
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "tries": 4,
   "last_try": "2026-12-18"
  },
@@ -2052,7 +2052,7 @@
   "confidence": 0.2,
   "source": "llm",
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "tries": 4,
   "last_try": "2026-12-18"
  },
@@ -2094,7 +2094,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  "meschi.ir": {
   "name": "مس چی",
@@ -2444,7 +2444,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-28"
  },
  "t:f0ecb7f150": {
   "name": "درمان ریزش مو",
@@ -3542,7 +3542,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  "t:2408c7a9d8": {
   "name": "t:2408c7a9d8",
@@ -5570,7 +5570,7 @@
   "confidence": 0.6,
   "source": "llm",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  "t:6395a5ba65": {
   "name": "t:6395a5ba65",
@@ -5806,7 +5806,7 @@
   "confidence": 0.98,
   "source": "vision",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  "brand:میلی": {
   "name": "میلی",
@@ -7258,7 +7258,7 @@
   "level": "vertical",
   "source": "name-match",
   "first_seen": "2026-10-23",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  "img:060e28124350fa": {
   "name": "سیف",
@@ -7700,7 +7700,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-24",
-  "last_seen": "2026-11-02"
+  "last_seen": "2026-12-28"
  },
  "t:8bb142fc50": {
   "name": "آپارات اسپرت / عادل فردوسی پور",
@@ -13354,7 +13354,7 @@
   "confidence": 0.75,
   "source": "llm",
   "first_seen": "2026-11-03",
-  "last_seen": "2026-11-03"
+  "last_seen": "2026-12-28"
  },
  "t:3f3a742498": {
   "name": "فروشگاه تردمیل",
@@ -16522,7 +16522,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  "t:9fd77ec612": {
   "name": "بیت پین",
@@ -17842,7 +17842,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "tries": 2,
   "last_try": "2026-12-10"
  },
@@ -17854,7 +17854,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "tries": 1,
   "last_try": "2026-12-08"
  },
@@ -21134,7 +21134,7 @@
   "confidence": 0.9,
   "source": "vision",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-21",
+  "last_seen": "2026-12-28",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -24446,7 +24446,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "tries": 1,
   "last_try": "2026-12-15"
  },
@@ -24792,7 +24792,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "tries": 1,
   "last_try": "2026-12-16"
  },
@@ -24942,7 +24942,7 @@
   "confidence": 0.85,
   "source": "vision",
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "tries": 1,
   "last_try": "2026-12-16"
  },
@@ -26040,7 +26040,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-26",
+  "last_seen": "2026-12-28",
   "tries": 1,
   "last_try": "2026-12-19"
  },
@@ -26916,7 +26916,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-21",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "tries": 1,
   "last_try": "2026-12-21"
  },
@@ -26980,7 +26980,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-21",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "tries": 1,
   "last_try": "2026-12-21"
  },
@@ -27968,7 +27968,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "tries": 1,
   "last_try": "2026-12-25"
  },
@@ -28338,7 +28338,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "tries": 1,
   "last_try": "2026-12-25"
  },
@@ -28450,7 +28450,7 @@
   "confidence": 0.85,
   "source": "vision",
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-28",
   "tries": 1,
   "last_try": "2026-12-25"
  },
@@ -28875,5 +28875,61 @@
   "source": "name-match",
   "first_seen": "2026-12-28",
   "last_seen": "2026-12-28"
+ },
+ "as:exec-cd2a6cf4-79fe-4bc2-a4a9-d623d90410c--513a6707": {
+  "name": "کاوین",
+  "name_en": "Kavin",
+  "vertical": "beauty_health",
+  "level": "vertical",
+  "message": "درمان قطعی ریزش موی هورمونی و ارثی",
+  "domain_guess": "kavin.ir",
+  "confidence": 0.9,
+  "source": "vision",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
+  "tries": 1,
+  "last_try": "2026-12-28"
+ },
+ "as:Frame_383--35c76b0d": {
+  "name": "کیاوین",
+  "name_en": "Kiavin",
+  "vertical": "beauty_health",
+  "level": "vertical",
+  "message": "درمان قطعی ریزش موی هورمونی و ارثی",
+  "domain_guess": "kiavin.com",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
+  "tries": 1,
+  "last_try": "2026-12-28"
+ },
+ "aratile.com": {
+  "name": "آراتایل",
+  "name_en": "Aratile",
+  "vertical": "home_appliances",
+  "level": "none",
+  "message": "تخفیف تا ۳۰ درصدی کاشی و سرامیک در جشنواره یلدانه آراتایل",
+  "domain_guess": "aratile.com",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
+  "tries": 1,
+  "last_try": "2026-12-28"
+ },
+ "as:580ece5a-6d1a-4b3f-ba1f-3bc6afa31f02--ad4fbc04": {
+  "name": "ملی گلد",
+  "name_en": "Melli Gold",
+  "vertical": "digital_gold",
+  "level": "vertical",
+  "message": "امکان برنده شدن شمش ۱۰ گرمی طلا با ملی‌گلد",
+  "domain_guess": "melligold.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
+  "tries": 1,
+  "last_try": "2026-12-28"
  }
 }
