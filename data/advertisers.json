@@ -429,7 +429,7 @@
   "vertical": "auto",
   "level": "vertical",
   "source": "config",
-  "last_seen": "2026-12-28"
+  "last_seen": "2026-12-29"
  },
  "bama.ir": {
   "name": "باما",
@@ -920,7 +920,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-28"
+  "last_seen": "2026-12-29"
  },
  "azkiagent.com": {
   "name": "ازکی سلر (ازکی)",
@@ -1254,7 +1254,7 @@
   "level": "vertical",
   "source": "name-match",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-28"
+  "last_seen": "2026-12-29"
  },
  "hoosha.com": {
   "name": "هوشا",
@@ -3198,7 +3198,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-28"
+  "last_seen": "2026-12-29"
  },
  "t:6e5f7bad25": {
   "name": "خودرو۴۵",
@@ -7528,7 +7528,7 @@
   "confidence": 0.98,
   "source": "vision",
   "first_seen": "2026-10-24",
-  "last_seen": "2026-12-15"
+  "last_seen": "2026-12-29"
  },
  "t:96464c0d65": {
   "name": "تبدیل",
@@ -8286,7 +8286,7 @@
   "confidence": 0.99,
   "source": "llm",
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-28"
+  "last_seen": "2026-12-29"
  },
  "t:65c54d7dd6": {
   "name": "بیت پین",
@@ -8790,7 +8790,7 @@
   "level": "vertical",
   "source": "name-match",
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-29"
  },
  "t:797eeb0d2e": {
   "name": "t:797eeb0d2e",
@@ -9106,7 +9106,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-10-28",
-  "last_seen": "2026-12-28"
+  "last_seen": "2026-12-29"
  },
  "t:de532dfac5": {
   "name": "اسپری چندمنظوره پاک‌کننده",
@@ -11382,7 +11382,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-30",
-  "last_seen": "2026-11-17"
+  "last_seen": "2026-12-29"
  },
  "t:297060d6d3": {
   "name": "تمدن ایران",
@@ -13580,7 +13580,7 @@
   "confidence": 0.8,
   "source": "vision",
   "first_seen": "2026-11-06",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-29"
  },
  "t:ea9fa3f241": {
   "name": "اسنپ مارکت",
@@ -14068,7 +14068,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-11-08",
-  "last_seen": "2026-12-28"
+  "last_seen": "2026-12-29"
  },
  "t:13b59dd59e": {
   "name": "نامشخص",
@@ -16382,7 +16382,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-28"
+  "last_seen": "2026-12-29"
  },
  "hooshemasnoei.com": {
   "name": "هوش مصنوعی",
@@ -16714,7 +16714,7 @@
   "confidence": 0.75,
   "source": "llm",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-28"
+  "last_seen": "2026-12-29"
  },
  "t:34635da38a": {
   "name": "درمان ریزش مو",
@@ -17552,7 +17552,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-29",
   "tries": 1,
   "last_try": "2026-12-06"
  },
@@ -17830,7 +17830,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-29",
   "tries": 1,
   "last_try": "2026-12-08"
  },
@@ -17842,7 +17842,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-29",
   "tries": 2,
   "last_try": "2026-12-10"
  },
@@ -18552,7 +18552,7 @@
   "confidence": 0.98,
   "source": "vision",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-29",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -18882,7 +18882,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-27",
+  "last_seen": "2026-12-29",
   "tries": 1,
   "last_try": "2026-12-10"
  },
@@ -20504,7 +20504,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-29",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20816,15 +20816,15 @@
  },
  "t:37111bc29b": {
   "name": "نامشخص",
-  "name_en": "unknown",
+  "name_en": null,
   "vertical": "beauty_health",
   "level": "none",
   "confidence": 0.2,
   "source": "llm",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-28",
-  "tries": 2,
-  "last_try": "2026-12-27"
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "tries": 3,
+  "last_try": "2026-12-29"
  },
  "t:8b20fc39db": {
   "name": "خودرو ۴۵",
@@ -20934,7 +20934,7 @@
   "confidence": 0.9,
   "source": "vision",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-29",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -23428,15 +23428,15 @@
  },
  "as:image--b30688a6": {
   "name": "نامشخص",
-  "name_en": "unknown",
+  "name_en": null,
   "vertical": "beauty_health",
   "level": "none",
   "confidence": 0.2,
   "source": "llm",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-28",
-  "tries": 2,
-  "last_try": "2026-12-27"
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "tries": 3,
+  "last_try": "2026-12-29"
  },
  "as:bulk-ad--9e428bbd": {
   "name": "نامشخص",
@@ -23624,15 +23624,15 @@
  },
  "as:ChatGPT_Image_Aug_22_2026_11_01_07_AM--d90d1a59": {
   "name": "نامشخص",
-  "name_en": "unknown",
+  "name_en": null,
   "vertical": "beauty_health",
   "level": "none",
   "confidence": 0.2,
   "source": "llm",
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-28",
-  "tries": 3,
-  "last_try": "2026-12-27"
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "tries": 4,
+  "last_try": "2026-12-29"
  },
  "as:Frame_297--86b6ab3a": {
   "name": "پولینو",
@@ -23916,7 +23916,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-29",
   "tries": 1,
   "last_try": "2026-12-15"
  },
@@ -24160,7 +24160,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-29",
   "tries": 2,
   "last_try": "2026-12-20"
  },
@@ -25440,7 +25440,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-29",
   "tries": 1,
   "last_try": "2026-12-17"
  },
@@ -27902,13 +27902,13 @@
   "name": "نامشخص",
   "name_en": null,
   "vertical": "tools",
-  "level": "vertical",
+  "level": "none",
   "confidence": 0.2,
   "source": "llm",
-  "first_seen": "2026-12-25",
-  "last_seen": "2026-12-25",
-  "tries": 1,
-  "last_try": "2026-12-25"
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "tries": 2,
+  "last_try": "2026-12-29"
  },
  "t:49006a313f": {
   "name": "ترنج",
@@ -28030,7 +28030,7 @@
   "confidence": 0.85,
   "source": "vision",
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-29",
   "tries": 1,
   "last_try": "2026-12-25"
  },
@@ -28710,7 +28710,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-27",
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-29",
   "tries": 1,
   "last_try": "2026-12-27"
  },
@@ -28978,7 +28978,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-28",
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-29",
   "tries": 1,
   "last_try": "2026-12-28"
  },
@@ -29049,6 +29049,470 @@
   "level": "none",
   "confidence": 0.95,
   "source": "llm",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "tries": 1,
+  "last_try": "2026-12-29"
+ },
+ "t:641cff0941": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "beauty_health",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "tries": 1,
+  "last_try": "2026-12-29"
+ },
+ "t:5c5b82d5e7": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "beauty_health",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "tries": 1,
+  "last_try": "2026-12-29"
+ },
+ "t:b469a7c828": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "crypto_finance",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "tries": 1,
+  "last_try": "2026-12-29"
+ },
+ "as:YC-3--e2347491": {
+  "name": "یکتاکراد",
+  "name_en": "YektaCrowd",
+  "vertical": "crypto_finance",
+  "level": "none",
+  "message": "طرح‌های سرمایه‌گذاری یکتاکراد با ضمانت‌نامه بانکی اصل سرمایه",
+  "domain_guess": "yektacrowd.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "tries": 1,
+  "last_try": "2026-12-29"
+ },
+ "as:YC-2--2951a1a5": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "crypto_finance",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "tries": 1,
+  "last_try": "2026-12-29"
+ },
+ "t:bb26f5a970": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "tries": 1,
+  "last_try": "2026-12-29"
+ },
+ "t:ae82adc7c3": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "beauty_health",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "tries": 1,
+  "last_try": "2026-12-29"
+ },
+ "t:1817b28ff2": {
+  "name": "اینوی",
+  "name_en": "Invei",
+  "vertical": "crypto_finance",
+  "level": "none",
+  "confidence": 0.85,
+  "source": "llm",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "tries": 1,
+  "last_try": "2026-12-29"
+ },
+ "t:d3e8651ace": {
+  "name": "اینوی",
+  "name_en": "Invei",
+  "vertical": "crypto_finance",
+  "level": "none",
+  "confidence": 0.85,
+  "source": "llm",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "tries": 1,
+  "last_try": "2026-12-29"
+ },
+ "as:YC-1--070a153b": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "crypto_finance",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "tries": 1,
+  "last_try": "2026-12-29"
+ },
+ "as:627092ec-1604-4f90-a7ec-ae077cbffe8e--3767f040": {
+  "name": "انرژین",
+  "name_en": "Energin",
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.7,
+  "source": "llm",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "tries": 1,
+  "last_try": "2026-12-29"
+ },
+ "gbm.ir": {
+  "name": "ایران ریتیل شو",
+  "name_en": "Iran Retail Show",
+  "vertical": "media",
+  "level": "none",
+  "confidence": 0.8,
+  "source": "llm",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "tries": 1,
+  "last_try": "2026-12-29"
+ },
+ "t:d86e2361f1": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "beauty_health",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "tries": 1,
+  "last_try": "2026-12-29"
+ },
+ "as:Energin-Native-Window--32853976": {
+  "name": "انرژین",
+  "name_en": "Energin",
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.9,
+  "source": "llm",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "tries": 1,
+  "last_try": "2026-12-29"
+ },
+ "t:d867270a3d": {
+  "name": "انرژین",
+  "name_en": "Energin",
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.7,
+  "source": "llm",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "tries": 1,
+  "last_try": "2026-12-29"
+ },
+ "t:b8e8a3eec5": {
+  "name": "انرژین",
+  "name_en": "Energin",
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.6,
+  "source": "llm",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "tries": 1,
+  "last_try": "2026-12-29"
+ },
+ "as:1165b187-6d39-49d1-ae0b-f64f4c5e9a13--a703714c": {
+  "name": "انرژین",
+  "name_en": "Energin",
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.7,
+  "source": "llm",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "tries": 1,
+  "last_try": "2026-12-29"
+ },
+ "as:7adb50ae-03a4-4630-82c0-0dd0e497f10f--0f8d3675": {
+  "name": "انرژین",
+  "name_en": "Energin",
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.7,
+  "source": "llm",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "tries": 1,
+  "last_try": "2026-12-29"
+ },
+ "as:e9316449-4e96-4697-a38c-0312385f1b61--d6790239": {
+  "name": "انرژین",
+  "name_en": "Energin",
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.7,
+  "source": "llm",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "tries": 1,
+  "last_try": "2026-12-29"
+ },
+ "as:081e3439-d5cf-4b75-b77a-6166e28ace66--6f105280": {
+  "name": "انرژین",
+  "name_en": "Energin",
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.7,
+  "source": "llm",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "tries": 1,
+  "last_try": "2026-12-29"
+ },
+ "t:1285ad377b": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "travel_services",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "tries": 1,
+  "last_try": "2026-12-29"
+ },
+ "as:Energin-Gas-Reward-600x400--76c7c4cd": {
+  "name": "انرژین",
+  "name_en": "Energin",
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "tries": 1,
+  "last_try": "2026-12-29"
+ },
+ "as:63d642c0-228c-45f1-8627-1e23ec133942--4ca28e69": {
+  "name": "انرژین",
+  "name_en": "Energin",
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.7,
+  "source": "llm",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "tries": 1,
+  "last_try": "2026-12-29"
+ },
+ "t:8848b7b203": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "education",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "tries": 1,
+  "last_try": "2026-12-29"
+ },
+ "t:fea1aed631": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "education",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "tries": 1,
+  "last_try": "2026-12-29"
+ },
+ "t:00a0c1ffe6": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "education",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "tries": 1,
+  "last_try": "2026-12-29"
+ },
+ "gerami.com": {
+  "name": "گرمی",
+  "name_en": "Gerami",
+  "vertical": "digital_gold",
+  "level": "vertical",
+  "confidence": 0.9,
+  "source": "llm",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "tries": 1,
+  "last_try": "2026-12-29"
+ },
+ "t:fd936ab587": {
+  "name": "کلاسینو",
+  "name_en": "Classino",
+  "vertical": "education",
+  "level": "none",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "tries": 1,
+  "last_try": "2026-12-29"
+ },
+ "t:33fc5d888e": {
+  "name": "کلاسینو",
+  "name_en": "Classino",
+  "vertical": "education",
+  "level": "none",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "tries": 1,
+  "last_try": "2026-12-29"
+ },
+ "t:7c23a800ae": {
+  "name": "آبان‌تتر",
+  "name_en": "AbanTether",
+  "vertical": "crypto_finance",
+  "level": "none",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "tries": 1,
+  "last_try": "2026-12-29"
+ },
+ "t:5c063eb180": {
+  "name": "نامشخص",
+  "name_en": null,
+  "vertical": "auto",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "tries": 1,
+  "last_try": "2026-12-29"
+ },
+ "t:249a3ad0f4": {
+  "name": "آلپاری",
+  "name_en": "Alpari",
+  "vertical": "crypto_finance",
+  "level": "none",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "tries": 1,
+  "last_try": "2026-12-29"
+ },
+ "t:a98f3e8171": {
+  "name": "انرژین",
+  "name_en": "Energin",
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.7,
+  "source": "llm",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "tries": 1,
+  "last_try": "2026-12-29"
+ },
+ "gooshiplaza.com": {
+  "name": "گوشی پلازا",
+  "name_en": "Gooshi Plaza",
+  "vertical": "digital",
+  "level": "vertical",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "tries": 1,
+  "last_try": "2026-12-29"
+ },
+ "t:8c23c60935": {
+  "name": "شاتل موبایل",
+  "name_en": "Shatel Mobile",
+  "vertical": "telecom",
+  "level": "none",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "tries": 1,
+  "last_try": "2026-12-29"
+ },
+ "img:2ff35ac78e9810": {
+  "name": "همراه مکانیک",
+  "name_en": "Hamrah Mechanic",
+  "vertical": "auto",
+  "level": "vertical",
+  "message": "فروش خودرو بدون کمیسیون و به قیمت مناسب",
+  "domain_guess": "hamrah-mechanic.com",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "tries": 1,
+  "last_try": "2026-12-29"
+ },
+ "img:e1e6e3da316d8a": {
+  "name": "سامسونگ",
+  "name_en": "Samsung",
+  "vertical": "digital",
+  "level": "core",
+  "message": "دعوت به دنبال کردن پیج رسمی سامسونگ در اینستاگرام",
+  "domain_guess": "samsung.com",
+  "confidence": 0.98,
+  "source": "vision",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "tries": 1,
+  "last_try": "2026-12-29"
+ },
+ "img:0326320d460582": {
+  "name": "سامسونگ",
+  "name_en": "Samsung",
+  "vertical": "digital",
+  "level": "vertical",
+  "message": "دعوت به دنبال کردن پیج رسمی اینستاگرام سامسونگ",
+  "domain_guess": "samsung.com",
+  "confidence": 0.95,
+  "source": "vision",
   "first_seen": "2026-12-29",
   "last_seen": "2026-12-29",
   "tries": 1,
