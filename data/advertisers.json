@@ -2052,7 +2052,7 @@
   "confidence": 0.2,
   "source": "llm",
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-29",
   "tries": 4,
   "last_try": "2026-12-18"
  },
@@ -2084,7 +2084,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-28"
+  "last_seen": "2026-12-29"
  },
  "berjismed.com": {
   "name": "برجیس",
@@ -2214,7 +2214,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-28"
+  "last_seen": "2026-12-29"
  },
  "ecotrust.ir": {
   "name": "مشاور سرمایه گذاری ترنج (اکوترست)",
@@ -6172,7 +6172,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-21",
-  "last_seen": "2026-12-21"
+  "last_seen": "2026-12-29"
  },
  "t:33f7f717b4": {
   "name": "صندوق طلای زمرد",
@@ -16260,7 +16260,7 @@
   "confidence": 0.8,
   "source": "vision",
   "first_seen": "2026-11-17",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-29"
  },
  "t:7548f2c558": {
   "name": "محک",
@@ -16328,7 +16328,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-11-18",
-  "last_seen": "2026-12-28"
+  "last_seen": "2026-12-29"
  },
  "brand:اکالا": {
   "name": "اکالا",
@@ -16344,7 +16344,7 @@
   "level": "vertical",
   "source": "name-match",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-29"
  },
  "rootinet.com": {
   "name": "روتینت",
@@ -18486,7 +18486,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-29",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -27430,7 +27430,7 @@
   "confidence": 0.98,
   "source": "vision",
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-29",
   "tries": 1,
   "last_try": "2026-12-24"
  },
@@ -28402,7 +28402,7 @@
   "confidence": 0.85,
   "source": "vision",
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-29",
   "tries": 1,
   "last_try": "2026-12-25"
  },
@@ -28930,7 +28930,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-28",
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-29",
   "tries": 1,
   "last_try": "2026-12-28"
  },
@@ -30119,6 +30119,20 @@
   "level": "vertical",
   "confidence": 0.6,
   "source": "llm",
+  "first_seen": "2026-12-29",
+  "last_seen": "2026-12-29",
+  "tries": 1,
+  "last_try": "2026-12-29"
+ },
+ "as:400x600-%D8%AC%D8%B1%D8%A7%D8%AD%DB%8C--f5c77668": {
+  "name": "محک",
+  "name_en": "Mahak",
+  "vertical": "other",
+  "level": "none",
+  "message": "درخواست حمایت مالی برای تامین هزینه‌های جراحی و درمان کودکان محک",
+  "domain_guess": "mahak-charity.org",
+  "confidence": 0.98,
+  "source": "vision",
   "first_seen": "2026-12-29",
   "last_seen": "2026-12-29",
   "tries": 1,
