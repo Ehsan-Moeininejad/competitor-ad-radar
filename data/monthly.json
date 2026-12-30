@@ -1,7 +1,7 @@
 {
- "days": 24,
+ "days": 25,
  "from": "2026-12-06",
- "to": "2026-12-29",
+ "to": "2026-12-30",
  "dates": [
   "2026-12-06",
   "2026-12-07",
@@ -26,11 +26,12 @@
   "2026-12-26",
   "2026-12-27",
   "2026-12-28",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30"
  ],
  "competitors": {
   "دیجی‌کالا جت": {
-   "avg_sov": 0.1286,
+   "avg_sov": 0.1266,
    "series": [
     [
      "2026-12-06",
@@ -127,14 +128,18 @@
     [
      "2026-12-29",
      0.1423
+    ],
+    [
+     "2026-12-30",
+     0.0791
     ]
    ],
    "avg_threat": 0,
-   "active_days": 24,
+   "active_days": 25,
    "sites": 29,
    "level": "own",
    "vertical": "supermarket",
-   "trend": 0.0331
+   "trend": 0.0217
   },
   "اکسیر": {
    "avg_sov": 0.0858,
@@ -234,17 +239,21 @@
     [
      "2026-12-29",
      0.0863
+    ],
+    [
+     "2026-12-30",
+     0.0848
     ]
    ],
    "avg_threat": 26,
-   "active_days": 24,
+   "active_days": 25,
    "sites": 2,
    "level": "vertical",
    "vertical": "digital_gold",
-   "trend": 0.003
+   "trend": 0.0033
   },
   "اکوگلد": {
-   "avg_sov": 0.0653,
+   "avg_sov": 0.0652,
    "series": [
     [
      "2026-12-06",
@@ -341,17 +350,21 @@
     [
      "2026-12-29",
      0.0645
+    ],
+    [
+     "2026-12-30",
+     0.0629
     ]
    ],
    "avg_threat": 19,
-   "active_days": 24,
+   "active_days": 25,
    "sites": 16,
    "level": "vertical",
    "vertical": "digital_gold",
-   "trend": -0.0001
+   "trend": 0.0001
   },
   "تکنوپی": {
-   "avg_sov": 0.0532,
+   "avg_sov": 0.0546,
    "series": [
     [
      "2026-12-06",
@@ -448,17 +461,21 @@
     [
      "2026-12-29",
      0.0898
+    ],
+    [
+     "2026-12-30",
+     0.0882
     ]
    ],
-   "avg_threat": 30,
-   "active_days": 24,
+   "avg_threat": 31,
+   "active_days": 25,
    "sites": 2,
    "level": "vertical",
    "vertical": "fintech_bnpl",
-   "trend": -0.0494
+   "trend": -0.04
   },
   "وال‌گلد": {
-   "avg_sov": 0.068,
+   "avg_sov": 0.0644,
    "series": [
     [
      "2026-12-06",
@@ -527,14 +544,18 @@
     [
      "2026-12-29",
      0.0008
+    ],
+    [
+     "2026-12-30",
+     0.0017
     ]
    ],
-   "avg_threat": 39,
-   "active_days": 17,
+   "avg_threat": 38,
+   "active_days": 18,
    "sites": 31,
    "level": "vertical",
    "vertical": "digital_gold",
-   "trend": 0.004
+   "trend": -0.012
   },
   "گروه فیروزه": {
    "avg_sov": 0.053,
@@ -616,7 +637,7 @@
    "trend": 0.018
   },
   "دیجی‌کالا": {
-   "avg_sov": 0.0314,
+   "avg_sov": 0.0304,
    "series": [
     [
      "2026-12-06",
@@ -713,17 +734,21 @@
     [
      "2026-12-29",
      0.0086
+    ],
+    [
+     "2026-12-30",
+     0.008
     ]
    ],
    "avg_threat": 0,
-   "active_days": 24,
+   "active_days": 25,
    "sites": 40,
    "level": "own",
    "vertical": "marketplace",
-   "trend": -0.0075
+   "trend": -0.0138
   },
   "یک لینک": {
-   "avg_sov": 0.0325,
+   "avg_sov": 0.0312,
    "series": [
     [
      "2026-12-06",
@@ -808,96 +833,21 @@
     [
      "2026-12-29",
      0.0547
+    ],
+    [
+     "2026-12-30",
+     0.003
     ]
    ],
-   "avg_threat": 31,
-   "active_days": 21,
+   "avg_threat": 30,
+   "active_days": 22,
    "sites": 14,
    "level": "vertical",
    "vertical": "beauty_health",
-   "trend": 0.025
-  },
-  "چرم منط": {
-   "avg_sov": 0.0366,
-   "series": [
-    [
-     "2026-12-06",
-     0.0321
-    ],
-    [
-     "2026-12-07",
-     0.0394
-    ],
-    [
-     "2026-12-08",
-     0.0434
-    ],
-    [
-     "2026-12-09",
-     0.0326
-    ],
-    [
-     "2026-12-10",
-     0.0026
-    ],
-    [
-     "2026-12-11",
-     0.0347
-    ],
-    [
-     "2026-12-12",
-     0.0435
-    ],
-    [
-     "2026-12-13",
-     0.0296
-    ],
-    [
-     "2026-12-14",
-     0.0358
-    ],
-    [
-     "2026-12-15",
-     0.0403
-    ],
-    [
-     "2026-12-16",
-     0.0382
-    ],
-    [
-     "2026-12-17",
-     0.0381
-    ],
-    [
-     "2026-12-18",
-     0.028
-    ],
-    [
-     "2026-12-19",
-     0.0321
-    ],
-    [
-     "2026-12-20",
-     0.0267
-    ],
-    [
-     "2026-12-21",
-     0.0998
-    ],
-    [
-     "2026-12-22",
-     0.0247
-    ]
-   ],
-   "avg_threat": 44,
-   "active_days": 17,
-   "sites": 6,
-   "level": "vertical",
-   "vertical": "fashion",
-   "trend": 0.0085
+   "trend": 0.0187
   },
   "اسنپ‌پی": {
-   "avg_sov": 0.0253,
+   "avg_sov": 0.0249,
    "series": [
     [
      "2026-12-06",
@@ -994,14 +944,97 @@
     [
      "2026-12-29",
      0.013
+    ],
+    [
+     "2026-12-30",
+     0.0158
     ]
    ],
-   "avg_threat": 25,
-   "active_days": 24,
-   "sites": 25,
+   "avg_threat": 24,
+   "active_days": 25,
+   "sites": 26,
    "level": "vertical",
    "vertical": "fintech_bnpl",
-   "trend": 0.0043
+   "trend": 0.0057
+  },
+  "چرم منط": {
+   "avg_sov": 0.0366,
+   "series": [
+    [
+     "2026-12-06",
+     0.0321
+    ],
+    [
+     "2026-12-07",
+     0.0394
+    ],
+    [
+     "2026-12-08",
+     0.0434
+    ],
+    [
+     "2026-12-09",
+     0.0326
+    ],
+    [
+     "2026-12-10",
+     0.0026
+    ],
+    [
+     "2026-12-11",
+     0.0347
+    ],
+    [
+     "2026-12-12",
+     0.0435
+    ],
+    [
+     "2026-12-13",
+     0.0296
+    ],
+    [
+     "2026-12-14",
+     0.0358
+    ],
+    [
+     "2026-12-15",
+     0.0403
+    ],
+    [
+     "2026-12-16",
+     0.0382
+    ],
+    [
+     "2026-12-17",
+     0.0381
+    ],
+    [
+     "2026-12-18",
+     0.028
+    ],
+    [
+     "2026-12-19",
+     0.0321
+    ],
+    [
+     "2026-12-20",
+     0.0267
+    ],
+    [
+     "2026-12-21",
+     0.0998
+    ],
+    [
+     "2026-12-22",
+     0.0247
+    ]
+   ],
+   "avg_threat": 44,
+   "active_days": 17,
+   "sites": 6,
+   "level": "vertical",
+   "vertical": "fashion",
+   "trend": 0.0085
   },
   "تیرزکتو": {
    "avg_sov": 0.0246,
@@ -1101,17 +1134,21 @@
     [
      "2026-12-29",
      0.0242
+    ],
+    [
+     "2026-12-30",
+     0.0238
     ]
    ],
    "avg_threat": 31,
-   "active_days": 24,
+   "active_days": 25,
    "sites": 1,
    "level": "vertical",
    "vertical": "beauty_health",
-   "trend": 0.0005
+   "trend": 0.0006
   },
   "برجیس": {
-   "avg_sov": 0.0268,
+   "avg_sov": 0.0267,
    "series": [
     [
      "2026-12-06",
@@ -1200,17 +1237,88 @@
     [
      "2026-12-29",
      0.0477
+    ],
+    [
+     "2026-12-30",
+     0.0253
     ]
    ],
-   "avg_threat": 31,
-   "active_days": 22,
+   "avg_threat": 30,
+   "active_days": 23,
    "sites": 1,
    "level": "vertical",
    "vertical": "beauty_health",
-   "trend": 0.012
+   "trend": 0.0106
+  },
+  "همراه مکانیک": {
+   "avg_sov": 0.0402,
+   "series": [
+    [
+     "2026-12-06",
+     0.0012
+    ],
+    [
+     "2026-12-07",
+     0.0011
+    ],
+    [
+     "2026-12-08",
+     0.002
+    ],
+    [
+     "2026-12-09",
+     0.0011
+    ],
+    [
+     "2026-12-21",
+     0.0
+    ],
+    [
+     "2026-12-22",
+     0.0262
+    ],
+    [
+     "2026-12-23",
+     0.0588
+    ],
+    [
+     "2026-12-24",
+     0.0616
+    ],
+    [
+     "2026-12-25",
+     0.073
+    ],
+    [
+     "2026-12-26",
+     0.0658
+    ],
+    [
+     "2026-12-27",
+     0.08
+    ],
+    [
+     "2026-12-28",
+     0.0724
+    ],
+    [
+     "2026-12-29",
+     0.06
+    ],
+    [
+     "2026-12-30",
+     0.0591
+    ]
+   ],
+   "avg_threat": 44,
+   "active_days": 14,
+   "sites": 16,
+   "level": "vertical",
+   "vertical": "auto",
+   "trend": 0.0545
   },
   "ازکی‌وام": {
-   "avg_sov": 0.0229,
+   "avg_sov": 0.0224,
    "series": [
     [
      "2026-12-06",
@@ -1303,80 +1411,21 @@
     [
      "2026-12-29",
      0.0117
+    ],
+    [
+     "2026-12-30",
+     0.0127
     ]
    ],
-   "avg_threat": 25,
-   "active_days": 23,
+   "avg_threat": 24,
+   "active_days": 24,
    "sites": 22,
    "level": "vertical",
    "vertical": "fintech_bnpl",
-   "trend": -0.0311
-  },
-  "همراه مکانیک": {
-   "avg_sov": 0.0387,
-   "series": [
-    [
-     "2026-12-06",
-     0.0012
-    ],
-    [
-     "2026-12-07",
-     0.0011
-    ],
-    [
-     "2026-12-08",
-     0.002
-    ],
-    [
-     "2026-12-09",
-     0.0011
-    ],
-    [
-     "2026-12-21",
-     0.0
-    ],
-    [
-     "2026-12-22",
-     0.0262
-    ],
-    [
-     "2026-12-23",
-     0.0588
-    ],
-    [
-     "2026-12-24",
-     0.0616
-    ],
-    [
-     "2026-12-25",
-     0.073
-    ],
-    [
-     "2026-12-26",
-     0.0658
-    ],
-    [
-     "2026-12-27",
-     0.08
-    ],
-    [
-     "2026-12-28",
-     0.0724
-    ],
-    [
-     "2026-12-29",
-     0.06
-    ]
-   ],
-   "avg_threat": 45,
-   "active_days": 13,
-   "sites": 16,
-   "level": "vertical",
-   "vertical": "auto",
-   "trend": 0.0545
+   "trend": -0.0345
   },
   "تکنوگلد": {
-   "avg_sov": 0.0206,
+   "avg_sov": 0.0208,
    "series": [
     [
      "2026-12-06",
@@ -1473,17 +1522,104 @@
     [
      "2026-12-29",
      0.0266
+    ],
+    [
+     "2026-12-30",
+     0.0261
     ]
    ],
    "avg_threat": 16,
-   "active_days": 24,
+   "active_days": 25,
    "sites": 1,
    "level": "vertical",
    "vertical": "digital_gold",
-   "trend": 0.0104
+   "trend": 0.0109
+  },
+  "دلکو صنعت": {
+   "avg_sov": 0.024,
+   "series": [
+    [
+     "2026-12-06",
+     0.0119
+    ],
+    [
+     "2026-12-07",
+     0.0012
+    ],
+    [
+     "2026-12-08",
+     0.0195
+    ],
+    [
+     "2026-12-09",
+     0.0077
+    ],
+    [
+     "2026-12-10",
+     0.0
+    ],
+    [
+     "2026-12-12",
+     0.003
+    ],
+    [
+     "2026-12-13",
+     0.0319
+    ],
+    [
+     "2026-12-14",
+     0.0121
+    ],
+    [
+     "2026-12-15",
+     0.0365
+    ],
+    [
+     "2026-12-17",
+     0.007
+    ],
+    [
+     "2026-12-19",
+     0.0089
+    ],
+    [
+     "2026-12-20",
+     0.0014
+    ],
+    [
+     "2026-12-22",
+     0.0721
+    ],
+    [
+     "2026-12-23",
+     0.0054
+    ],
+    [
+     "2026-12-24",
+     0.0135
+    ],
+    [
+     "2026-12-26",
+     0.0903
+    ],
+    [
+     "2026-12-29",
+     0.0063
+    ],
+    [
+     "2026-12-30",
+     0.1034
+    ]
+   ],
+   "avg_threat": 45,
+   "active_days": 18,
+   "sites": 8,
+   "level": "vertical",
+   "vertical": "tools",
+   "trend": 0.031
   },
   "ال‌جی": {
-   "avg_sov": 0.0167,
+   "avg_sov": 0.0165,
    "series": [
     [
      "2026-12-06",
@@ -1580,14 +1716,18 @@
     [
      "2026-12-29",
      0.0225
+    ],
+    [
+     "2026-12-30",
+     0.0121
     ]
    ],
    "avg_threat": 31,
-   "active_days": 24,
+   "active_days": 25,
    "sites": 1,
    "level": "vertical",
    "vertical": "home_appliances",
-   "trend": -0.0043
+   "trend": -0.0047
   },
   "ایکس گیم استور": {
    "avg_sov": 0.0157,
@@ -1687,17 +1827,21 @@
     [
      "2026-12-29",
      0.0164
+    ],
+    [
+     "2026-12-30",
+     0.0159
     ]
    ],
    "avg_threat": 21,
-   "active_days": 24,
+   "active_days": 25,
    "sites": 3,
    "level": "vertical",
    "vertical": "digital",
    "trend": 0.0029
   },
   "کامتل": {
-   "avg_sov": 0.0148,
+   "avg_sov": 0.0149,
    "series": [
     [
      "2026-12-06",
@@ -1794,10 +1938,14 @@
     [
      "2026-12-29",
      0.0153
+    ],
+    [
+     "2026-12-30",
+     0.0169
     ]
    ],
-   "avg_threat": 17,
-   "active_days": 24,
+   "avg_threat": 16,
+   "active_days": 25,
    "sites": 1,
    "level": "vertical",
    "vertical": "digital",
@@ -1865,110 +2013,31 @@
    "level": "vertical",
    "vertical": "fintech_bnpl",
    "trend": 0.0117
-  },
-  "دلکو صنعت": {
-   "avg_sov": 0.0193,
-   "series": [
-    [
-     "2026-12-06",
-     0.0119
-    ],
-    [
-     "2026-12-07",
-     0.0012
-    ],
-    [
-     "2026-12-08",
-     0.0195
-    ],
-    [
-     "2026-12-09",
-     0.0077
-    ],
-    [
-     "2026-12-10",
-     0.0
-    ],
-    [
-     "2026-12-12",
-     0.003
-    ],
-    [
-     "2026-12-13",
-     0.0319
-    ],
-    [
-     "2026-12-14",
-     0.0121
-    ],
-    [
-     "2026-12-15",
-     0.0365
-    ],
-    [
-     "2026-12-17",
-     0.007
-    ],
-    [
-     "2026-12-19",
-     0.0089
-    ],
-    [
-     "2026-12-20",
-     0.0014
-    ],
-    [
-     "2026-12-22",
-     0.0721
-    ],
-    [
-     "2026-12-23",
-     0.0054
-    ],
-    [
-     "2026-12-24",
-     0.0135
-    ],
-    [
-     "2026-12-26",
-     0.0903
-    ],
-    [
-     "2026-12-29",
-     0.0063
-    ]
-   ],
-   "avg_threat": 44,
-   "active_days": 17,
-   "sites": 8,
-   "level": "vertical",
-   "vertical": "tools",
-   "trend": 0.0175
   }
  },
  "sites": {
   "asriran.com": {
-   "avg_pressure": 20,
+   "avg_pressure": 19,
    "avg_opportunity": 61,
-   "days": 22,
+   "days": 23,
    "pressure_std": 6
   },
   "digikala.com": {
    "avg_pressure": 15,
    "avg_opportunity": 80,
-   "days": 24,
-   "pressure_std": 3
+   "days": 25,
+   "pressure_std": 2
   },
   "ninisite.com": {
    "avg_pressure": 48,
    "avg_opportunity": 81,
-   "days": 23,
+   "days": 24,
    "pressure_std": 5
   },
   "tgju.org": {
    "avg_pressure": 60,
    "avg_opportunity": 79,
-   "days": 24,
+   "days": 25,
    "pressure_std": 4
   },
   "mehrnews.com": {
@@ -1980,25 +2049,25 @@
   "delgarm.com": {
    "avg_pressure": 41,
    "avg_opportunity": 64,
-   "days": 24,
+   "days": 25,
    "pressure_std": 6
   },
   "namnak.com": {
    "avg_pressure": 35,
    "avg_opportunity": 63,
-   "days": 24,
+   "days": 25,
    "pressure_std": 4
   },
   "iranjib.ir": {
    "avg_pressure": 31,
    "avg_opportunity": 64,
-   "days": 24,
+   "days": 25,
    "pressure_std": 5
   },
   "tala.ir": {
    "avg_pressure": 52,
    "avg_opportunity": 61,
-   "days": 24,
+   "days": 25,
    "pressure_std": 4
   },
   "delsamusic.com": {
@@ -2014,10 +2083,10 @@
    "pressure_std": 12
   },
   "footballi.net": {
-   "avg_pressure": 14,
+   "avg_pressure": 15,
    "avg_opportunity": 57,
-   "days": 24,
-   "pressure_std": 8
+   "days": 25,
+   "pressure_std": 9
   },
   "musics-fa.com": {
    "avg_pressure": 12,
@@ -2028,19 +2097,19 @@
   "zoomit.ir": {
    "avg_pressure": 71,
    "avg_opportunity": 57,
-   "days": 24,
+   "days": 25,
    "pressure_std": 3
   },
   "arzdigital.com": {
    "avg_pressure": 19,
    "avg_opportunity": 59,
-   "days": 24,
+   "days": 25,
    "pressure_std": 1
   },
   "entekhab.ir": {
-   "avg_pressure": 70,
+   "avg_pressure": 71,
    "avg_opportunity": 57,
-   "days": 22,
+   "days": 23,
    "pressure_std": 6
   },
   "fardayetaze.ir": {
@@ -2052,7 +2121,7 @@
   "shahrekhabar.com": {
    "avg_pressure": 25,
    "avg_opportunity": 57,
-   "days": 24,
+   "days": 25,
    "pressure_std": 2
   },
   "sheyda.tv": {
@@ -2064,31 +2133,31 @@
   "khabaronline.ir": {
    "avg_pressure": 82,
    "avg_opportunity": 55,
-   "days": 24,
+   "days": 25,
    "pressure_std": 3
   },
   "setare.com": {
-   "avg_pressure": 30,
+   "avg_pressure": 31,
    "avg_opportunity": 51,
-   "days": 24,
-   "pressure_std": 7
+   "days": 25,
+   "pressure_std": 8
   },
   "modireweb.com": {
    "avg_pressure": 14,
    "avg_opportunity": 61,
-   "days": 24,
+   "days": 25,
    "pressure_std": 1
   },
   "filimo.com": {
    "avg_pressure": 9,
    "avg_opportunity": 58,
-   "days": 24,
+   "days": 25,
    "pressure_std": 1
   },
   "bitfa.io": {
    "avg_pressure": 14,
    "avg_opportunity": 61,
-   "days": 24,
+   "days": 25,
    "pressure_std": 0
   },
   "donya-e-eqtesad.com": {
@@ -2100,14 +2169,14 @@
   "tejaratnews.com": {
    "avg_pressure": 37,
    "avg_opportunity": 52,
-   "days": 24,
+   "days": 25,
    "pressure_std": 6
   },
   "tarafdari.com": {
    "avg_pressure": 28,
    "avg_opportunity": 49,
-   "days": 24,
-   "pressure_std": 7
+   "days": 25,
+   "pressure_std": 6
   },
   "ecoiran.com": {
    "avg_pressure": 15,
@@ -2130,7 +2199,7 @@
   "gamefa.com": {
    "avg_pressure": 59,
    "avg_opportunity": 51,
-   "days": 24,
+   "days": 25,
    "pressure_std": 2
   },
   "iranpokht.ir": {
@@ -2142,7 +2211,7 @@
   "shahraranews.ir": {
    "avg_pressure": 34,
    "avg_opportunity": 48,
-   "days": 23,
+   "days": 24,
    "pressure_std": 5
   },
   "jobvision.ir": {
@@ -2154,7 +2223,7 @@
   "yjc.ir": {
    "avg_pressure": 15,
    "avg_opportunity": 54,
-   "days": 21,
+   "days": 22,
    "pressure_std": 5
   },
   "jamaran.news": {
@@ -2172,31 +2241,31 @@
   "teh-dl.ir": {
    "avg_pressure": 36,
    "avg_opportunity": 48,
-   "days": 24,
+   "days": 25,
    "pressure_std": 2
   },
   "vgdl.ir": {
    "avg_pressure": 39,
    "avg_opportunity": 45,
-   "days": 24,
+   "days": 25,
    "pressure_std": 1
   },
   "beytoote.com": {
    "avg_pressure": 37,
    "avg_opportunity": 49,
-   "days": 24,
+   "days": 25,
    "pressure_std": 7
   },
   "ilna.ir": {
    "avg_pressure": 51,
    "avg_opportunity": 48,
-   "days": 24,
+   "days": 25,
    "pressure_std": 4
   },
   "khabarvarzeshi.com": {
-   "avg_pressure": 46,
+   "avg_pressure": 47,
    "avg_opportunity": 49,
-   "days": 24,
+   "days": 25,
    "pressure_std": 6
   },
   "alanchand.com": {
@@ -2208,19 +2277,19 @@
   "soft98.ir": {
    "avg_pressure": 36,
    "avg_opportunity": 48,
-   "days": 24,
+   "days": 25,
    "pressure_std": 2
   },
   "pedal.ir": {
    "avg_pressure": 30,
    "avg_opportunity": 47,
-   "days": 24,
+   "days": 25,
    "pressure_std": 3
   },
   "daneshchi.ir": {
    "avg_pressure": 24,
    "avg_opportunity": 48,
-   "days": 24,
+   "days": 25,
    "pressure_std": 5
   },
   "imna.ir": {
@@ -2238,37 +2307,37 @@
   "digiato.com": {
    "avg_pressure": 21,
    "avg_opportunity": 48,
-   "days": 23,
-   "pressure_std": 12
+   "days": 24,
+   "pressure_std": 11
   },
   "technolife.com": {
    "avg_pressure": 61,
    "avg_opportunity": 49,
-   "days": 24,
-   "pressure_std": 8
+   "days": 25,
+   "pressure_std": 7
   },
   "hamshahrionline.ir": {
    "avg_pressure": 79,
    "avg_opportunity": 45,
-   "days": 23,
+   "days": 24,
    "pressure_std": 4
   },
   "khabarfoori.com": {
    "avg_pressure": 47,
    "avg_opportunity": 50,
-   "days": 24,
+   "days": 25,
    "pressure_std": 5
   },
   "chishi.ir": {
-   "avg_pressure": 42,
+   "avg_pressure": 41,
    "avg_opportunity": 46,
-   "days": 24,
+   "days": 25,
    "pressure_std": 6
   },
   "akharinkhabar.ir": {
    "avg_pressure": 8,
    "avg_opportunity": 50,
-   "days": 24,
+   "days": 25,
    "pressure_std": 2
   },
   "roozaneh.net": {
@@ -2280,13 +2349,13 @@
   "bahalmag.ir": {
    "avg_pressure": 64,
    "avg_opportunity": 49,
-   "days": 24,
+   "days": 25,
    "pressure_std": 6
   },
   "zoomon.ir": {
-   "avg_pressure": 26,
+   "avg_pressure": 27,
    "avg_opportunity": 48,
-   "days": 24,
+   "days": 25,
    "pressure_std": 5
   },
   "footini.ir": {
@@ -2297,39 +2366,39 @@
   },
   "parsine.com": {
    "avg_pressure": 35,
-   "avg_opportunity": 47,
-   "days": 24,
+   "avg_opportunity": 46,
+   "days": 25,
    "pressure_std": 4
   },
   "etemadonline.com": {
    "avg_pressure": 58,
    "avg_opportunity": 45,
-   "days": 24,
+   "days": 25,
    "pressure_std": 4
   },
   "ensafnews.com": {
-   "avg_pressure": 31,
-   "avg_opportunity": 48,
-   "days": 24,
-   "pressure_std": 15
+   "avg_pressure": 32,
+   "avg_opportunity": 49,
+   "days": 25,
+   "pressure_std": 14
   },
   "darooyab.ir": {
    "avg_pressure": 49,
    "avg_opportunity": 45,
-   "days": 24,
+   "days": 25,
    "pressure_std": 2
   },
   "zoomg.ir": {
    "avg_pressure": 56,
    "avg_opportunity": 47,
-   "days": 24,
-   "pressure_std": 5
+   "days": 25,
+   "pressure_std": 4
   },
   "mobile.ir": {
    "avg_pressure": 36,
    "avg_opportunity": 49,
-   "days": 24,
-   "pressure_std": 3
+   "days": 25,
+   "pressure_std": 4
   },
   "didbaniran.ir": {
    "avg_pressure": 23,
@@ -2340,55 +2409,55 @@
   "isignal.ir": {
    "avg_pressure": 63,
    "avg_opportunity": 47,
-   "days": 24,
+   "days": 25,
    "pressure_std": 4
   },
   "gadgetnews.net": {
    "avg_pressure": 63,
    "avg_opportunity": 45,
-   "days": 24,
+   "days": 25,
    "pressure_std": 3
   },
   "aftabnews.ir": {
    "avg_pressure": 40,
    "avg_opportunity": 47,
-   "days": 24,
+   "days": 25,
    "pressure_std": 7
   },
   "techrato.com": {
-   "avg_pressure": 27,
+   "avg_pressure": 29,
    "avg_opportunity": 45,
-   "days": 24,
-   "pressure_std": 12
+   "days": 25,
+   "pressure_std": 14
   },
   "dailytec.ir": {
    "avg_pressure": 6,
    "avg_opportunity": 48,
-   "days": 24,
+   "days": 25,
    "pressure_std": 0
   },
   "p30day.ir": {
    "avg_pressure": 66,
    "avg_opportunity": 44,
-   "days": 24,
+   "days": 25,
    "pressure_std": 4
   },
   "nexload.ir": {
    "avg_pressure": 56,
    "avg_opportunity": 43,
-   "days": 23,
+   "days": 24,
    "pressure_std": 7
   },
   "downloadha.com": {
    "avg_pressure": 15,
    "avg_opportunity": 47,
-   "days": 24,
+   "days": 25,
    "pressure_std": 3
   },
   "jamejamonline.ir": {
    "avg_pressure": 33,
    "avg_opportunity": 45,
-   "days": 22,
+   "days": 23,
    "pressure_std": 5
   },
   "mojnews.com": {
@@ -2399,8 +2468,8 @@
   },
   "filmzi.com": {
    "avg_pressure": 37,
-   "avg_opportunity": 45,
-   "days": 24,
+   "avg_opportunity": 44,
+   "days": 25,
    "pressure_std": 7
   },
   "sharghdaily.com": {
@@ -2412,19 +2481,19 @@
   "rokna.net": {
    "avg_pressure": 41,
    "avg_opportunity": 49,
-   "days": 24,
+   "days": 25,
    "pressure_std": 7
   },
   "drsaina.com": {
    "avg_pressure": 14,
    "avg_opportunity": 46,
-   "days": 24,
+   "days": 25,
    "pressure_std": 1
   },
   "par30games.net": {
-   "avg_pressure": 64,
+   "avg_pressure": 63,
    "avg_opportunity": 45,
-   "days": 24,
+   "days": 25,
    "pressure_std": 3
   },
   "sakhtafzarmag.com": {
@@ -2436,13 +2505,13 @@
   "vigiato.net": {
    "avg_pressure": 16,
    "avg_opportunity": 45,
-   "days": 22,
+   "days": 23,
    "pressure_std": 1
   },
   "tebyan.net": {
    "avg_pressure": 40,
    "avg_opportunity": 46,
-   "days": 24,
+   "days": 25,
    "pressure_std": 6
   },
   "jahannews.com": {
@@ -2454,37 +2523,37 @@
   "7sobh.com": {
    "avg_pressure": 35,
    "avg_opportunity": 48,
-   "days": 24,
-   "pressure_std": 6
+   "days": 25,
+   "pressure_std": 5
   },
   "alef.ir": {
    "avg_pressure": 67,
    "avg_opportunity": 42,
-   "days": 23,
+   "days": 24,
    "pressure_std": 4
   },
   "downloadly.ir": {
-   "avg_pressure": 31,
+   "avg_pressure": 32,
    "avg_opportunity": 41,
-   "days": 24,
-   "pressure_std": 7
+   "days": 25,
+   "pressure_std": 9
   },
   "p30download.ir": {
    "avg_pressure": 42,
    "avg_opportunity": 37,
-   "days": 24,
+   "days": 25,
    "pressure_std": 4
   },
   "kojaro.com": {
    "avg_pressure": 55,
    "avg_opportunity": 37,
-   "days": 24,
+   "days": 25,
    "pressure_std": 9
   },
   "ettelaat.com": {
    "avg_pressure": 58,
    "avg_opportunity": 41,
-   "days": 24,
+   "days": 25,
    "pressure_std": 7
   },
   "irna.ir": {
@@ -2850,7 +2919,7 @@
   "chartiran.com": {
    "avg_pressure": 16,
    "avg_opportunity": 60,
-   "days": 16,
+   "days": 17,
    "pressure_std": 1
   },
   "utobrokers.com": {
@@ -2921,18 +2990,18 @@
   }
  },
  "campaign_mix": {
-  "promo": 7819,
-  "installment": 7162,
-  "lead_gen": 5172,
-  "unknown": 4911,
-  "product": 2609,
-  "native_content": 2180,
-  "seasonal": 1661,
-  "gamified": 1468,
-  "app_install": 1462,
-  "targeted": 1402,
-  "brand": 729,
-  "retargeting": 344,
+  "promo": 8135,
+  "installment": 7487,
+  "lead_gen": 5345,
+  "unknown": 5108,
+  "product": 2702,
+  "native_content": 2292,
+  "seasonal": 1694,
+  "gamified": 1501,
+  "app_install": 1486,
+  "targeted": 1454,
+  "brand": 774,
+  "retargeting": 388,
   "campaign_landing": 18
  }
 }

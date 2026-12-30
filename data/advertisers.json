@@ -2859,7 +2859,7 @@
   "confidence": 0.6,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "t:dee2c26cc2": {
   "name": "t:dee2c26cc2",
@@ -5531,7 +5531,7 @@
   "confidence": 0.6,
   "source": "llm",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "t:cadd2a8e67": {
   "name": "t:cadd2a8e67",
@@ -9109,7 +9109,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-10-28",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "t:de532dfac5": {
   "name": "اسپری چندمنظوره پاک‌کننده",
@@ -17845,7 +17845,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "tries": 2,
   "last_try": "2026-12-10"
  },
@@ -18475,7 +18475,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "tries": 3,
   "last_try": "2026-12-14"
  },
@@ -19261,7 +19261,7 @@
   "confidence": 0.2,
   "source": "llm",
   "first_seen": "2026-12-27",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "tries": 4,
   "last_try": "2026-12-27"
  },
@@ -19555,7 +19555,7 @@
   "confidence": 0.2,
   "source": "llm",
   "first_seen": "2026-12-27",
-  "last_seen": "2026-12-28",
+  "last_seen": "2026-12-30",
   "tries": 4,
   "last_try": "2026-12-27"
  },
@@ -22697,7 +22697,7 @@
   "confidence": 0.2,
   "source": "llm",
   "first_seen": "2026-12-29",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "tries": 2,
   "last_try": "2026-12-29"
  },
@@ -29343,7 +29343,7 @@
   "confidence": 0.2,
   "source": "llm",
   "first_seen": "2026-12-29",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "tries": 1,
   "last_try": "2026-12-29"
  },
@@ -29475,7 +29475,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-29",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "tries": 1,
   "last_try": "2026-12-29"
  },
@@ -29977,7 +29977,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-29",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "tries": 1,
   "last_try": "2026-12-29"
  },
@@ -30300,6 +30300,90 @@
   "level": "vertical",
   "message": "فروش ویژه و تحویل فوری دستگاه فورتی‌گیت FortiGate 40F به همراه لایسنس",
   "domain_guess": "rayes.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30",
+  "tries": 1,
+  "last_try": "2026-12-30"
+ },
+ "as:_600x400__1--849e1ee8": {
+  "name": "فیکسا",
+  "name_en": "Fixa",
+  "vertical": "services",
+  "level": "none",
+  "message": "۴۰۰ هزار تومان تخفیف برای سفارش اول تعمیر لوازم خانگی در فیکسا",
+  "domain_guess": "fixaa.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30",
+  "tries": 1,
+  "last_try": "2026-12-30"
+ },
+ "img:8d2971b09ddda8": {
+  "name": "دما تجهیز",
+  "name_en": "Damatajhiz",
+  "vertical": "home_appliances",
+  "level": "vertical",
+  "message": "فروش انواع بخاری، آبگرمکن و پکیج",
+  "domain_guess": "damatajhiz.com",
+  "confidence": 0.9,
+  "source": "vision",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30",
+  "tries": 1,
+  "last_try": "2026-12-30"
+ },
+ "as:_600x400_2--85fccd2d": {
+  "name": "فیکسا",
+  "name_en": "Fixa",
+  "vertical": "services",
+  "level": "none",
+  "message": "۴۰۰ هزار تومان تخفیف تعمیر لوازم خانگی برای سفارش اول در فیکسا",
+  "domain_guess": "fixa.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30",
+  "tries": 1,
+  "last_try": "2026-12-30"
+ },
+ "t:a1e2cd2c4a": {
+  "name": "شیدا",
+  "name_en": "Sheyda",
+  "vertical": "media",
+  "level": "none",
+  "message": "انتشار قسمت اول سریال شکوفه‌های گیلاس با بازی نازنین بیاتی در پلتفرم شیدا",
+  "domain_guess": "sheyda.com",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30",
+  "tries": 1,
+  "last_try": "2026-12-30"
+ },
+ "img:8cf2fc65090488": {
+  "name": "پرواز",
+  "name_en": "Parvaz",
+  "vertical": "crypto_finance",
+  "level": "none",
+  "message": "دستیار سرمایه‌گذاری پرواز برای شناسایی فرصت‌های خرید و فروش",
+  "domain_guess": "parvaz.app",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30",
+  "tries": 1,
+  "last_try": "2026-12-30"
+ },
+ "img:f3fa33c45994bc": {
+  "name": "گروه مالی فارابی",
+  "name_en": "Farabi Financial Group",
+  "vertical": "crypto_finance",
+  "level": "none",
+  "message": "خدمات سرمایه‌گذاری و مالی گروه مالی فارابی",
+  "domain_guess": "irfarabi.com",
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-30",
