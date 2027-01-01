@@ -339,7 +339,7 @@
   "first_seen": "2026-10-18",
   "size": "Native widget ×1",
   "network": "yektanet",
-  "last_seen": "2026-12-31"
+  "last_seen": "2027-01-01"
  },
  "khabarfoori.com|home|above_fold|display|desktop": {
   "first_seen": "2026-10-18",
@@ -2391,7 +2391,7 @@
   "first_seen": "2026-10-19",
   "size": "Custom ~190x200",
   "network": "yektanet",
-  "last_seen": "2026-12-31"
+  "last_seen": "2027-01-01"
  },
  "asriran.com|home|sidebar|native|desktop": {
   "first_seen": "2026-10-19",
@@ -2505,13 +2505,13 @@
   "first_seen": "2026-10-22",
   "size": "Custom ~660x240",
   "network": "yektanet",
-  "last_seen": "2026-12-27"
+  "last_seen": "2027-01-01"
  },
  "nexload.ir|home|above_fold|display|desktop": {
   "first_seen": "2026-10-22",
   "size": "Wide banner ~660x100",
   "network": "yektanet",
-  "last_seen": "2026-12-31"
+  "last_seen": "2027-01-01"
  },
  "entekhab.ir|home|below_fold|video|desktop": {
   "first_seen": "2026-10-22",
@@ -4014,6 +4014,12 @@
  "etemadonline.com|home|header|native|mobile": {
   "first_seen": "2027-01-01",
   "size": "Native widget ×1",
+  "network": "yektanet",
+  "last_seen": "2027-01-01"
+ },
+ "entekhab.ir|home|footer|video|mobile": {
+  "first_seen": "2027-01-01",
+  "size": "Custom ~80x20",
   "network": "yektanet",
   "last_seen": "2027-01-01"
  }
