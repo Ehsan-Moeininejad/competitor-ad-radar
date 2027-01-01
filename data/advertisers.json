@@ -437,7 +437,7 @@
   "vertical": "auto",
   "level": "vertical",
   "source": "config",
-  "last_seen": "2026-12-30"
+  "last_seen": "2027-01-01"
  },
  "karnameh.com": {
   "name": "کارنامه",
@@ -532,7 +532,7 @@
   "vertical": "supermarket",
   "level": "vertical",
   "source": "config",
-  "last_seen": "2026-12-31"
+  "last_seen": "2027-01-01"
  },
  "okcs.com": {
   "name": "افق کوروش",
@@ -1523,7 +1523,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-31"
+  "last_seen": "2027-01-01"
  },
  "zoomon.ir": {
   "name": "زومان",
@@ -2115,7 +2115,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-31"
+  "last_seen": "2027-01-01"
  },
  "t:cfc9a698c8": {
   "name": "خودرو45",
@@ -2395,7 +2395,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-31"
+  "last_seen": "2027-01-01"
  },
  "farashenasa.ir": {
   "name": "فراشناسا",
@@ -2405,7 +2405,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-31"
+  "last_seen": "2027-01-01"
  },
  "irasam.ir": {
   "name": "رسام",
@@ -2415,7 +2415,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-31"
+  "last_seen": "2027-01-01"
  },
  "cafebazaar.ir": {
   "name": "آی کاپ (کافه بازار)",
@@ -2711,7 +2711,7 @@
   "confidence": 0.98,
   "source": "vision",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-31"
+  "last_seen": "2027-01-01"
  },
  "brand:طلاسی": {
   "name": "طلاسی",
@@ -3443,7 +3443,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-31"
+  "last_seen": "2027-01-01"
  },
  "t:51b8805fa8": {
   "name": "نوین وان",
@@ -5451,7 +5451,7 @@
   "confidence": 0.3,
   "source": "llm",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-31"
+  "last_seen": "2027-01-01"
  },
  "t:3a563e1ed1": {
   "name": "t:3a563e1ed1",
@@ -8059,7 +8059,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-25",
-  "last_seen": "2026-10-28"
+  "last_seen": "2027-01-01"
  },
  "tapsi.taxi": {
   "name": "تپسی",
@@ -8349,7 +8349,7 @@
   "confidence": 0.98,
   "source": "llm",
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-30"
+  "last_seen": "2027-01-01"
  },
  "t:26f24be778": {
   "name": "آلپاری",
@@ -8359,7 +8359,7 @@
   "confidence": 0.98,
   "source": "llm",
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-31"
+  "last_seen": "2027-01-01"
  },
  "karmaye.com": {
   "name": "کارمایه",
@@ -8409,7 +8409,7 @@
   "confidence": 0.98,
   "source": "llm",
   "first_seen": "2026-10-25",
-  "last_seen": "2026-12-31"
+  "last_seen": "2027-01-01"
  },
  "t:6b458db67b": {
   "name": "اکوتراست",
@@ -8701,7 +8701,7 @@
   "level": "vertical",
   "source": "name-match",
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-31"
+  "last_seen": "2027-01-01"
  },
  "rajaiecabinet.com": {
   "name": "کابینت رجایی",
@@ -9231,7 +9231,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-28",
-  "last_seen": "2026-12-31"
+  "last_seen": "2027-01-01"
  },
  "t:661bd9391e": {
   "name": "بیت پین",
@@ -10331,7 +10331,7 @@
   "confidence": 0.6,
   "source": "llm",
   "first_seen": "2026-10-30",
-  "last_seen": "2026-12-13"
+  "last_seen": "2027-01-01"
  },
  "t:ac5a285c48": {
   "name": "ایمی پدیا",
@@ -12083,7 +12083,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-11-01",
-  "last_seen": "2026-12-30"
+  "last_seen": "2027-01-01"
  },
  "t:c7168cff87": {
   "name": "اسنپ",
@@ -18557,7 +18557,7 @@
   "confidence": 0.98,
   "source": "vision",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -19153,7 +19153,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-19",
+  "last_seen": "2027-01-01",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -19387,7 +19387,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -19399,7 +19399,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -19435,7 +19435,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -19593,7 +19593,7 @@
   "confidence": 0.75,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -19809,7 +19809,7 @@
   "confidence": 0.98,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20135,7 +20135,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20147,7 +20147,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20303,7 +20303,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20447,7 +20447,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -20509,7 +20509,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "tries": 1,
   "last_try": "2026-12-11"
  },
@@ -21235,7 +21235,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "tries": 1,
   "last_try": "2026-12-12"
  },
@@ -22413,7 +22413,7 @@
   "confidence": 0.65,
   "source": "llm",
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "tries": 1,
   "last_try": "2026-12-13"
  },
@@ -24151,7 +24151,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "tries": 1,
   "last_try": "2026-12-15"
  },
@@ -28547,7 +28547,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-27",
+  "last_seen": "2027-01-01",
   "tries": 1,
   "last_try": "2026-12-26"
  },
@@ -28879,7 +28879,7 @@
   "level": "own",
   "source": "name-match",
   "first_seen": "2026-12-28",
-  "last_seen": "2026-12-31"
+  "last_seen": "2027-01-01"
  },
  "as:exec-cd2a6cf4-79fe-4bc2-a4a9-d623d90410c--513a6707": {
   "name": "کاوین",
@@ -29019,7 +29019,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-29",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "tries": 1,
   "last_try": "2026-12-29"
  },
@@ -29043,7 +29043,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-29",
-  "last_seen": "2026-12-29",
+  "last_seen": "2027-01-01",
   "tries": 1,
   "last_try": "2026-12-29"
  },
@@ -29347,7 +29347,7 @@
   "confidence": 0.98,
   "source": "vision",
   "first_seen": "2026-12-31",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "tries": 2,
   "last_try": "2026-12-31"
  },
@@ -30377,7 +30377,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-30",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "tries": 1,
   "last_try": "2026-12-30"
  },
@@ -30583,7 +30583,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-31",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "tries": 1,
   "last_try": "2026-12-31"
  },
@@ -30595,7 +30595,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-31",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "tries": 1,
   "last_try": "2026-12-31"
  },
@@ -30607,7 +30607,7 @@
   "confidence": 0.2,
   "source": "llm",
   "first_seen": "2026-12-31",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "tries": 1,
   "last_try": "2026-12-31"
  },
@@ -30727,7 +30727,7 @@
   "confidence": 0.85,
   "source": "llm",
   "first_seen": "2026-12-31",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "tries": 1,
   "last_try": "2026-12-31"
  },
@@ -30763,7 +30763,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-12-31",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "tries": 1,
   "last_try": "2026-12-31"
  },
@@ -30775,7 +30775,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-31",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "tries": 1,
   "last_try": "2026-12-31"
  },
@@ -30823,7 +30823,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-31",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "tries": 1,
   "last_try": "2026-12-31"
  },
@@ -30917,7 +30917,7 @@
   "confidence": 0.9,
   "source": "vision",
   "first_seen": "2026-12-31",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "tries": 1,
   "last_try": "2026-12-31"
  },
@@ -31085,7 +31085,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-31",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "tries": 1,
   "last_try": "2026-12-31"
  },
@@ -31123,7 +31123,7 @@
   "confidence": 0.2,
   "source": "llm",
   "first_seen": "2026-12-31",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "tries": 1,
   "last_try": "2026-12-31"
  },
@@ -31137,7 +31137,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-31",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "tries": 1,
   "last_try": "2026-12-31"
  },
@@ -31413,7 +31413,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-31",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "tries": 1,
   "last_try": "2026-12-31"
  },
@@ -31425,6 +31425,20 @@
   "message": "دسترسی ۲۴ ساعته به خدمات بیمه اسنپ",
   "domain_guess": "snapp.ir",
   "confidence": 0.98,
+  "source": "vision",
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "tries": 1,
+  "last_try": "2027-01-01"
+ },
+ "pmaimperio.com": {
+  "name": "پما",
+  "name_en": "PMA",
+  "vertical": "other",
+  "level": "none",
+  "message": "سرامیک پرسلان ایمپریو با طرح‌های خاص در معماری لوکس",
+  "domain_guess": "pmatile.com",
+  "confidence": 0.95,
   "source": "vision",
   "first_seen": "2027-01-01",
   "last_seen": "2027-01-01",
