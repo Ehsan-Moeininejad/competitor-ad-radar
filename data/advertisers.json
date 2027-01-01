@@ -430,7 +430,7 @@
   "vertical": "auto",
   "level": "vertical",
   "source": "config",
-  "last_seen": "2026-12-31"
+  "last_seen": "2027-01-01"
  },
  "bama.ir": {
   "name": "باما",
@@ -921,7 +921,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-31"
+  "last_seen": "2027-01-01"
  },
  "azkiagent.com": {
   "name": "ازکی سلر (ازکی)",
@@ -1255,7 +1255,7 @@
   "level": "vertical",
   "source": "name-match",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-30"
+  "last_seen": "2027-01-01"
  },
  "hoosha.com": {
   "name": "هوشا",
@@ -2859,7 +2859,7 @@
   "confidence": 0.6,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-31"
+  "last_seen": "2027-01-01"
  },
  "t:dee2c26cc2": {
   "name": "t:dee2c26cc2",
@@ -2879,7 +2879,7 @@
   "confidence": 0.75,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-27"
+  "last_seen": "2027-01-01"
  },
  "booranjobs.com": {
   "name": "booranjobs.com",
@@ -3653,7 +3653,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-31"
+  "last_seen": "2027-01-01"
  },
  "t:1b45065b72": {
   "name": "t:1b45065b72",
@@ -4709,7 +4709,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-29"
+  "last_seen": "2027-01-01"
  },
  "t:4af8b26f7f": {
   "name": "آیتول",
@@ -5291,7 +5291,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-11-09"
+  "last_seen": "2027-01-01"
  },
  "t:62bda0c103": {
   "name": "t:62bda0c103",
@@ -7089,7 +7089,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-12-26"
+  "last_seen": "2027-01-01"
  },
  "t:6849f67001": {
   "name": "فرنا",
@@ -7441,13 +7441,13 @@
   "name": "نامشخص",
   "name_en": "Unknown",
   "vertical": "beauty_health",
-  "level": "vertical",
+  "level": "none",
   "confidence": 0.2,
   "source": "llm",
-  "first_seen": "2026-12-29",
-  "last_seen": "2026-12-30",
-  "tries": 1,
-  "last_try": "2026-12-29"
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "tries": 2,
+  "last_try": "2027-01-01"
  },
  "t:e70efc2809": {
   "name": "خدمات بیمه",
@@ -10999,7 +10999,7 @@
   "confidence": 0.3,
   "source": "llm",
   "first_seen": "2026-12-31",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "tries": 1,
   "last_try": "2026-12-31"
  },
@@ -18427,7 +18427,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "tries": 1,
   "last_try": "2026-12-09"
  },
@@ -18837,7 +18837,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "tries": 2,
   "last_try": "2026-12-12"
  },
@@ -26425,7 +26425,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "tries": 1,
   "last_try": "2026-12-19"
  },
@@ -27721,7 +27721,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "tries": 1,
   "last_try": "2026-12-24"
  },
@@ -28429,7 +28429,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-29",
+  "last_seen": "2027-01-01",
   "tries": 1,
   "last_try": "2026-12-25"
  },
@@ -30619,7 +30619,7 @@
   "confidence": 0.7,
   "source": "llm",
   "first_seen": "2026-12-31",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "tries": 1,
   "last_try": "2026-12-31"
  },
@@ -31173,7 +31173,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-12-31",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "tries": 1,
   "last_try": "2026-12-31"
  },
@@ -31634,6 +31634,224 @@
   "level": "none",
   "message": "ثبت شناسه قبض گاز برای دریافت تا ۵۰ میلیون تومان پاداش",
   "domain_guess": "enerzin.ir",
+  "confidence": 0.95,
+  "source": "vision",
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "tries": 1,
+  "last_try": "2027-01-01"
+ },
+ "t:ceb5ab6ed3": {
+  "name": "شرکت ملی گاز",
+  "name_en": "NIGC",
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.85,
+  "source": "llm",
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "tries": 1,
+  "last_try": "2027-01-01"
+ },
+ "t:836667f117": {
+  "name": "نامشخص",
+  "name_en": "Unknown",
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "tries": 1,
+  "last_try": "2027-01-01"
+ },
+ "t:68abd9b22c": {
+  "name": "شرکت ملی گاز",
+  "name_en": "NIGC",
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.85,
+  "source": "llm",
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "tries": 1,
+  "last_try": "2027-01-01"
+ },
+ "t:9367d190e1": {
+  "name": "ایران تندر",
+  "name_en": "IranTender",
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.85,
+  "source": "llm",
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "tries": 1,
+  "last_try": "2027-01-01"
+ },
+ "as:IranTender-600x400--c1c1bb9e": {
+  "name": "ایران تندر",
+  "name_en": "IranTender",
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "tries": 1,
+  "last_try": "2027-01-01"
+ },
+ "t:23a7e12cd8": {
+  "name": "نامشخص",
+  "name_en": "Unknown",
+  "vertical": "crypto_finance",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "tries": 1,
+  "last_try": "2027-01-01"
+ },
+ "t:cca9f34f34": {
+  "name": "نامشخص",
+  "name_en": "Unknown",
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "tries": 1,
+  "last_try": "2027-01-01"
+ },
+ "t:79e7a27c70": {
+  "name": "کلاسینو",
+  "name_en": "Classino",
+  "vertical": "education",
+  "level": "none",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "tries": 1,
+  "last_try": "2027-01-01"
+ },
+ "t:25de0c31ce": {
+  "name": "نامشخص",
+  "name_en": "Unknown",
+  "vertical": "beauty_health",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "tries": 1,
+  "last_try": "2027-01-01"
+ },
+ "t:d44800a8b4": {
+  "name": "بانک ملی ایران",
+  "name_en": "Bank Melli Iran",
+  "vertical": "fintech_bnpl",
+  "level": "none",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "tries": 1,
+  "last_try": "2027-01-01"
+ },
+ "t:2cb0658457": {
+  "name": "شاتل موبایل",
+  "name_en": "Shatel Mobile",
+  "vertical": "telecom",
+  "level": "none",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "tries": 1,
+  "last_try": "2027-01-01"
+ },
+ "t:dfbd991185": {
+  "name": "شاتل موبایل",
+  "name_en": "Shatel Mobile",
+  "vertical": "telecom",
+  "level": "none",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "tries": 1,
+  "last_try": "2027-01-01"
+ },
+ "rosecap.io": {
+  "name": "رزکپ",
+  "name_en": "Rosecap",
+  "vertical": "services",
+  "level": "none",
+  "confidence": 0.95,
+  "source": "llm",
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "tries": 1,
+  "last_try": "2027-01-01"
+ },
+ "t:e4193b820b": {
+  "name": "نامشخص",
+  "name_en": "Unknown",
+  "vertical": "fashion",
+  "level": "vertical",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "tries": 1,
+  "last_try": "2027-01-01"
+ },
+ "t:2885a813bc": {
+  "name": "نامشخص",
+  "name_en": "Unknown",
+  "vertical": "fintech_bnpl",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "tries": 1,
+  "last_try": "2027-01-01"
+ },
+ "t:9755991206": {
+  "name": "نامشخص",
+  "name_en": "Unknown",
+  "vertical": "beauty_health",
+  "level": "none",
+  "confidence": 0.2,
+  "source": "llm",
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "tries": 1,
+  "last_try": "2027-01-01"
+ },
+ "t:c53f039567": {
+  "name": "نامشخص",
+  "name_en": "Unknown",
+  "vertical": "media",
+  "level": "none",
+  "confidence": 0.25,
+  "source": "llm",
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "tries": 1,
+  "last_try": "2027-01-01"
+ },
+ "img:bc1a1a1fa59086": {
+  "name": "اسنپ‌پی",
+  "name_en": "SnappPay",
+  "vertical": "fintech_bnpl",
+  "level": "none",
+  "message": "۴۱٪ سود سالانه‌ی روزشمار در کیف سرمایه‌گذاری اسنپ‌پی",
+  "domain_guess": "snapppay.ir",
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2027-01-01",
