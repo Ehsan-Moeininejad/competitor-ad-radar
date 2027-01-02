@@ -921,7 +921,7 @@
   "confidence": 0.8,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
  },
  "azkiagent.com": {
   "name": "ازکی سلر (ازکی)",
@@ -2115,7 +2115,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
  },
  "t:cfc9a698c8": {
   "name": "خودرو45",
@@ -3199,7 +3199,7 @@
   "confidence": 0.9,
   "source": "llm",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-31"
+  "last_seen": "2027-01-02"
  },
  "t:6e5f7bad25": {
   "name": "خودرو۴۵",
@@ -3443,7 +3443,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
  },
  "t:51b8805fa8": {
   "name": "نوین وان",
@@ -4779,7 +4779,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-19",
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
  },
  "t:759a346db4": {
   "name": "روبی گلد",
@@ -9231,7 +9231,7 @@
   "confidence": 0.95,
   "source": "llm",
   "first_seen": "2026-10-28",
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
  },
  "t:661bd9391e": {
   "name": "بیت پین",
@@ -28983,7 +28983,7 @@
   "confidence": 0.95,
   "source": "vision",
   "first_seen": "2026-12-28",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-02",
   "tries": 1,
   "last_try": "2026-12-28"
  },
