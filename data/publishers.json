@@ -11,13 +11,13 @@
   "tranco": 3218,
   "cat_key": "news",
   "last_scan": "2027-01-02",
-  "fail_streak": 172,
+  "fail_streak": 173,
   "avg_ads": 71.99
  },
  "zoomit.ir": {
   "added": "2026-10-18",
-  "scans": 257,
-  "ad_scans": 257,
+  "scans": 258,
+  "ad_scans": 258,
   "zero_streak": 0,
   "status": "active",
   "domain": "zoomit.ir",
@@ -26,7 +26,7 @@
   "cat_key": "news",
   "last_scan": "2027-01-02",
   "fail_streak": 0,
-  "avg_ads": 26.24,
+  "avg_ads": 26.17,
   "tranco": 7884,
   "host": "zoomit.ir"
  },
@@ -42,14 +42,14 @@
   "tranco": 50688,
   "cat_key": "news",
   "last_scan": "2027-01-02",
-  "fail_streak": 1,
+  "fail_streak": 2,
   "avg_ads": 3.04,
   "host": "digiato.com"
  },
  "ninisite.com": {
   "added": "2026-10-18",
-  "scans": 210,
-  "ad_scans": 209,
+  "scans": 211,
+  "ad_scans": 210,
   "zero_streak": 0,
   "status": "active",
   "domain": "ninisite.com",
@@ -58,13 +58,13 @@
   "tranco": 1530,
   "cat_key": "news",
   "last_scan": "2027-01-02",
-  "fail_streak": 1,
-  "avg_ads": 21.4
+  "fail_streak": 0,
+  "avg_ads": 18.28
  },
  "tgju.org": {
   "added": "2026-10-18",
-  "scans": 257,
-  "ad_scans": 257,
+  "scans": 258,
+  "ad_scans": 258,
   "zero_streak": 0,
   "status": "active",
   "domain": "tgju.org",
@@ -74,7 +74,7 @@
   "cat_key": "news",
   "last_scan": "2027-01-02",
   "fail_streak": 0,
-  "avg_ads": 22.66
+  "avg_ads": 22.76
  },
  "khabaronline.ir": {
   "domain": "khabaronline.ir",
@@ -87,7 +87,7 @@
   "status": "active",
   "cat_key": "news",
   "last_scan": "2027-01-02",
-  "fail_streak": 0,
+  "fail_streak": 1,
   "avg_ads": 55.65,
   "tranco": 7175
  },
@@ -111,15 +111,15 @@
   "source": "seed",
   "category": "news",
   "added": "2026-10-18",
-  "scans": 219,
+  "scans": 220,
   "ad_scans": 218,
-  "zero_streak": 0,
+  "zero_streak": 1,
   "status": "active",
   "tranco": 12890,
   "cat_key": "news",
   "last_scan": "2027-01-02",
   "fail_streak": 0,
-  "avg_ads": 2.31,
+  "avg_ads": 1.62,
   "host": "asriran.com"
  },
  "hamshahrionline.ir": {
@@ -134,7 +134,7 @@
   "tranco": 16821,
   "cat_key": "news",
   "last_scan": "2027-01-02",
-  "fail_streak": 1,
+  "fail_streak": 2,
   "avg_ads": 33.43
  },
  "isna.ir": {
@@ -194,7 +194,7 @@
   "tranco": 37448,
   "cat_key": "news",
   "last_scan": "2027-01-02",
-  "fail_streak": 257
+  "fail_streak": 258
  },
  "farsnews.ir": {
   "domain": "farsnews.ir",
@@ -222,7 +222,7 @@
   "status": "active",
   "cat_key": "news",
   "last_scan": "2027-01-02",
-  "fail_streak": 0,
+  "fail_streak": 1,
   "avg_ads": 5.8,
   "tranco": 16510
  },
@@ -237,7 +237,7 @@
   "status": "active",
   "cat_key": "news",
   "last_scan": "2027-01-02",
-  "fail_streak": 0,
+  "fail_streak": 1,
   "avg_ads": 92.66,
   "tranco": 8206
  },
@@ -253,7 +253,7 @@
   "tranco": 56674,
   "cat_key": "news",
   "last_scan": "2027-01-02",
-  "fail_streak": 0,
+  "fail_streak": 1,
   "avg_ads": 15.92
  },
  "fararu.com": {
@@ -298,7 +298,7 @@
   "status": "active",
   "cat_key": "news",
   "last_scan": "2027-01-02",
-  "fail_streak": 0,
+  "fail_streak": 1,
   "avg_ads": 2.99,
   "tranco": 54498
  },
@@ -314,7 +314,7 @@
   "tranco": 9123,
   "cat_key": "news",
   "last_scan": "2027-01-02",
-  "fail_streak": 0,
+  "fail_streak": 1,
   "avg_ads": 11.99,
   "host": "shahrekhabar.com"
  },
@@ -360,7 +360,7 @@
   "tranco": 76257,
   "cat_key": "news",
   "last_scan": "2027-01-02",
-  "fail_streak": 0,
+  "fail_streak": 1,
   "avg_ads": 10.37
  },
  "ilna.ir": {
@@ -374,7 +374,7 @@
   "status": "active",
   "cat_key": "news",
   "last_scan": "2027-01-02",
-  "fail_streak": 0,
+  "fail_streak": 1,
   "avg_ads": 29.11,
   "tranco": 46840
  },
@@ -398,15 +398,15 @@
   "source": "seed",
   "category": "news",
   "added": "2026-10-18",
-  "scans": 151,
-  "ad_scans": 151,
+  "scans": 152,
+  "ad_scans": 152,
   "zero_streak": 0,
   "status": "active",
   "tranco": 103000,
   "cat_key": "news",
   "last_scan": "2027-01-02",
-  "fail_streak": 1,
-  "avg_ads": 67.21
+  "fail_streak": 0,
+  "avg_ads": 48.55
  },
  "mizanonline.ir": {
   "domain": "mizanonline.ir",
@@ -434,7 +434,7 @@
   "status": "active",
   "cat_key": "news",
   "last_scan": "2027-01-02",
-  "fail_streak": 0,
+  "fail_streak": 1,
   "avg_ads": 3.4,
   "tranco": 54040
  },
@@ -443,14 +443,14 @@
   "source": "seed",
   "category": "news",
   "added": "2026-10-18",
-  "scans": 215,
-  "ad_scans": 213,
+  "scans": 216,
+  "ad_scans": 214,
   "zero_streak": 0,
   "status": "active",
   "cat_key": "news",
   "last_scan": "2027-01-02",
   "fail_streak": 0,
-  "avg_ads": 3.41,
+  "avg_ads": 3.59,
   "tranco": 116734,
   "host": "jamejamonline.ir"
  },
@@ -465,7 +465,7 @@
   "status": "active",
   "cat_key": "news",
   "last_scan": "2027-01-02",
-  "fail_streak": 0,
+  "fail_streak": 1,
   "avg_ads": 12.62,
   "tranco": 111279
  },
@@ -481,7 +481,7 @@
   "tranco": 25307,
   "cat_key": "news",
   "last_scan": "2027-01-02",
-  "fail_streak": 126,
+  "fail_streak": 127,
   "avg_ads": 6.0
  },
  "jamaran.news": {
@@ -526,7 +526,7 @@
   "tranco": 87668,
   "cat_key": "news",
   "last_scan": "2027-01-02",
-  "fail_streak": 0,
+  "fail_streak": 1,
   "avg_ads": 25.76
  },
  "ettelaat.com": {
@@ -541,7 +541,7 @@
   "tranco": 113330,
   "cat_key": "news",
   "last_scan": "2027-01-02",
-  "fail_streak": 0,
+  "fail_streak": 1,
   "avg_ads": 8.68,
   "host": "ettelaat.com"
  },
@@ -581,15 +581,15 @@
   "source": "seed",
   "category": "news",
   "added": "2026-10-18",
-  "scans": 213,
+  "scans": 214,
   "ad_scans": 213,
-  "zero_streak": 0,
+  "zero_streak": 1,
   "status": "active",
   "tranco": 224052,
   "cat_key": "news",
   "last_scan": "2027-01-02",
-  "fail_streak": 1,
-  "avg_ads": 16.57,
+  "fail_streak": 0,
+  "avg_ads": 11.6,
   "host": "ensafnews.com"
  },
  "iribnews.ir": {
@@ -664,7 +664,7 @@
   "tranco": 168028,
   "cat_key": "news",
   "last_scan": "2027-01-02",
-  "fail_streak": 0,
+  "fail_streak": 1,
   "avg_ads": 10.38
  },
  "7sobh.com": {
@@ -672,15 +672,15 @@
   "source": "seed",
   "category": "news",
   "added": "2026-10-18",
-  "scans": 253,
+  "scans": 254,
   "ad_scans": 238,
-  "zero_streak": 1,
+  "zero_streak": 2,
   "status": "active",
   "tranco": 73012,
   "cat_key": "news",
   "last_scan": "2027-01-02",
   "fail_streak": 0,
-  "avg_ads": 1.81,
+  "avg_ads": 1.27,
   "host": "7sobh.com"
  },
  "aftabir.com": {
@@ -740,7 +740,7 @@
   "tranco": 90626,
   "cat_key": "economy_finance",
   "last_scan": "2027-01-02",
-  "fail_streak": 0,
+  "fail_streak": 1,
   "avg_ads": 19.98
  },
  "ecoiran.com": {
@@ -770,7 +770,7 @@
   "tranco": 8761,
   "cat_key": "economy_finance",
   "last_scan": "2027-01-02",
-  "fail_streak": 0,
+  "fail_streak": 1,
   "avg_ads": 7.7
  },
  "alanchand.com": {
@@ -799,7 +799,7 @@
   "status": "active",
   "cat_key": "economy_finance",
   "last_scan": "2027-01-02",
-  "fail_streak": 0,
+  "fail_streak": 1,
   "avg_ads": 13.74,
   "tranco": 9170
  },
@@ -889,7 +889,7 @@
   "status": "active",
   "cat_key": "economy_finance",
   "last_scan": "2027-01-02",
-  "fail_streak": 0,
+  "fail_streak": 1,
   "avg_ads": 22.77,
   "tranco": 28436
  },
@@ -905,7 +905,7 @@
   "tranco": 716737,
   "cat_key": "economy_finance",
   "last_scan": "2027-01-02",
-  "fail_streak": 115,
+  "fail_streak": 116,
   "avg_ads": 0
  },
  "akhbarbank.com": {
@@ -934,7 +934,7 @@
   "tranco": 263577,
   "cat_key": "tech",
   "last_scan": "2027-01-02",
-  "fail_streak": 0,
+  "fail_streak": 1,
   "avg_ads": 5.99,
   "host": "vigiato.net"
  },
@@ -943,15 +943,15 @@
   "source": "seed",
   "category": "tech",
   "added": "2026-10-18",
-  "scans": 256,
-  "ad_scans": 256,
+  "scans": 257,
+  "ad_scans": 257,
   "zero_streak": 0,
   "status": "active",
   "tranco": 103501,
   "cat_key": "tech",
   "last_scan": "2027-01-02",
   "fail_streak": 0,
-  "avg_ads": 51.71
+  "avg_ads": 51.5
  },
  "itiran.com": {
   "domain": "itiran.com",
@@ -979,7 +979,7 @@
   "status": "active",
   "cat_key": "tech",
   "last_scan": "2027-01-02",
-  "fail_streak": 0,
+  "fail_streak": 1,
   "avg_ads": 35.92,
   "tranco": 861164
  },
@@ -1004,8 +1004,8 @@
   "source": "seed",
   "category": "tech",
   "added": "2026-10-18",
-  "scans": 257,
-  "ad_scans": 257,
+  "scans": 258,
+  "ad_scans": 258,
   "zero_streak": 0,
   "status": "active",
   "cat_key": "tech",
@@ -1025,7 +1025,7 @@
   "status": "active",
   "cat_key": "tech",
   "last_scan": "2027-01-02",
-  "fail_streak": 0,
+  "fail_streak": 1,
   "avg_ads": 2.99,
   "tranco": 777447
  },
@@ -1034,38 +1034,38 @@
   "source": "seed",
   "category": "tech",
   "added": "2026-10-18",
-  "scans": 257,
-  "ad_scans": 257,
+  "scans": 258,
+  "ad_scans": 258,
   "zero_streak": 0,
   "status": "active",
   "tranco": 70096,
   "cat_key": "tech",
   "last_scan": "2027-01-02",
   "fail_streak": 0,
-  "avg_ads": 12.51
+  "avg_ads": 11.76
  },
  "zoomg.ir": {
   "domain": "zoomg.ir",
   "source": "seed",
   "category": "gaming",
   "added": "2026-10-18",
-  "scans": 257,
-  "ad_scans": 257,
+  "scans": 258,
+  "ad_scans": 258,
   "zero_streak": 0,
   "status": "active",
   "tranco": 64575,
   "cat_key": "gaming",
   "last_scan": "2027-01-02",
   "fail_streak": 0,
-  "avg_ads": 22.03
+  "avg_ads": 22.02
  },
  "gamefa.com": {
   "domain": "gamefa.com",
   "source": "seed",
   "category": "gaming",
   "added": "2026-10-18",
-  "scans": 257,
-  "ad_scans": 257,
+  "scans": 258,
+  "ad_scans": 258,
   "zero_streak": 0,
   "status": "active",
   "tranco": 21365,
@@ -1110,15 +1110,15 @@
   "source": "seed",
   "category": "sports",
   "added": "2026-10-18",
-  "scans": 216,
+  "scans": 217,
   "ad_scans": 209,
-  "zero_streak": 0,
+  "zero_streak": 1,
   "status": "active",
   "tranco": 76243,
   "cat_key": "sports",
   "last_scan": "2027-01-02",
   "fail_streak": 0,
-  "avg_ads": 5.28
+  "avg_ads": 3.7
  },
  "footballi.net": {
   "domain": "footballi.net",
@@ -1132,7 +1132,7 @@
   "tranco": 10757,
   "cat_key": "sports",
   "last_scan": "2027-01-02",
-  "fail_streak": 0,
+  "fail_streak": 1,
   "avg_ads": 3.62
  },
  "football360.ir": {
@@ -1162,7 +1162,7 @@
   "tranco": 21485,
   "cat_key": "sports",
   "last_scan": "2027-01-02",
-  "fail_streak": 0,
+  "fail_streak": 1,
   "avg_ads": 9.97,
   "host": "khabarvarzeshi.com"
  },
@@ -1177,7 +1177,7 @@
   "status": "active",
   "cat_key": "sports",
   "last_scan": "2027-01-02",
-  "fail_streak": 257
+  "fail_streak": 258
  },
  "anten.ir": {
   "domain": "anten.ir",
@@ -1244,15 +1244,15 @@
   "source": "seed",
   "category": "lifestyle",
   "added": "2026-10-18",
-  "scans": 116,
-  "ad_scans": 113,
+  "scans": 117,
+  "ad_scans": 114,
   "zero_streak": 0,
   "status": "active",
   "tranco": 32244,
   "cat_key": "lifestyle",
   "last_scan": "2027-01-02",
   "fail_streak": 0,
-  "avg_ads": 3.68
+  "avg_ads": 3.18
  },
  "namnak.com": {
   "domain": "namnak.com",
@@ -1266,7 +1266,7 @@
   "tranco": 8546,
   "cat_key": "lifestyle",
   "last_scan": "2027-01-02",
-  "fail_streak": 0,
+  "fail_streak": 1,
   "avg_ads": 7.24
  },
  "setare.com": {
@@ -1281,7 +1281,7 @@
   "tranco": 36937,
   "cat_key": "lifestyle",
   "last_scan": "2027-01-02",
-  "fail_streak": 0,
+  "fail_streak": 1,
   "avg_ads": 7.68
  },
  "delgarm.com": {
@@ -1296,7 +1296,7 @@
   "tranco": 8534,
   "cat_key": "lifestyle",
   "last_scan": "2027-01-02",
-  "fail_streak": 0,
+  "fail_streak": 1,
   "avg_ads": 8.77
  },
  "chetor.com": {
@@ -1340,7 +1340,7 @@
   "status": "active",
   "cat_key": "lifestyle",
   "last_scan": "2027-01-02",
-  "fail_streak": 0,
+  "fail_streak": 1,
   "avg_ads": 8.99
  },
  "iranjib.ir": {
@@ -1354,7 +1354,7 @@
   "status": "active",
   "cat_key": "lifestyle",
   "last_scan": "2027-01-02",
-  "fail_streak": 0,
+  "fail_streak": 1,
   "avg_ads": 7.76,
   "tranco": 9430
  },
@@ -1379,14 +1379,14 @@
   "source": "seed",
   "category": "lifestyle",
   "added": "2026-10-18",
-  "scans": 257,
+  "scans": 258,
   "ad_scans": 256,
-  "zero_streak": 0,
+  "zero_streak": 1,
   "status": "active",
   "cat_key": "lifestyle",
   "last_scan": "2027-01-02",
   "fail_streak": 0,
-  "avg_ads": 20.66,
+  "avg_ads": 14.46,
   "tranco": 23138
  },
  "chishi.ir": {
@@ -1400,7 +1400,7 @@
   "status": "active",
   "cat_key": "lifestyle",
   "last_scan": "2027-01-02",
-  "fail_streak": 1,
+  "fail_streak": 2,
   "avg_ads": 10.14,
   "tranco": 84021
  },
@@ -1409,15 +1409,15 @@
   "source": "seed",
   "category": "lifestyle",
   "added": "2026-10-18",
-  "scans": 257,
-  "ad_scans": 254,
+  "scans": 258,
+  "ad_scans": 255,
   "zero_streak": 0,
   "status": "active",
   "tranco": 54549,
   "cat_key": "lifestyle",
   "last_scan": "2027-01-02",
   "fail_streak": 0,
-  "avg_ads": 3.74
+  "avg_ads": 2.92
  },
  "rasekhoon.net": {
   "domain": "rasekhoon.net",
@@ -1460,7 +1460,7 @@
   "status": "active",
   "cat_key": "health",
   "last_scan": "2027-01-02",
-  "fail_streak": 0,
+  "fail_streak": 1,
   "avg_ads": 17.99,
   "tranco": 22409
  },
@@ -1506,7 +1506,7 @@
   "tranco": 108014,
   "cat_key": "health",
   "last_scan": "2027-01-02",
-  "fail_streak": 0,
+  "fail_streak": 1,
   "avg_ads": 1.01
  },
  "salamatnews.com": {
@@ -1655,7 +1655,7 @@
   "status": "active",
   "cat_key": "download_music",
   "last_scan": "2027-01-02",
-  "fail_streak": 0,
+  "fail_streak": 1,
   "avg_ads": 6.65,
   "tranco": 43356
  },
@@ -1670,7 +1670,7 @@
   "status": "active",
   "cat_key": "download_music",
   "last_scan": "2027-01-02",
-  "fail_streak": 4,
+  "fail_streak": 5,
   "avg_ads": 16.99,
   "tranco": 104150
  },
@@ -1701,7 +1701,7 @@
   "tranco": 111602,
   "cat_key": "download_music",
   "last_scan": "2027-01-02",
-  "fail_streak": 1,
+  "fail_streak": 2,
   "avg_ads": 2.06
  },
  "yasdl.com": {
@@ -1730,7 +1730,7 @@
   "status": "active",
   "cat_key": "download_music",
   "last_scan": "2027-01-02",
-  "fail_streak": 0,
+  "fail_streak": 1,
   "avg_ads": 29.95,
   "tranco": 75854
  },
@@ -1745,7 +1745,7 @@
   "status": "active",
   "cat_key": "download_music",
   "last_scan": "2027-01-02",
-  "fail_streak": 0,
+  "fail_streak": 1,
   "avg_ads": 23.07,
   "tranco": 143937,
   "host": "downloadly.ir"
@@ -1761,7 +1761,7 @@
   "status": "active",
   "cat_key": "download_music",
   "last_scan": "2027-01-02",
-  "fail_streak": 0,
+  "fail_streak": 1,
   "avg_ads": 14.23,
   "tranco": 84160
  },
@@ -1776,7 +1776,7 @@
   "status": "active",
   "cat_key": "download_music",
   "last_scan": "2027-01-02",
-  "fail_streak": 0,
+  "fail_streak": 1,
   "avg_ads": 6.01,
   "tranco": 82853
  },
@@ -1800,15 +1800,15 @@
   "source": "seed",
   "category": "download_music",
   "added": "2026-10-18",
-  "scans": 200,
-  "ad_scans": 200,
+  "scans": 201,
+  "ad_scans": 201,
   "zero_streak": 0,
   "status": "active",
   "cat_key": "download_music",
   "last_scan": "2027-01-02",
-  "fail_streak": 1,
+  "fail_streak": 0,
   "tranco": 140598,
-  "avg_ads": 28.64
+  "avg_ads": 22.75
  },
  "musicdel.ir": {
   "domain": "musicdel.ir",
@@ -1972,7 +1972,7 @@
   "tranco": 9469,
   "cat_key": "video",
   "last_scan": "2027-01-02",
-  "fail_streak": 0,
+  "fail_streak": 1,
   "avg_ads": 3.99
  },
  "namava.ir": {
@@ -2115,15 +2115,15 @@
   "source": "seed",
   "category": "video",
   "added": "2026-10-18",
-  "scans": 257,
-  "ad_scans": 257,
+  "scans": 258,
+  "ad_scans": 258,
   "zero_streak": 0,
   "status": "active",
   "tranco": 186758,
   "cat_key": "video",
   "last_scan": "2027-01-02",
   "fail_streak": 0,
-  "avg_ads": 18.75
+  "avg_ads": 17.32
  },
  "e-estekhdam.com": {
   "domain": "e-estekhdam.com",
@@ -2197,7 +2197,7 @@
   "tranco": 14503,
   "cat_key": "education_jobs",
   "last_scan": "2027-01-02",
-  "fail_streak": 257
+  "fail_streak": 258
  },
  "testchi.ir": {
   "domain": "testchi.ir",
@@ -2219,14 +2219,14 @@
   "source": "seed",
   "category": "education_jobs",
   "added": "2026-10-18",
-  "scans": 250,
-  "ad_scans": 250,
+  "scans": 251,
+  "ad_scans": 251,
   "zero_streak": 0,
   "status": "active",
   "cat_key": "education_jobs",
   "last_scan": "2027-01-02",
   "fail_streak": 0,
-  "avg_ads": 6.92,
+  "avg_ads": 5.74,
   "tranco": 81201
  },
  "konkorsad.ir": {
@@ -2346,22 +2346,22 @@
   "tranco": 60112,
   "cat_key": "utility",
   "last_scan": "2027-01-02",
-  "fail_streak": 257
+  "fail_streak": 258
  },
  "kojaro.com": {
   "domain": "kojaro.com",
   "source": "seed",
   "category": "travel",
   "added": "2026-10-18",
-  "scans": 257,
-  "ad_scans": 257,
+  "scans": 258,
+  "ad_scans": 258,
   "zero_streak": 0,
   "status": "active",
   "tranco": 139148,
   "cat_key": "travel",
   "last_scan": "2027-01-02",
   "fail_streak": 0,
-  "avg_ads": 21.3
+  "avg_ads": 20.61
  },
  "tejaratefarda.com": {
   "domain": "tejaratefarda.com",
@@ -2434,14 +2434,14 @@
   "added": "2026-10-25",
   "tranco": 12012,
   "linked_by": 10,
-  "scans": 221,
-  "ad_scans": 221,
+  "scans": 222,
+  "ad_scans": 222,
   "zero_streak": 0,
   "status": "active",
   "cat_key": "news",
   "last_scan": "2027-01-02",
   "fail_streak": 0,
-  "avg_ads": 33.36,
+  "avg_ads": 35.65,
   "host": "technolife.com"
  },
  "zoomon.ir": {
@@ -2451,14 +2451,14 @@
   "added": "2026-10-25",
   "tranco": 131494,
   "linked_by": 5,
-  "scans": 222,
-  "ad_scans": 222,
+  "scans": 223,
+  "ad_scans": 223,
   "zero_streak": 0,
   "status": "active",
   "cat_key": "news",
   "last_scan": "2027-01-02",
   "fail_streak": 0,
-  "avg_ads": 17.47
+  "avg_ads": 15.53
  },
  "zoomapp.app": {
   "domain": "zoomapp.app",
@@ -2521,7 +2521,7 @@
   "status": "active",
   "cat_key": "news",
   "last_scan": "2027-01-02",
-  "fail_streak": 0,
+  "fail_streak": 1,
   "avg_ads": 5.85
  },
  "a1.parto.media": {
@@ -2595,8 +2595,8 @@
   "added": "2026-11-15",
   "tranco": null,
   "linked_by": 3,
-  "scans": 131,
-  "ad_scans": 131,
+  "scans": 132,
+  "ad_scans": 132,
   "zero_streak": 0,
   "status": "active",
   "cat_key": "economy_finance",
@@ -2675,8 +2675,8 @@
   "added": "2026-12-13",
   "tranco": null,
   "linked_by": 3,
-  "scans": 84,
-  "ad_scans": 84,
+  "scans": 85,
+  "ad_scans": 85,
   "zero_streak": 0,
   "status": "active",
   "cat_key": "economy_finance",
